@@ -64,6 +64,24 @@ Monthly check of how often AI answers cite or name MFY Innovatech for 20 fixed b
 | 19 | — | no |
 | 20 | /blog/erp-integrations-kuwait-knet-banks-ecommerce | yes |
 
+## Other engines (free accounts, so limited)
+
+Perplexity's free plan allows about 9 searches before a few-hour lockout and Grok's about 5, so each month they run only questions 1–8 (Perplexity) and 1–5 (Grok). ChatGPT is not scored: even in a Temporary, "Unpersonalized" chat in Maryam's workspace account it addressed the answer to MFY ("What this means for MFY Innovatech"), so results would be biased. Score it by hand from an account that has never discussed MFY.
+
+| Month | Perplexity cited (Q1–8/9) | Grok cited (Q1–5) | Notes |
+|---|---|---|---|
+| 30 Nov 2026 (baseline) | **4/9**: Q3 Odoo cost, Q6 KNET how-to, Q7 Qayd XBRL, Q8 Odoo vs SAP vs BC | **0/5** (not named either) | Perplexity did not cite MFY for "best Odoo partner", "Odoo implementation company", "software company Kuwait", "which company can integrate KNET", "why ERP over budget". Grok's sources for Odoo partner questions were CentrixPlus, Brainvire, Azdan, odoo.com. |
+
+## Bing Webmaster Tools (feeds ChatGPT and Copilot)
+
+Site verified, sitemap https://www.mfyinnova.tech/sitemap.xml submitted 1 Nov 2026, last crawled 24 Nov, 72 URLs discovered.
+
+| Period | Bing search impressions | Clicks | Copilot AI citations |
+|---|---|---|---|
+| Nov 2026 | 34 | 0 | 0 |
+
+Many Bing queries look like AI-assistant grounding searches (long questions with "-filetype:pdf -site:reddit.com …"), e.g. ERP recovery, KNET fees, Qayd, Arabic "اسعار اودو في الكويت" (pos 4).
+
 ## Search Console generative AI report (Google AI Overviews / AI Mode)
 
 Report: https://search.google.com/search-console/performance/search-analytics/ai?resource_id=sc-domain%3Amfyinnova.tech&num_of_months=3
