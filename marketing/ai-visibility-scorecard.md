@@ -4,7 +4,7 @@ Monthly check of how often AI answers cite or name MFY Innovatech for 20 fixed b
 
 **Method**
 - Engine: Google AI Mode (`https://www.google.com/search?q=<question>&udm=50&hl=en&gl=kw`), opened in Maryam's Chrome. Perplexity needs a sign-in; ChatGPT in Maryam's account would be skewed by her chat history, so they are not scored automatically. Add them by hand from a clean, logged-out or new account when possible.
-- **Cited** = an mfyinnova.tech link appears in the answer's sources (page noted). **Named** = "MFY Innovatech" appears in the answer text.
+- **Cited** = an mfyinnova.tech link appears in the answer's sources (page noted). **Named** = "MFY Innovatech" appears in the answer text. **Correction (3 Dec 2026):** for Google AI Mode the Nov 2026 "named" checks read the whole page, including source titles and the sidebar, so those counts are an upper bound; use Cited as the main measure. From Dec 2026 "named" means a mention in the answer itself, confirmed by reading the sentence around it, so it is not comparable with Nov.
 - Score = cited count / 20 and named count / 20.
 - Caveat: Maryam's Google account has visited the site often, so results may be slightly personalised in MFY's favour. Compare month to month, not with other companies' numbers.
 
@@ -67,11 +67,11 @@ Monthly check of how often AI answers cite or name MFY Innovatech for 20 fixed b
 
 ## Other engines (free accounts, so limited)
 
-Perplexity's free plan allows about 9 searches before a few-hour lockout and Grok's about 5, so each month they run only questions 1–8 (Perplexity) and 1–5 (Grok). ChatGPT is not scored: even in a Temporary, "Unpersonalized" chat in Maryam's workspace account it addressed the answer to MFY ("What this means for MFY Innovatech"), so results would be biased. Score it by hand from an account that has never discussed MFY.
+Perplexity's free plan allows about 9 searches before a few-hour lockout and Grok's about 5, so each month they run only questions 1–8 (Perplexity) and 1–5 (Grok). ChatGPT is not scored: in a Temporary chat in Maryam's workspace account (it was not confirmed that "Unpersonalized" was on) it addressed the answer to MFY ("What this means for MFY Innovatech"), so results would be biased. Score it by hand from an account that has never discussed MFY.
 
-| Month | Perplexity cited (Q1–8/9) | Grok cited (Q1–5) | Notes |
+| Month | Perplexity cited (Q1–9 in Nov, Q1–8 after) | Grok cited (Q1–5) | Notes |
 |---|---|---|---|
-| 30 Nov 2026 (baseline) | **4/9**: Q3 Odoo cost, Q6 KNET how-to, Q7 Qayd XBRL, Q8 Odoo vs SAP vs BC | **0/5** (not named either) | Perplexity did not cite MFY for "best Odoo partner", "Odoo implementation company", "software company Kuwait", "which company can integrate KNET", "why ERP over budget". Grok's sources for Odoo partner questions were CentrixPlus, Brainvire, Azdan, odoo.com. |
+| 30 Nov 2026 (baseline) | **4/9** (named not checked for Q6–9): Q3 Odoo cost, Q6 KNET how-to, Q7 Qayd XBRL, Q8 Odoo vs SAP vs BC | **0/5** (not named either) | Perplexity did not cite MFY for "best Odoo partner", "Odoo implementation company", "software company Kuwait", "which company can integrate KNET", "why ERP over budget". Grok's sources for Odoo partner questions were CentrixPlus, Brainvire, Azdan, odoo.com. |
 
 ## Bing Webmaster Tools (feeds ChatGPT and Copilot)
 

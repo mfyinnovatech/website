@@ -5,18 +5,20 @@ import { BackToTop } from "./BackToTop";
 import { getContent, getDict, localeHref, type Locale } from "@/lib/i18n";
 import { LanguageSwitch } from "@/components/i18n/LanguageSwitch";
 import { LANDING_SLUGS } from "@/lib/landing-pages";
+import { servicePath } from "@/lib/service-pages";
 
 /* Footer — light ground, faded lockup behind a centred mark tile, "Get connected"
    heading, four white social pills, hairline, then quick links · copyright · back to top. */
 
 export function Footer({ locale }: { locale: Locale }) {
   const d = getDict(locale).footer;
-  const { site } = getContent(locale);
+  const { site, services } = getContent(locale);
   const year = new Date().getFullYear();
   const quickLinks = [
     { label: d.links.services, href: "/services" },
     { label: d.links.work, href: "/work" },
     { label: d.links.about, href: "/about" },
+    { label: locale === "ar" ? "مريم محبوب" : "Maryam Mehboob", href: "/about/maryam-mehboob" },
     { label: d.links.blog, href: "/blog" },
     { label: d.links.privacy, href: "/privacy" },
     { label: d.links.terms, href: "/terms" },
@@ -101,8 +103,18 @@ export function Footer({ locale }: { locale: Locale }) {
           </address>
         </div>
 
+        {/* Services: every service page is one click from every page */}
+        <nav aria-label={d.links.services} className="relative mt-12 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[14px]">
+          <span className="mono-label text-ink-3">{d.links.services}</span>
+          {services.map((s) => (
+            <Link key={s.slug} href={localeHref(locale, servicePath(s.slug))} className="font-display font-semibold text-navy hover:text-blue">
+              {s.title}
+            </Link>
+          ))}
+        </nav>
+
         {/* Markets: links to the market landing pages from every page */}
-        <nav aria-label={getDict(locale).landing.markets} className="relative mt-12 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[14px]">
+        <nav aria-label={getDict(locale).landing.markets} className="relative mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[14px]">
           <span className="mono-label text-ink-3">{getDict(locale).landing.markets}</span>
           {LANDING_SLUGS.map((sl) => (
             <Link key={sl} href={localeHref(locale, `/${sl}`)} className="font-display font-semibold text-navy hover:text-blue">
