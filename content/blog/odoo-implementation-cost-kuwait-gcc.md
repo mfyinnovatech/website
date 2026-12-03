@@ -46,7 +46,7 @@ When a company in Kuwait or the wider Gulf asks "how much does Odoo cost?", it u
 | Standard | All apps, per user per month | Odoo Online only |
 | Custom | All apps plus Odoo Studio, multi-company, external API | Odoo Online, Odoo.sh or on-premise |
 
-A few details change the final number:
+If you are weighing the free edition, read [Odoo Enterprise vs Community](/blog/odoo-enterprise-vs-community). A few details change the final number:
 
 - **Yearly billing is cheaper than monthly**, and Odoo offers a first-year discount on the users ordered at the start.
 - **Light users** cost less than regular users, which suits staff who only fill in timesheets or approvals.

@@ -17,7 +17,7 @@ export const LANDINGS: Record<
   "odoo-partner-kuwait": {
     market: "KW",
     services: ["erp-odoo", "finance-ops", "automation-cloud", "ai-data"],
-    posts: ["odoo-implementation-cost-kuwait-gcc", "kuwait-qayd-xbrl-financial-statements-2027", "best-odoo-implementation-company-in-kuwait", "odoo-vs-sap-business-one-vs-business-central-gcc"],
+    posts: ["odoo-implementation-cost-kuwait-gcc", "odoo-accounting-kuwait", "best-odoo-implementation-company-in-kuwait", "odoo-enterprise-vs-community"],
     odooApps: true,
   },
   "software-development-company-usa": {

@@ -45,20 +45,23 @@ export const PROOF: Record<string, "videos" | "stories" | "quotes"> = {
    post is also the service that post links back to. */
 export const SERVICE_POSTS: Record<string, string[]> = {
   "erp-odoo": [
+    "odoo-vs-quickbooks",
+    "how-to-migrate-to-odoo",
+    "odoo-enterprise-vs-community",
     "odoo-implementation-cost-kuwait-gcc",
-    "us-distributor-quickbooks-to-erp-case-study",
-    "odoo-vs-sap-business-one-vs-business-central-gcc",
-    "how-long-does-an-erp-implementation-take",
     "best-odoo-implementation-company-in-kuwait",
+    "odoo-vs-sap-business-one-vs-business-central-gcc",
   ],
   "web-saas": ["saas-vs-custom-software-cost-ai-era", "knet-payment-gateway-integration-kuwait"],
   "ai-data": ["ai-in-erp-2026-what-actually-works", "saas-vs-custom-software-cost-ai-era"],
   "automation-cloud": ["knet-payment-gateway-integration-kuwait", "erp-integrations-kuwait-knet-banks-ecommerce", "ai-in-erp-2026-what-actually-works"],
-  "finance-ops": ["kuwait-qayd-xbrl-financial-statements-2027", "why-hr-payroll-implementations-go-over-budget", "how-to-plan-an-erp-budget"],
+  "finance-ops": ["odoo-accounting-kuwait", "kuwait-qayd-xbrl-financial-statements-2027", "why-hr-payroll-implementations-go-over-budget", "how-to-plan-an-erp-budget"],
   "3d": ["3d-product-animation-medical-equipment-case-study"],
 };
 
 const POST_SERVICE: Record<string, string> = {
+  "us-distributor-quickbooks-to-erp-case-study": "erp-odoo",
+  "how-long-does-an-erp-implementation-take": "erp-odoo",
   "how-to-plan-an-erp-budget": "erp-odoo",
   "knet-payment-gateway-integration-kuwait": "automation-cloud",
   "why-erp-projects-go-over-budget": "erp-odoo",

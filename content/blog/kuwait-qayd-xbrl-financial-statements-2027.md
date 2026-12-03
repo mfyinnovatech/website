@@ -95,7 +95,7 @@ Separately, MOCI is moving to require every entity, including sole proprietorshi
 1. **A dedicated XBRL module** that maps Odoo accounts to the taxonomy and exports the file.
 2. **A clean, mapped trial balance** exported from Odoo into the XBRL tool your auditor uses.
 
-Either way, the work that saves the most time sits inside Odoo: account groups that match the IFRS statement lines, a tag or mapping per account, three-decimal KWD, and no off-system adjustments. The same applies to SAP Business One, Business Central and other ERPs.
+Either way, the work that saves the most time sits inside Odoo: account groups that match the IFRS statement lines, a tag or mapping per account, three-decimal KWD, and no off-system adjustments. Our guide to [Odoo accounting in Kuwait](/blog/odoo-accounting-kuwait) covers that setup. The same applies to SAP Business One, Business Central and other ERPs.
 
 ## Not on an ERP? Excel, Tally and QuickBooks
 
