@@ -198,6 +198,7 @@ export const ar: Dict = {
     names: {
       "software-company-kuwait": "شركة برمجيات في الكويت",
       "odoo-partner-kuwait": "شريك أودو في الكويت",
+      "odoo-developer-kuwait": "مبرمج أودو في الكويت",
       "software-development-company-usa": "شركة برمجيات للولايات المتحدة",
       "erp-for-wholesale-distributors": "ERP للموزّعين في أمريكا",
     } as Record<string, string>,

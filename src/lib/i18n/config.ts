@@ -28,6 +28,7 @@ const FULL_LOCALES: readonly Locale[] = ["en", "ar"];
 export const LANDING_LOCALES: Record<string, readonly Locale[]> = {
   "software-company-kuwait": FULL_LOCALES,
   "odoo-partner-kuwait": FULL_LOCALES,
+  "odoo-developer-kuwait": FULL_LOCALES,
   "software-development-company-usa": FULL_LOCALES,
   "erp-for-wholesale-distributors": FULL_LOCALES,
   "odoo-partner-europe": ["en"],

@@ -25,6 +25,12 @@ export const LANDINGS: Record<
     posts: ["odoo-partner-vs-odoo-direct-vs-freelancer", "odoo-implementation-cost-kuwait-gcc", "odoo-accounting-kuwait", "best-odoo-implementation-company-in-kuwait"],
     odooApps: true,
   },
+  "odoo-developer-kuwait": {
+    market: "KW",
+    services: ["erp-odoo", "automation-cloud", "finance-ops", "ai-data"],
+    posts: ["odoo-developer-vs-functional-vs-techno-functional-consultant", "odoo-partner-vs-odoo-direct-vs-freelancer", "how-to-migrate-to-odoo", "knet-payment-gateway-integration-kuwait"],
+    odooApps: true,
+  },
   "software-development-company-usa": {
     market: "US",
     services: ["web-saas", "mobile", "ai-data", "erp-odoo", "3d", "automation-cloud"],

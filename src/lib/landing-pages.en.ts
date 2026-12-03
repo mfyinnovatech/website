@@ -71,6 +71,35 @@ export const landingPagesEn: Record<string, LandingCopy> = {
       { q: "Can Odoo run payroll for a Kuwaiti company?", a: "Yes, with Kuwait-specific salary rules for end-of-service indemnity, leave and PIFSS contributions for Kuwaiti employees. We configure and test them with a parallel payroll run; confirm current contribution rates with PIFSS or your advisor." },
     ],
   },
+  "odoo-developer-kuwait": {
+    seoTitle: "Odoo Developer in Kuwait: Custom Modules & Consultants",
+    metaDescription:
+      "Odoo developers, functional and techno-functional consultants for companies in Kuwait: custom modules, KNET and bank integrations, fixes, upgrades and support.",
+    eyebrow: "Odoo development · Kuwait",
+    h1: "Odoo developers and consultants for companies in Kuwait.",
+    lead: "One team for the code and the process: Odoo development, functional consulting and techno-functional support, from an official Odoo partner that answers on WhatsApp.",
+    answer:
+      "MFY Innovatech provides Odoo development and consulting to companies in Kuwait. Functional work covers workshops, configuration, testing and training. Technical work covers custom modules, reports, integrations such as KNET and banks, data migration and upgrades. Techno-functional work joins the two, so the person who understands the process also understands the code. You get a team rather than one freelancer, with a written scope before work starts. WhatsApp: +965 5566 3826.",
+    pointsLabel: "Three roles, one team",
+    pointsTitle: "The right Odoo skill for the problem in front of you.",
+    points: [
+      { title: "Odoo functional consulting", text: "Process workshops, app configuration, chart of accounts, Arabic and English documents, user testing and training, with standard Odoo used wherever it fits." },
+      { title: "Odoo development", text: "Custom modules, PDF reports, approval flows, API integrations, KNET and bank connections, performance fixes and code that can be upgraded." },
+      { title: "Techno-functional support", text: "One conversation for problems that cross the line between setup and code, such as wrong stock valuation, payroll rules or a failing integration." },
+      { title: "Rescue and upgrades", text: "We review a system another team built, list what to keep, fix what is broken and plan the move to a supported Odoo version." },
+    ],
+    servicesTitle: "What our Odoo team can take on.",
+    faqs: [
+      { q: "How do I find a good Odoo developer in Kuwait?", a: "Ask for modules they built and still maintain, how they test, who owns the source code and what happens at the next Odoo upgrade. Give every candidate the same small paid task on a copy of your system. A good developer will first ask whether standard Odoo already does it." },
+      { q: "What is the difference between an Odoo functional and a technical consultant?", a: "A functional consultant understands your process and configures Odoo to fit it. A technical consultant or developer writes the code: modules, reports, integrations and migrations. Most projects start with functional work, and development follows only for the gaps." },
+      { q: "What does an Odoo techno-functional consultant do?", a: "A techno-functional consultant does both at a practical level: gathers the requirement, configures the app, and makes or reviews smaller code changes. It suits support and mid-sized changes. Large modules or a full finance rollout still need specialists." },
+      { q: "Can you work with our in-house Odoo developer?", a: "Yes. We can take a defined part, such as a module, an integration, an upgrade or a code review, and agree in writing who owns what." },
+      { q: "Can you take over from a freelancer who left?", a: "Yes. We start with access, backups and the source code, then review the modules, the version and the open problems, and give you a written list of priorities before changing anything." },
+      { q: "Can custom modules run on Odoo Online?", a: "No. Odoo's documentation says Odoo Online is not compatible with custom modules, so custom code needs Odoo.sh or your own server. We confirm your hosting before writing any code." },
+      { q: "Which Odoo apps do you work with?", a: "Sales, CRM, purchasing, inventory, accounting, manufacturing, point of sale, e-commerce, projects, HR and payroll, including Kuwait needs such as three-decimal dinars, bilingual documents, KNET and end-of-service." },
+      { q: "Are you hiring Odoo developers or consultants?", a: "This page is for companies that need Odoo work done. If you are looking for a job or collaboration, use the contact form and mention your Odoo experience." },
+    ],
+  },
   "software-development-company-usa": {
     seoTitle: "Software Development Company for US Businesses",
     metaDescription:

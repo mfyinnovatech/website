@@ -195,6 +195,7 @@ export const en = {
     names: {
       "software-company-kuwait": "Software company in Kuwait",
       "odoo-partner-kuwait": "Odoo partner in Kuwait",
+      "odoo-developer-kuwait": "Odoo developer in Kuwait",
       "software-development-company-usa": "Software company for the USA",
       "erp-for-wholesale-distributors": "ERP for US distributors",
       "odoo-partner-europe": "Odoo partner for Europe",

@@ -87,6 +87,8 @@ Two practical limits:
 1. **Hosting.** Odoo's documentation states that [Odoo Online is incompatible with custom modules](https://www.odoo.com/documentation/19.0/administration/odoo_online.html) and with Apps Store modules. If the freelancer plans to write code, you need Odoo.sh or your own server, which changes cost and responsibility.
 2. **Hiring Odoo's people.** The Enterprise agreement has a non-solicitation clause: for the term of the agreement and 12 months after, customer and Odoo agree not to offer engagement to each other's employees or contractors involved in the service, with a EUR 30,000 payment if a breach leads to that person leaving. Do not plan to take your Odoo consultant on as a freelancer.
 
+Not sure which skill you need? See [Odoo developer vs functional vs techno-functional consultant](/blog/odoo-developer-vs-functional-vs-techno-functional-consultant).
+
 ## Will Odoo support you if a freelancer implemented it?
 
 **Yes, for the standard product. Odoo's support comes with the Enterprise subscription, not with the company that implemented it.** You will read the opposite on some partner websites. The agreement says:

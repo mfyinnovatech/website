@@ -72,6 +72,12 @@ O2 ZATCA, O3 UAE e-invoicing, O4 Odoo in Arabic (no competitor does this well), 
 4. Migrate to Odoo — done 3 Dec 2026 (/blog/how-to-migrate-to-odoo)
 5. Odoo vs QuickBooks — done 3 Dec 2026 (/blog/odoo-vs-quickbooks)
 6. Odoo partner vs Odoo direct vs freelancer — done 3 Dec 2026 (/blog/odoo-partner-vs-odoo-direct-vs-freelancer)
-7. then the rest of the existing O/M rotation
+7. Odoo topic map below, HIGH first, alternating with the O/M rotation in seo-content-plan.md
+
+### Odoo topic map (3 Dec 2026, owner asked to cover every Odoo audience)
+Demand = Google autocomplete, Kuwait, 3 Dec 2026 (no volumes). "functional" and "techno-functional consultant" searches are mostly job seekers (jobs, salary, course), so one buyer page covers the roles: /odoo-developer-kuwait, plus the roles article (both done 3 Dec). No near-duplicate pages per job title or city.
+- HIGH: Odoo customization: cost and when to avoid it ("odoo customization services", "odoo customization cost"); Odoo upgrade to 20 ("odoo upgrade service", "odoo upgrade to 20", Odoo 17 standard support ended Sept 2026); Odoo support after go-live / rescue (= O8); Odoo WhatsApp integration ("odoo whatsapp integration"); نظام أودو المحاسبي (Arabic-first accounting guide); Odoo for construction and contracting ("odoo construction", نظام اودو للمقاولات); Odoo for restaurants ("odoo restaurant pos", نظام اودو للمطاعم); Odoo POS Kuwait (= M3)
+- MEDIUM: Odoo integrations and API; Odoo hosting (Online vs Odoo.sh vs own server); Odoo inventory (نظام اودو للمخازن); Odoo HR (نظام اودو للموارد البشرية); Odoo manufacturing; Odoo real estate; Odoo e-commerce and mobile app; Odoo AI in Odoo 20; Odoo CRM
+- SKIP: salary, jobs, courses, interview questions, certification (job seekers, not buyers)
 
 Each article: Phase 3 top-5 SERP review first (what all cover / what 1–2 cover / what nobody covers), outline for approval, then write EN + AR.
