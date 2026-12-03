@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { ArrowRight, ArrowUpRight, Check } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Stage } from "@/components/ui/Stage";
@@ -8,7 +9,7 @@ import { DirectContact } from "@/components/sections/DirectContact";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { site } from "@/lib/content";
 import { formatDate, getAllPosts } from "@/lib/blog";
-import { getContent, isLocale, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
+import { getContent, isLocale, isAvailable, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
 import { FOUNDER_ID, ORG_ID, pageGraph, pageUrl } from "@/lib/seo";
 import { AUTHOR_FACTS, AUTHOR_PATH, getAuthor } from "@/lib/author";
 
@@ -36,6 +37,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 export default async function AuthorPage({ params }: { params: Promise<Params> }) {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : "en";
+  if (!isAvailable(locale, AUTHOR_PATH)) notFound();
   const a = getAuthor(locale);
   const founder = getContent(locale).team[0];
   const L = (p: string) => localeHref(locale, p);

@@ -1,12 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { notFound } from "next/navigation";
 import { ArrowUpRight } from "lucide-react";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { Stagger, StaggerItem } from "@/components/ui/Reveal";
 import { Stage } from "@/components/ui/Stage";
 import { formatDate, getAllPosts } from "@/lib/blog";
 import { site } from "@/lib/content";
-import { getDict, isLocale, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
+import { getDict, isLocale, isAvailable, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { pageGraph, pageUrl } from "@/lib/seo";
 
@@ -32,6 +33,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
 export default async function BlogIndex({ params }: { params: Promise<Params> }) {
   const { locale: raw } = await params;
   const locale: Locale = isLocale(raw) ? raw : "en";
+  if (!isAvailable(locale, path)) notFound();
   const d = getDict(locale).blog;
   const posts = getAllPosts(locale);
   const [featured, ...rest] = posts;

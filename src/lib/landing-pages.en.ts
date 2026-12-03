@@ -123,4 +123,30 @@ export const landingPagesEn: Record<string, LandingCopy> = {
       { q: "Do you work with distributors anywhere in the United States?", a: "Yes. MFYINNOVATECH LLC is registered in the United States and works remote-first with clients across the country, with meeting and support hours agreed to overlap with your time zone." },
     ],
   },
+  "odoo-partner-europe": {
+    seoTitle: "Odoo Partner for Europe: ERP Implementation & Support",
+    metaDescription:
+      "Official Odoo partner for European companies: ERP implementation, custom modules, multi-currency accounting and integrations, delivered remotely in English.",
+    eyebrow: "Europe",
+    h1: "An Odoo partner for European companies that work across borders.",
+    lead: "Odoo ERP implementation, customisation and support for companies in the Netherlands, Ireland, the Nordics, Switzerland, Austria, Belgium and the rest of Europe, from one remote team.",
+    answer:
+      "MFY Innovatech is an official Odoo partner that implements, customises and supports Odoo for European companies. We set up sales, inventory, purchasing, accounting and HR with multi-currency and multi-company structures, configure Odoo's country localization with your accountant, and connect the online stores, banks and tools you already use. Projects run remotely in English, with hours agreed to overlap with your working day.",
+    pointsLabel: "Built for Europe",
+    pointsTitle: "One system, several countries, one set of books.",
+    points: [
+      { title: "Multi-company and multi-currency", text: "Entities in different countries in one database, with intercompany transactions, exchange rates and consolidated reporting set up before the first invoice." },
+      { title: "Your country's localization", text: "Odoo ships chart of accounts, VAT and e-invoicing packages per country. We configure the one your entity needs and have your accountant check it before go-live." },
+      { title: "A written, phased scope", text: "Apps, integrations, data to migrate and what done means for each phase, agreed in writing before configuration starts." },
+      { title: "European hours", text: "Meetings and support hours are agreed per project so they overlap with your working day." },
+    ],
+    servicesTitle: "Services around your Odoo system.",
+    faqs: [
+      { q: "Is MFY Innovatech based in Europe?", a: "No. MFYINNOVATECH LLC is registered in the United States and works remote-first. We have clients in European countries including Germany, France, the Netherlands, Greece and Romania, and agree overlap hours per project." },
+      { q: "Which European languages do you work in?", a: "Projects run in English. Odoo's interface and customer documents can be set up in your users' languages, and this website is available in German, French, Spanish and Italian." },
+      { q: "Can you set up VAT and e-invoicing for my country?", a: "We configure Odoo's localization for your country, test it with real documents and have your accountant confirm the tax setup. Rules and dates differ by country and change, so we check the current ones when the scope is written." },
+      { q: "Can you take over an Odoo system another partner set up?", a: "Yes. We audit the current configuration, data and customisations, agree what to keep, and fix what is wrong before adding anything new." },
+      { q: "How long does an Odoo implementation take?", a: "A focused first phase typically goes live in 8 to 14 weeks. Clean data, a written scope and an owner inside the company matter more than the software." },
+    ],
+  },
 };

@@ -8,7 +8,7 @@ import { ArrowUpRight, Menu, X } from "lucide-react";
 import { Logo } from "@/components/ui/Logo";
 import { useLocale } from "@/components/i18n/LocaleProvider";
 import { LanguageSwitch } from "@/components/i18n/LanguageSwitch";
-import { splitLocale } from "@/lib/i18n";
+import { splitLocale } from "@/lib/i18n/config";
 
 /* Header: the logo lockup sits on its own at the page's left edge; the floating
    pill in the centre carries the links and the CTA (68px, 8px padding, 100px
@@ -17,7 +17,7 @@ export function Nav() {
   const [open, setOpen] = useState(false);
   const [onDark, setOnDark] = useState(false);
   const pathname = usePathname();
-  const { d, c, nav, href } = useLocale();
+  const { d, c, nav, href, locale } = useLocale();
   const site = c.site;
 
   /* Swap the logo to white whenever the surface under it is dark: either an element
@@ -135,13 +135,16 @@ export function Nav() {
         </Link>
 
         {/* Centre pill: links + CTA (desktop) */}
-        <div className={`pointer-events-auto hidden h-[68px] gap-7 p-2 ps-8 lg:flex ${pillClass}`}>
-          <nav aria-label="Primary" className="flex items-center gap-[28px]">
+        <div className={`pointer-events-auto hidden h-[68px] gap-5 p-2 ps-6 lg:flex xl:gap-7 xl:ps-8 ${pillClass}`}>
+          <nav aria-label="Primary" className="flex items-center gap-5 xl:gap-[28px]">
             {nav.map((item) => (
               <Link
                 key={item.href}
                 href={href(item.href)}
-                className={`font-display text-[15px] font-semibold leading-6 transition-colors duration-150 ${
+                className={`whitespace-nowrap font-display text-[15px] font-semibold leading-6 transition-colors duration-150 ${
+                  /* The logo already links home; longer languages need the room at this width */
+                  item.href === "/" && locale !== "en" ? "hidden xl:block " : ""
+                }${
                   isActive(item.href) ? "text-blue" : "text-navy hover:text-blue"
                 }`}
               >
@@ -210,11 +213,11 @@ export function Nav() {
                     </li>
                   ))}
                 </ul>
-                <div className="mt-2 flex items-center justify-between px-4 pb-2 pt-3">
+                <div className="mt-2 flex flex-col gap-4 px-4 pb-2 pt-3">
                   <a href={`mailto:${site.email}`} className="font-mono text-[11px] uppercase tracking-[0.12em] text-ink-3">
                     {site.email}
                   </a>
-                  <LanguageSwitch className="text-navy" />
+                  <LanguageSwitch variant="list" />
                 </div>
               </motion.div>
             )}

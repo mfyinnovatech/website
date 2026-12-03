@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import { Sora, Source_Sans_3, DM_Mono, IBM_Plex_Sans_Arabic } from "next/font/google";
 import "../globals.css";
 import { site } from "@/lib/content";
-import { dirOf, getDict, isLocale, languageAlternates, locales, type Locale } from "@/lib/i18n";
+import { OG_LOCALES, dirOf, getClientContent, getClientDict, getDict, getNav, isLocale, languageAlternates, locales, type Locale } from "@/lib/i18n";
 import { LocaleProvider } from "@/components/i18n/LocaleProvider";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { organizationGraph } from "@/lib/seo";
@@ -21,6 +21,15 @@ const mono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--
 /* Arabic: only the two weights the RTL styles use (400 body, 700 headings), which
    halves the font files Arabic pages download. Not preloaded: English pages never use it. */
 const arabic = IBM_Plex_Sans_Arabic({ subsets: ["arabic", "latin"], weight: ["400", "700"], variable: "--font-arabic", display: "swap", preload: false });
+
+const KEYWORDS: Record<Locale, string[]> = {
+  en: ["Odoo partner", "Odoo implementation", "ERP implementation", "custom software development", "AI development", "3D product animation", "Flutter app development", "MFY Innovatech"],
+  ar: ["شريك Odoo", "تنفيذ Odoo", "تطبيق ERP", "تطوير برمجيات مخصصة", "الذكاء الاصطناعي", "رسوم ثلاثية الأبعاد للمنتجات", "تطوير تطبيقات Flutter", "Odoo الكويت", "MFY Innovatech"],
+  de: ["Odoo Partner", "Odoo Implementierung", "ERP Einführung", "Individualsoftware", "KI-Entwicklung", "3D-Produktanimation", "App-Entwicklung", "MFY Innovatech"],
+  fr: ["partenaire Odoo", "intégrateur Odoo", "intégration ERP", "développement logiciel sur mesure", "développement IA", "animation 3D produit", "développement application mobile", "MFY Innovatech"],
+  es: ["partner Odoo", "implantación Odoo", "ERP para empresas", "desarrollo de software a medida", "desarrollo de IA", "animación 3D de producto", "desarrollo de apps", "MFY Innovatech"],
+  it: ["partner Odoo", "implementazione Odoo", "gestionale ERP", "sviluppo software su misura", "sviluppo IA", "animazione 3D prodotto", "sviluppo app", "MFY Innovatech"],
+};
 
 type Params = { locale: string };
 
@@ -45,16 +54,13 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title: d.meta.title,
       description: d.meta.description,
       url: home,
-      locale: locale === "ar" ? "ar_KW" : "en_US",
-      alternateLocale: locale === "ar" ? ["en_US"] : ["ar_KW"],
+      locale: OG_LOCALES[locale],
+      alternateLocale: locales.filter((l) => l !== locale).map((l) => OG_LOCALES[l]),
       images: [{ url: "/og-default.png", width: 1200, height: 630, alt: d.meta.ogAlt }],
     },
     twitter: { card: "summary_large_image", title: d.meta.title, description: d.meta.description, images: ["/og-default.png"] },
     robots: { index: true, follow: true },
-    keywords:
-      locale === "ar"
-        ? ["شريك Odoo", "تنفيذ Odoo", "تطبيق ERP", "تطوير برمجيات مخصصة", "الذكاء الاصطناعي", "رسوم ثلاثية الأبعاد للمنتجات", "تطوير تطبيقات Flutter", "Odoo الكويت", "MFY Innovatech"]
-        : ["Odoo partner", "Odoo implementation", "ERP implementation", "custom software development", "AI development", "3D product animation", "Flutter app development", "MFY Innovatech"],
+    keywords: KEYWORDS[locale],
     alternates: { canonical: home, languages: languageAlternates(site.url, "/") },
     /* Chrome's "Translate this page?" bar produces a machine-translated copy of the
        Arabic pages. We have a real English site, so point people to the switch instead. */
@@ -74,7 +80,7 @@ export default async function RootLayout({ children, params }: { children: React
     <html lang={locale} dir={dir} className={`${sora.variable} ${source.variable} ${mono.variable} ${arabic.variable} h-full`}>
       <body className="min-h-full flex flex-col">
         <JsonLd data={{ "@context": "https://schema.org", "@graph": organizationGraph(locale) }} />
-        <LocaleProvider locale={locale}>
+        <LocaleProvider locale={locale} d={getClientDict(locale)} c={getClientContent(locale)} nav={getNav(locale)}>
           <VideoLightboxProvider>
             <Nav />
             <main className="flex-1">{children}</main>

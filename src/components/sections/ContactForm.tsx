@@ -147,7 +147,7 @@ export function ContactForm() {
             ))}
             <Row label={t.rowWhatsApp}>
               <a
-                href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(d.direct.prefill(t.metaTitle))}`}
+                href={`https://wa.me/${site.whatsapp}?text=${encodeURIComponent(d.direct.prefill.replace("{topic}", t.metaTitle))}`}
                 target="_blank"
                 rel="noopener"
                 dir="ltr"

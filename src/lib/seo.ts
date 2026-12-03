@@ -1,5 +1,5 @@
 import { site } from "@/lib/content";
-import { getContent, getDict, localeHref, type Locale } from "@/lib/i18n";
+import { getContent, getDict, localeHref, locales, type Locale } from "@/lib/i18n";
 import { servicePath } from "@/lib/service-pages";
 import { AUTHOR_FACTS, AUTHOR_PATH } from "@/lib/author";
 
@@ -28,7 +28,7 @@ export function pageUrl(locale: Locale, path: string) {
 }
 
 /* Client countries named on the site (presence section and FAQ) */
-const AREA_SERVED = ["US", "CA", "DE", "GR", "RO", "AE", "SA", "QA", "KW", "AU"];
+const AREA_SERVED = ["US", "CA", "DE", "FR", "NL", "GR", "RO", "AE", "SA", "QA", "KW", "AU"];
 
 export function organizationGraph(locale: Locale) {
   const c = getContent(locale);
@@ -114,7 +114,7 @@ export function organizationGraph(locale: Locale) {
       url: site.url,
       name: site.name,
       publisher: { "@id": ORG_ID },
-      inLanguage: ["en", "ar"],
+      inLanguage: [...locales],
     },
   ];
 }

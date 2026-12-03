@@ -29,7 +29,7 @@ export function DirectContact({ locale, topic, className = "" }: { locale: Local
       <p className="mt-3 max-w-xl text-white/70">{t.text}</p>
       <div className="mt-6 flex flex-wrap gap-3">
         <a
-          href={whatsappHref(site.whatsapp, t.prefill(topic))}
+          href={whatsappHref(site.whatsapp, t.prefill.replace("{topic}", topic))}
           target="_blank"
           rel="noopener"
           className="btn bg-[#25D366] text-navy hover:bg-white"

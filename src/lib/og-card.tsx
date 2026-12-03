@@ -60,7 +60,7 @@ export async function ogCard({ eyebrow, title, locale }: { eyebrow: string; titl
         </div>
         <div style={{ display: "flex", justifyContent: "space-between", marginTop: 44, fontSize: 24, color: "#aeb9e3" }}>
           <div style={{ display: "flex" }}>mfyinnova.tech</div>
-          <div style={{ display: "flex", color: "#fff" }}>Kuwait · USA · Worldwide</div>
+          <div style={{ display: "flex", color: "#fff" }}>{locale === "en" ? "Kuwait · USA · Worldwide" : "Europe · USA · Worldwide"}</div>
         </div>
       </div>
     ),

@@ -122,7 +122,7 @@ export const en = {
     label: "What clients wrote",
     prev: "Previous testimonial",
     next: "Next testimonial",
-    stars: (n: number) => `${n} out of 5 stars`,
+    stars: "{n} out of 5 stars",
     outOf: "/ 5",
   },
   presence: {
@@ -197,6 +197,7 @@ export const en = {
       "odoo-partner-kuwait": "Odoo partner in Kuwait",
       "software-development-company-usa": "Software company for the USA",
       "erp-for-wholesale-distributors": "ERP for US distributors",
+      "odoo-partner-europe": "Odoo partner for Europe",
     } as Record<string, string>,
   },
   direct: {
@@ -208,7 +209,7 @@ export const en = {
     callPakistan: "Pakistan",
     email: "Email",
     form: "Send a project brief",
-    prefill: (topic: string) => `Hi MFY Innovatech, I'm reading "${topic}" on your website and would like to talk about a project.`,
+    prefill: "Hi MFY Innovatech, I'm reading \"{topic}\" on your website and would like to talk about a project.",
   },
   brandVideo: {
     eyebrow: "Watch · 2 min",

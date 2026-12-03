@@ -7,7 +7,7 @@ import { ArrowUpRight } from "lucide-react";
 import { Reveal } from "@/components/ui/Reveal";
 import { OdooPanel } from "@/components/brand/OdooPanel";
 import { useLocale } from "@/components/i18n/LocaleProvider";
-import { servicePath } from "@/lib/service-pages";
+import { servicePath } from "@/lib/service-paths";
 
 const ease = [0.16, 1, 0.3, 1] as const;
 

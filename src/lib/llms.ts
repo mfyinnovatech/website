@@ -1,9 +1,9 @@
 import { site } from "@/lib/content";
 import { getAllPosts, getPost } from "@/lib/blog";
-import { getContent, getDict } from "@/lib/i18n";
+import { getContent, getDict, isAvailable, LOCALE_NAMES, locales } from "@/lib/i18n";
 import { pageUrl } from "@/lib/seo";
 import { servicePath } from "@/lib/service-pages";
-import { LANDING_SLUGS, getLanding } from "@/lib/landing-pages";
+import { landingSlugs, getLanding } from "@/lib/landing-pages";
 
 /* ─────────────────────────────────────────────
    llms.txt (llmstxt.org): a plain-Markdown briefing for AI assistants and
@@ -53,9 +53,13 @@ export function buildLlmsTxt({ full = false } = {}) {
   L.push("");
 
   L.push("## By market", "");
-  for (const sl of LANDING_SLUGS) {
-    const p = getLanding("en", sl)!;
-    L.push(`- [${p.seoTitle}](${pageUrl("en", `/${sl}`)}): ${p.answer} Arabic: ${pageUrl("ar", `/${sl}`)}`);
+  for (const l of locales) {
+    if (l === "ar") continue; // listed next to the English page
+    for (const sl of landingSlugs(l)) {
+      const p = getLanding(l, sl)!;
+      const arabic = isAvailable("ar", `/${sl}`) ? ` Arabic: ${pageUrl("ar", `/${sl}`)}` : "";
+      L.push(`- [${p.seoTitle}](${pageUrl(l, `/${sl}`)}): ${p.answer}${arabic}`);
+    }
   }
   L.push("");
 
@@ -69,6 +73,10 @@ export function buildLlmsTxt({ full = false } = {}) {
     ["/contact", "Contact", d.contact.metaDescription],
   ];
   for (const [p, name, desc] of pages) L.push(`- [${name}](${pageUrl("en", p)}): ${desc} Arabic: ${pageUrl("ar", p)}`);
+  L.push("");
+
+  L.push("## Other languages", "");
+  for (const l of locales) if (l !== "en") L.push(`- [${LOCALE_NAMES[l]}](${pageUrl(l, "/")})`);
   L.push("");
 
   L.push("## Articles", "");

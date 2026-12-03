@@ -1,8 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
-import { defaultLocale, isLocale, LOCALE_COOKIE, type Locale } from "@/lib/i18n/config";
+import { defaultLocale, isAvailable, isLocale, LOCALE_COOKIE, type Locale } from "@/lib/i18n/config";
 
 /* Locale routing.
-   - /ar/...  → Arabic (served as-is)
+   - /ar/..., /de/..., /fr/..., /es/..., /it/... → served as-is
    - /en/...  → redirected to the bare path (English is canonical at the root)
    - /...     → English by default, rewritten internally to /en/.... A visitor
                 is sent to /ar only when they chose Arabic before (cookie) or,
@@ -27,9 +27,16 @@ export function proxy(req: NextRequest) {
 
   const first = pathname.split("/")[1];
 
-  // Explicit non-default locale prefix (/ar): serve it. Visiting a URL is not
+  // Explicit non-default locale prefix: serve it. Visiting a URL is not
   // a language choice, so no cookie is written here; only the switch does that.
   if (isLocale(first) && first !== defaultLocale) {
+    // Blog and founder profile exist only in some languages: send the rest to English.
+    const bare = pathname.slice(first.length + 1) || "/";
+    if (!isAvailable(first, bare) && isAvailable(defaultLocale, bare)) {
+      const url = req.nextUrl.clone();
+      url.pathname = bare;
+      return NextResponse.redirect(url, 307);
+    }
     return NextResponse.next();
   }
 
@@ -45,7 +52,7 @@ export function proxy(req: NextRequest) {
   // choice does NOT redirect: the site's default stays English for everyone else.
   const cookie = req.cookies.get(LOCALE_COOKIE)?.value;
   let locale: Locale = defaultLocale;
-  if (cookie !== "en" && prefersArabic(req.headers.get("accept-language"))) {
+  if (cookie !== "en" && isAvailable("ar", pathname) && prefersArabic(req.headers.get("accept-language"))) {
     locale = "ar";
   }
 

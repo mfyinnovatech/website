@@ -8,7 +8,7 @@ import { Stage } from "@/components/ui/Stage";
 import { formatDate, getAllPosts, getPost, getRelatedPosts, hasTranslation } from "@/lib/blog";
 import { serviceForPost, servicePath } from "@/lib/service-pages";
 import { site } from "@/lib/content";
-import { getContent, getDict, isLocale, localeHref, locales, type Locale } from "@/lib/i18n";
+import { OG_LOCALES, getContent, getDict, isLocale, localeHref, locales, type Locale } from "@/lib/i18n";
 import { JsonLd } from "@/components/seo/JsonLd";
 import { DirectContact } from "@/components/sections/DirectContact";
 import { AUTHOR_PATH, getAuthor } from "@/lib/author";
@@ -17,6 +17,8 @@ import { breadcrumbs, FOUNDER_ID, ORG_ID, WEBSITE_ID, ogImages, pageUrl } from "
 
 type Params = { slug: string; locale: string };
 
+/* The same slugs for every locale: an empty list for one locale makes the whole
+   route reject all slugs. Locales without a blog are redirected by the proxy. */
 export function generateStaticParams(): { slug: string }[] {
   return getAllPosts().map((p) => ({ slug: p.slug }));
 }
@@ -45,7 +47,7 @@ export async function generateMetadata({ params }: { params: Promise<Params> }):
       title,
       description: post.description,
       siteName: site.name,
-      locale: locale === "ar" ? "ar_KW" : "en_US",
+      locale: OG_LOCALES[locale],
       publishedTime: post.date,
       modifiedTime: post.updated ?? post.date,
       authors: [post.author],

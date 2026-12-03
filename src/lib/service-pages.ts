@@ -1,21 +1,14 @@
 import type { Locale } from "@/lib/i18n/config";
 import { servicePagesEn, type ServicePageCopy } from "./service-pages.en";
 import { servicePagesAr } from "./service-pages.ar";
+import { servicePagesDe } from "./service-pages.de";
+import { servicePagesFr } from "./service-pages.fr";
+import { servicePagesEs } from "./service-pages.es";
+import { servicePagesIt } from "./service-pages.it";
 
 export type { ServicePageCopy };
 
-/* URL segment for each service's own page, chosen for the search phrase it targets:
-   /services/<segment> (English) and /ar/services/<segment> (Arabic). */
-export const SERVICE_PATHS: Record<string, string> = {
-  "web-saas": "custom-software-development",
-  mobile: "mobile-app-development",
-  "ai-data": "ai-data-solutions",
-  "erp-odoo": "erp-implementation",
-  "3d": "3d-product-animation",
-  "automation-cloud": "automation-cloud-integrations",
-  "finance-ops": "finance-operations",
-  growth: "digital-growth",
-};
+export { SERVICE_PATHS, servicePath, slugForPath } from "./service-paths";
 
 /* Related services shown at the foot of each page */
 export const RELATED: Record<string, string[]> = {
@@ -77,12 +70,15 @@ export function serviceForPost(postSlug: string): string | undefined {
   return POST_SERVICE[postSlug] ?? Object.keys(SERVICE_POSTS).find((k) => SERVICE_POSTS[k].includes(postSlug));
 }
 
-export const servicePath = (slug: string) => `/services/${SERVICE_PATHS[slug]}`;
-
-export function slugForPath(segment: string) {
-  return Object.keys(SERVICE_PATHS).find((k) => SERVICE_PATHS[k] === segment);
-}
+const pages: Record<Locale, Record<string, ServicePageCopy>> = {
+  en: servicePagesEn,
+  ar: servicePagesAr,
+  de: servicePagesDe,
+  fr: servicePagesFr,
+  es: servicePagesEs,
+  it: servicePagesIt,
+};
 
 export function getServicePage(locale: Locale, slug: string): ServicePageCopy {
-  return (locale === "ar" ? servicePagesAr : servicePagesEn)[slug];
+  return pages[locale][slug];
 }

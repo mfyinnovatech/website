@@ -1,13 +1,14 @@
 import fs from "node:fs";
 import path from "node:path";
 import matter from "gray-matter";
-import type { Locale } from "@/lib/i18n/config";
+import { isAvailable, type Locale } from "@/lib/i18n/config";
 
 /* ─────────────────────────────────────────────
    Blog — file-based. English posts live in /content/blog, Arabic
    translations in /content/blog/ar with the SAME file name (slug).
    A post without an Arabic file falls back to the English text so the
    Arabic site never shows a hole; the sitemap only lists real translations.
+   The European languages have no blog yet, so they show no posts at all.
    ───────────────────────────────────────────── */
 
 export type PostMeta = {
@@ -84,7 +85,7 @@ export function getAllPosts(locale: Locale = "en"): PostMeta[] {
   return slugs()
     .map((slug) => {
       const own = readFile(slug, locale);
-      const src = own ?? readFile(slug, "en");
+      const src = own ?? (isAvailable(locale, "/blog") ? readFile(slug, "en") : null);
       if (!src) return null;
       return toMeta(slug, src.data, src.content, own ? locale : "en");
     })
@@ -96,7 +97,7 @@ export function getAllPosts(locale: Locale = "en"): PostMeta[] {
 export function getPost(slug: string, locale: Locale = "en"): Post | null {
   if (!/^[a-z0-9-]+$/i.test(slug)) return null;
   const own = readFile(slug, locale);
-  const src = own ?? readFile(slug, "en");
+  const src = own ?? (isAvailable(locale, "/blog") ? readFile(slug, "en") : null);
   if (!src) return null;
   return { ...toMeta(slug, src.data, src.content, own ? locale : "en"), content: src.content };
 }

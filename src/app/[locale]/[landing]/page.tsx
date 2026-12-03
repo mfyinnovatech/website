@@ -18,14 +18,14 @@ import { getPost } from "@/lib/blog";
 import { getContent, getDict, isLocale, languageAlternates, localeHref, type Locale } from "@/lib/i18n";
 import { ORG_ID, ogImages, pageGraph, pageUrl } from "@/lib/seo";
 import { servicePath } from "@/lib/service-pages";
-import { LANDINGS, LANDING_SLUGS, getLanding } from "@/lib/landing-pages";
+import { LANDINGS, MARKET_PLACE, getLanding, landingSlugs } from "@/lib/landing-pages";
 
 type Params = { locale: string; landing: string };
 
 export const dynamicParams = false;
 
-export function generateStaticParams(): { landing: string }[] {
-  return LANDING_SLUGS.map((landing) => ({ landing }));
+export function generateStaticParams({ params }: { params: { locale: string } }): { landing: string }[] {
+  return landingSlugs(isLocale(params.locale) ? params.locale : "en").map((landing) => ({ landing }));
 }
 
 function resolve(raw: Params) {
@@ -58,7 +58,6 @@ export default async function LandingPage({ params }: { params: Promise<Params> 
   const url = pageUrl(locale, path);
   const L = (h: string) => localeHref(locale, h);
   const posts = cfg.posts.map((p) => getPost(p, locale)).filter((p): p is NonNullable<typeof p> => !!p);
-  const marketName = cfg.market === "KW" ? "Kuwait" : "United States";
 
   const ld = pageGraph(locale, {
     type: "WebPage",
@@ -74,7 +73,7 @@ export default async function LandingPage({ params }: { params: Promise<Params> 
         name: page.seoTitle,
         description: page.answer,
         provider: { "@id": ORG_ID },
-        areaServed: { "@type": "Country", name: marketName },
+        areaServed: MARKET_PLACE[cfg.market],
         availableChannel: {
           "@type": "ServiceChannel",
           serviceUrl: url,
@@ -100,7 +99,7 @@ export default async function LandingPage({ params }: { params: Promise<Params> 
     ],
   });
 
-  const wa = whatsappHref(s.whatsapp, d.direct.prefill(page.seoTitle));
+  const wa = whatsappHref(s.whatsapp, d.direct.prefill.replace("{topic}", page.seoTitle));
 
   return (
     <>

@@ -50,7 +50,7 @@ export function Quotes({ num = "07" }: { num?: string }) {
                 className="text-center"
               >
                 {t.rating && (
-                  <div className="mb-6 flex items-center justify-center gap-1" aria-label={q.stars(t.rating)}>
+                  <div className="mb-6 flex items-center justify-center gap-1" aria-label={q.stars.replace("{n}", String(t.rating))}>
                     {Array.from({ length: 5 }).map((_, k) => (
                       <Star key={k} size={20} className={k < t.rating! ? "fill-blue text-blue" : "fill-line text-line"} />
                     ))}

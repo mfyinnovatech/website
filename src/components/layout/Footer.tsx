@@ -4,7 +4,7 @@ import { Logo } from "@/components/ui/Logo";
 import { BackToTop } from "./BackToTop";
 import { getContent, getDict, localeHref, type Locale } from "@/lib/i18n";
 import { LanguageSwitch } from "@/components/i18n/LanguageSwitch";
-import { LANDING_SLUGS } from "@/lib/landing-pages";
+import { landingSlugs } from "@/lib/landing-pages";
 import { servicePath } from "@/lib/service-pages";
 
 /* Footer — light ground, faded lockup behind a centred mark tile, "Get connected"
@@ -22,6 +22,7 @@ export function Footer({ locale }: { locale: Locale }) {
     { label: d.links.blog, href: "/blog" },
     { label: d.links.privacy, href: "/privacy" },
     { label: d.links.terms, href: "/terms" },
+    ...(locale === "de" ? [{ label: "Impressum", href: "/impressum" }] : []),
   ];
   const pills = [
     { label: d.linkedin, href: site.linkedinCompany, icon: <LinkedInGlyph /> },
@@ -116,12 +117,14 @@ export function Footer({ locale }: { locale: Locale }) {
         {/* Markets: links to the market landing pages from every page */}
         <nav aria-label={getDict(locale).landing.markets} className="relative mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[14px]">
           <span className="mono-label text-ink-3">{getDict(locale).landing.markets}</span>
-          {LANDING_SLUGS.map((sl) => (
+          {landingSlugs(locale).map((sl) => (
             <Link key={sl} href={localeHref(locale, `/${sl}`)} className="font-display font-semibold text-navy hover:text-blue">
               {getDict(locale).landing.names[sl]}
             </Link>
           ))}
         </nav>
+
+        <LanguageSwitch variant="list" className="relative mt-5 flex justify-center text-center [&_ul]:justify-center" />
 
         {/* Bottom row */}
         <div className="relative mt-16 border-t border-line pb-10 pt-8 sm:mt-24">
@@ -141,8 +144,7 @@ export function Footer({ locale }: { locale: Locale }) {
               © {year} {site.legalName}. {d.rights}
             </p>
             <div className="flex items-center gap-6 lg:justify-self-end">
-              <LanguageSwitch className="text-navy hover:text-blue" />
-              <BackToTop />
+                            <BackToTop />
             </div>
           </div>
         </div>

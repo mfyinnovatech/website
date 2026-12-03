@@ -125,7 +125,7 @@ export const ar: Dict = {
     label: "ما كتبه العملاء",
     prev: "الشهادة السابقة",
     next: "الشهادة التالية",
-    stars: (n: number) => `${n} من 5 نجوم`,
+    stars: "{n} من 5 نجوم",
     outOf: "/ 5",
   },
   presence: {
@@ -211,7 +211,7 @@ export const ar: Dict = {
     callPakistan: "باكستان",
     email: "البريد الإلكتروني",
     form: "أرسل ملخص مشروعك",
-    prefill: (topic: string) => `مرحباً MFY Innovatech، أقرأ «${topic}» على موقعكم وأودّ التحدث عن مشروع.`,
+    prefill: 'مرحباً MFY Innovatech، أقرأ «{topic}» على موقعكم وأودّ التحدث عن مشروع.',
   },
   brandVideo: {
     eyebrow: "شاهد · دقيقتان",

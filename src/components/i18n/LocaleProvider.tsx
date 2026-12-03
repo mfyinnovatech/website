@@ -1,28 +1,23 @@
 "use client";
 
 import { createContext, useContext, type ReactNode } from "react";
-import { getContent, getDict, getNav, localeHref, dirOf, type Locale } from "@/lib/i18n";
+import type { getClientContent, getClientDict, getNav } from "@/lib/i18n";
+import { dirOf, localeHref, type Locale } from "@/lib/i18n/config";
 
-type Ctx = {
+/* Copy arrives as props from the server layout; see getClientDict in lib/i18n. */
+type Copy = {
   locale: Locale;
-  dir: "ltr" | "rtl";
-  d: ReturnType<typeof getDict>;
-  c: ReturnType<typeof getContent>;
+  d: ReturnType<typeof getClientDict>;
+  c: ReturnType<typeof getClientContent>;
   nav: ReturnType<typeof getNav>;
-  href: (path: string) => string;
 };
+
+type Ctx = Copy & { dir: "ltr" | "rtl"; href: (path: string) => string };
 
 const LocaleCtx = createContext<Ctx | null>(null);
 
-export function LocaleProvider({ locale, children }: { locale: Locale; children: ReactNode }) {
-  const value: Ctx = {
-    locale,
-    dir: dirOf(locale),
-    d: getDict(locale),
-    c: getContent(locale),
-    nav: getNav(locale),
-    href: (p) => localeHref(locale, p),
-  };
+export function LocaleProvider({ children, ...copy }: Copy & { children: ReactNode }) {
+  const value: Ctx = { ...copy, dir: dirOf(copy.locale), href: (p) => localeHref(copy.locale, p) };
   return <LocaleCtx.Provider value={value}>{children}</LocaleCtx.Provider>;
 }
 

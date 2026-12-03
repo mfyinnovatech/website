@@ -1,4 +1,4 @@
-import { isLocale } from "@/lib/i18n";
+import { getDict, isLocale } from "@/lib/i18n";
 import { ogCard, ogContentType, ogSize } from "@/lib/og-card";
 import { getServicePage, slugForPath } from "@/lib/service-pages";
 
@@ -11,5 +11,5 @@ export default async function Image({ params }: { params: Promise<{ locale: stri
   const locale = isLocale(raw) ? raw : "en";
   const slug = slugForPath(service);
   const page = slug ? getServicePage(locale, slug) : undefined;
-  return ogCard({ eyebrow: "Services", title: page?.h1 ?? "MFY Innovatech", locale });
+  return ogCard({ eyebrow: locale === "en" ? "Services" : getDict(locale).servicePage.services, title: page?.h1 ?? "MFY Innovatech", locale });
 }
