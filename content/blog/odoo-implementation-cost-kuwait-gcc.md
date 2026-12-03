@@ -102,7 +102,7 @@ This is general information, not tax advice. Confirm which rules apply to your e
 **Odoo itself recommends its Success Pack for companies under 50 users and a local partner above that,** according to the implementation options in its pricing configurator. In practice:
 
 - **Self-service** works for one or two apps with simple processes and a team member who has time to learn Odoo properly.
-- **A Success Pack** gives you a block of hours from Odoo's own consultants, which suits standard processes.
+- **A Success Pack** gives you a block of hours from Odoo's own consultants, which suits standard processes. Our comparison of [Odoo partner vs Odoo direct vs freelancer](/blog/odoo-partner-vs-odoo-direct-vs-freelancer) shows what each pack includes.
 - **A local partner** makes sense when you need KWD accounting set up correctly, Arabic documents, payroll, integrations with KNET or banks, custom modules, or support in Gulf working hours.
 
 ## How to get a reliable Odoo quote

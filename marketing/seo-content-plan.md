@@ -4,7 +4,7 @@ How this plan works: each article is written in English and Arabic, answers a qu
 
 Status: `done`, `next`, or blank (queued). Work top to bottom inside each priority band.
 
-Competitor gap plan (from 23 Nov 2026): marketing/competitor-gap-plan.md, approved by the owner, comes first: Qayd XBRL (done 23 Nov), Odoo Enterprise vs Community, Odoo accounting for Kuwait, migrate to Odoo and Odoo vs QuickBooks (all done 3 Dec), then Odoo partner vs Odoo direct vs freelancer; then back to the rotation below.
+Competitor gap plan (from 23 Nov 2026): marketing/competitor-gap-plan.md, approved by the owner, comes first: Qayd XBRL (done 23 Nov), Odoo Enterprise vs Community, Odoo accounting for Kuwait, migrate to Odoo and Odoo vs QuickBooks (all done 3 Dec), then Odoo partner vs Odoo direct vs freelancer (done 3 Dec, /blog/odoo-partner-vs-odoo-direct-vs-freelancer). The "Proposed order" list is finished: next is O2 (marked `next`), alternating the rotation below with the gap plan's remaining HIGH then MEDIUM keywords.
 
 Order (from 18 Nov 2026): the Odoo partner track (O rows) leads, because the founder wants Odoo leads in Kuwait and the GCC. Rotate O → M → O → Priority 1 → O → D, and repeat. O1 published 18 Nov 2026; next is M1, then O2. D1 is a landing page, not a blog post; D2 is approved as an anonymous case study: never name the client; describe it only as "a US distributor with 4 warehouses and 3,000+ SKUs" and use only the published results (stock-outs from 2–3 a week to near zero within two months, 90% of purchase orders from reorder rules, month-end close from 4 days to half a day, live in 10 weeks, paid back by month 4). Do not invent its industry, location or quotes.
 

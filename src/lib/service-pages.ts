@@ -38,12 +38,10 @@ export const PROOF: Record<string, "videos" | "stories" | "quotes"> = {
    post is also the service that post links back to. */
 export const SERVICE_POSTS: Record<string, string[]> = {
   "erp-odoo": [
+    "odoo-partner-vs-odoo-direct-vs-freelancer",
     "odoo-vs-quickbooks",
     "how-to-migrate-to-odoo",
     "odoo-enterprise-vs-community",
-    "odoo-implementation-cost-kuwait-gcc",
-    "best-odoo-implementation-company-in-kuwait",
-    "odoo-vs-sap-business-one-vs-business-central-gcc",
   ],
   "web-saas": ["saas-vs-custom-software-cost-ai-era", "knet-payment-gateway-integration-kuwait"],
   "ai-data": ["ai-in-erp-2026-what-actually-works", "saas-vs-custom-software-cost-ai-era"],
@@ -53,6 +51,9 @@ export const SERVICE_POSTS: Record<string, string[]> = {
 };
 
 const POST_SERVICE: Record<string, string> = {
+  "odoo-implementation-cost-kuwait-gcc": "erp-odoo",
+  "best-odoo-implementation-company-in-kuwait": "erp-odoo",
+  "odoo-vs-sap-business-one-vs-business-central-gcc": "erp-odoo",
   "us-distributor-quickbooks-to-erp-case-study": "erp-odoo",
   "how-long-does-an-erp-implementation-take": "erp-odoo",
   "how-to-plan-an-erp-budget": "erp-odoo",

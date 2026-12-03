@@ -22,7 +22,7 @@ export const LANDINGS: Record<
   "odoo-partner-kuwait": {
     market: "KW",
     services: ["erp-odoo", "finance-ops", "automation-cloud", "ai-data"],
-    posts: ["odoo-implementation-cost-kuwait-gcc", "odoo-accounting-kuwait", "best-odoo-implementation-company-in-kuwait", "odoo-enterprise-vs-community"],
+    posts: ["odoo-partner-vs-odoo-direct-vs-freelancer", "odoo-implementation-cost-kuwait-gcc", "odoo-accounting-kuwait", "best-odoo-implementation-company-in-kuwait"],
     odooApps: true,
   },
   "software-development-company-usa": {

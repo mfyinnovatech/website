@@ -71,7 +71,7 @@ O2 ZATCA, O3 UAE e-invoicing, O4 Odoo in Arabic (no competitor does this well), 
 3. Odoo accounting for Kuwait — done 3 Dec 2026 (/blog/odoo-accounting-kuwait)
 4. Migrate to Odoo — done 3 Dec 2026 (/blog/how-to-migrate-to-odoo)
 5. Odoo vs QuickBooks — done 3 Dec 2026 (/blog/odoo-vs-quickbooks)
-6. Odoo partner vs Odoo direct vs freelancer
+6. Odoo partner vs Odoo direct vs freelancer — done 3 Dec 2026 (/blog/odoo-partner-vs-odoo-direct-vs-freelancer)
 7. then the rest of the existing O/M rotation
 
 Each article: Phase 3 top-5 SERP review first (what all cover / what 1–2 cover / what nobody covers), outline for approval, then write EN + AR.
