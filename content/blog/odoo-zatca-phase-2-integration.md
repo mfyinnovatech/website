@@ -132,7 +132,7 @@ A rejected invoice stays rejected and is **not legally valid**. If an outage sto
 
 ## Kuwait and GCC groups with a Saudi branch
 
-**Your Saudi entity needs its own ZATCA-compliant setup even if the group runs from Kuwait.** In a multi-company Odoo database, the Saudi company uses the Saudi localization, SAR and its own journals, while the Kuwait company keeps three-decimal dinars and no VAT. See our [Odoo accounting in Kuwait](/blog/odoo-accounting-kuwait) guide.
+**Your Saudi entity needs its own ZATCA-compliant setup even if the group runs from Kuwait.** In a multi-company Odoo database, the Saudi company uses the Saudi localization, SAR and its own journals, while the Kuwait company keeps three-decimal dinars and no VAT. A UAE company in the same group follows the UAE system instead; see [UAE e-invoicing in Odoo](/blog/uae-e-invoicing-odoo). See also our [Odoo accounting in Kuwait](/blog/odoo-accounting-kuwait) guide.
 
 ## ZATCA readiness checklist
 

@@ -46,7 +46,7 @@ export const SERVICE_POSTS: Record<string, string[]> = {
   "web-saas": ["saas-vs-custom-software-cost-ai-era", "knet-payment-gateway-integration-kuwait"],
   "ai-data": ["ai-in-erp-2026-what-actually-works", "saas-vs-custom-software-cost-ai-era"],
   "automation-cloud": ["knet-payment-gateway-integration-kuwait", "erp-integrations-kuwait-knet-banks-ecommerce", "ai-in-erp-2026-what-actually-works"],
-  "finance-ops": ["odoo-accounting-kuwait", "kuwait-qayd-xbrl-financial-statements-2027", "why-hr-payroll-implementations-go-over-budget", "how-to-plan-an-erp-budget"],
+  "finance-ops": ["uae-e-invoicing-odoo", "odoo-accounting-kuwait", "kuwait-qayd-xbrl-financial-statements-2027", "why-hr-payroll-implementations-go-over-budget"],
   "3d": ["3d-product-animation-medical-equipment-case-study"],
 };
 
