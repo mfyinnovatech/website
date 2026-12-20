@@ -4,6 +4,7 @@ seoTitle: "Odoo Enterprise vs Community: Which to Choose (2026)"
 description: "Odoo Enterprise vs Community compared app by app from Odoo's own list: accounting, payroll, barcode, Studio, support and upgrades, with Kuwait and GCC notes."
 summary: "Odoo Community is the free, open-source edition; Odoo Enterprise is licensed per user and is built on top of it. The gaps that decide most cases are accounting, payroll, barcode, documents, approvals, helpdesk, Studio, the mobile apps, functional support and version upgrades, which Odoo lists as Enterprise only. Community suits companies with technical staff who mainly need CRM, sales, purchasing, inventory or a website. Companies in Kuwait and the GCC that want accounting, payroll and e-invoicing in one system usually need Enterprise."
 date: "2026-12-03"
+updated: "2026-12-21"
 author: "Maryam Mehboob"
 category: "Odoo ERP"
 tags: ["Odoo", "Odoo Enterprise", "Odoo Community", "ERP selection", "Kuwait", "GCC"]
@@ -15,7 +16,7 @@ faqs:
   - q: "Can we start on Community and move to Enterprise later?"
     a: "Yes. Odoo says you can switch editions at any time, and documents the steps: back up, install the web_enterprise module and enter a subscription code. Custom or third-party modules that overlap with Enterprise apps need to be checked first."
   - q: "Which edition has payroll?"
-    a: "Payroll is an Enterprise app. Odoo does not ship a Kuwait payroll package in its open-source code, so Kuwait salary rules, end-of-service and social security still need to be configured or added."
+    a: "Payroll is an Enterprise app. Odoo 20 adds a base Kuwait payroll package for pay, social insurance, end-of-service and leave; on earlier versions these rules must be configured or added. Either way, test them against your own policies."
   - q: "Who upgrades the database on each edition?"
     a: "Odoo lists version upgrades as an Enterprise feature. On Community you, or the company supporting you, migrate the database yourselves. On either edition, custom modules have to be adapted to the new version."
   - q: "Can Odoo Community run on Odoo.sh or Odoo Online?"
@@ -84,7 +85,7 @@ A note on bias: MFY Innovatech is an official Odoo partner. We say below where C
 | Kuwait chart of accounts with Arabic names | Included in the open-source Kuwait package | Yes, with full accounting reports |
 | Arabic as a second language on invoices | Yes, through the Gulf invoice format | Yes |
 | Bank reconciliation and financial statements | Not in the standard apps | Yes |
-| Payroll engine | No | Yes; Kuwait rules must be added |
+| Payroll engine | No | Yes; Kuwait package from Odoo 20 |
 | Clean data for [Qayd XBRL filing](/blog/kuwait-qayd-xbrl-financial-statements-2027) | Needs another accounting system | Yes; the XBRL file itself is a separate step |
 | ZATCA Phase 2 for a Saudi branch | Check the modules on your version | [Documented](https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/saudi_arabia.html) |
 

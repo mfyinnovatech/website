@@ -28,7 +28,7 @@ export const LANDINGS: Record<
   "odoo-developer-kuwait": {
     market: "KW",
     services: ["erp-odoo", "automation-cloud", "finance-ops", "ai-data"],
-    posts: ["odoo-developer-vs-functional-vs-techno-functional-consultant", "odoo-partner-vs-odoo-direct-vs-freelancer", "how-to-migrate-to-odoo", "knet-payment-gateway-integration-kuwait"],
+    posts: ["odoo-developer-vs-functional-vs-techno-functional-consultant", "odoo-customization-cost", "upgrade-to-odoo-20", "odoo-partner-vs-odoo-direct-vs-freelancer"],
     odooApps: true,
   },
   "software-development-company-usa": {

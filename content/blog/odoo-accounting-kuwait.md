@@ -2,14 +2,15 @@
 title: "Odoo Accounting in Kuwait: KWD, Arabic Invoices, End of Service and Qayd Readiness"
 seoTitle: "Odoo Accounting in Kuwait: Setup Guide (2026)"
 description: "How to set up Odoo accounting in Kuwait: the Kuwait chart of accounts, three-decimal KWD, Arabic invoices, bank feeds, end of service and Qayd XBRL."
-summary: "Odoo accounting works for Kuwait companies because it ships with a Kuwait package: a chart of accounts with Arabic names, six-digit codes and accounts for end-of-service, leave and air tickets, plus the Kuwaiti dinar rounded to 0.001 and Arabic as a second language on invoices. It does not include a Kuwait payroll package or a Qayd XBRL export, so those are planned separately. Choose the country correctly before the first entry, because Odoo does not let you change the accounting package after you post."
+summary: "Odoo accounting works for Kuwait companies because it ships with a Kuwait package: a chart of accounts with Arabic names, six-digit codes and accounts for end-of-service, leave and air tickets, plus the Kuwaiti dinar rounded to 0.001 and Arabic as a second language on invoices. Odoo 19 has no Kuwait payroll package, while Odoo 20 adds one; neither includes a Qayd XBRL export, so that is planned separately. Choose the country correctly before the first entry, because Odoo does not let you change the accounting package after you post."
 date: "2026-12-03"
+updated: "2026-12-21"
 author: "Maryam Mehboob"
 category: "Finance & accounting"
 tags: ["Odoo accounting", "Kuwait", "KWD", "Arabic invoices", "Qayd", "IFRS", "end of service"]
 faqs:
   - q: "Does Odoo have a Kuwait accounting localization?"
-    a: "Yes. Odoo publishes a package called Kuwait - Accounting (l10n_kw). It provides a Kuwait chart of accounts with English and Arabic names and loads the Gulf invoice format. It does not preload payroll rules or government filings."
+    a: "Yes. Odoo publishes a package called Kuwait - Accounting (l10n_kw). It provides a Kuwait chart of accounts with English and Arabic names and loads the Gulf invoice format. It does not file government reports. Kuwait payroll is a separate package, added in Odoo 20."
   - q: "Does Odoo support three decimals for the Kuwaiti dinar?"
     a: "Yes. Odoo's standard currency data sets the Kuwaiti dinar to a rounding of 0.001, with fils as the subunit. Check product price precision too, because it is a separate setting."
   - q: "Can Odoo print invoices in Arabic and English?"
@@ -36,7 +37,7 @@ Generic Odoo guides skip what a Kuwait finance manager asks first: does the thir
 | Foreign currencies | Yes, with automatic rates and exchange entries | Choose the rate source |
 | Bank feeds | Depends on the bank | Use file import if there is no feed |
 | End-of-service accounts | Yes, provision and expense accounts | Calculate and post it monthly |
-| Kuwait payroll rules | Not in the open-source code | Configure or add a module |
+| Kuwait payroll rules | Odoo 20 only: base package for pay, social insurance, end-of-service and leave | Test it against your rules; on Odoo 19, configure or add a module |
 | Qayd XBRL file | Not listed in the documentation | Module or auditor's tool |
 | VAT | Not in force | Keep the structure ready |
 
@@ -78,7 +79,7 @@ We did not find separate related-party accounts for receivables and payables in 
 
 ## End of service, leave and payroll
 
-**Accrue them monthly, even if payroll stays outside Odoo at first.** The accounts exist in the chart; the calculation does not. A monthly journal from your payroll system is better than one large year-end adjustment. Our [HR and payroll article](/blog/why-hr-payroll-implementations-go-over-budget) explains where these projects overrun.
+**Accrue them monthly, even if payroll stays outside Odoo at first.** The accounts exist in the chart. On Odoo 19 the calculation does not; [Odoo 20](/blog/upgrade-to-odoo-20) adds a Kuwait payroll package with social insurance, end-of-service provisions and leave, which you should test against your own rules. A monthly journal from your payroll system is better than one large year-end adjustment. Our [HR and payroll article](/blog/why-hr-payroll-implementations-go-over-budget) explains where these projects overrun.
 
 ## Government contracts and the 5% retention
 
