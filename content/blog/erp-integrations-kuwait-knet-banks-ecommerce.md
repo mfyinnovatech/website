@@ -57,7 +57,7 @@ If you sell through marketplaces or delivery apps, treat each as a sales channel
 
 ## WhatsApp orders
 
-Many Kuwaiti customers prefer to order on WhatsApp. With WhatsApp Business connected to your CRM or sales app, a conversation becomes a quotation or order in the ERP, and the rest of the flow, delivery, invoice and KNET payment link, follows automatically.
+Many Kuwaiti customers prefer to order on WhatsApp. With WhatsApp Business connected to your CRM or sales app, a conversation becomes a quotation or order in the ERP, and the rest of the flow, delivery, invoice and KNET payment link, follows automatically. Our [software team for companies in Kuwait](/software-company-kuwait) builds these order and payment flows.
 
 ## Arabic data
 

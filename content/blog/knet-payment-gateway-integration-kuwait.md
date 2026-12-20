@@ -101,7 +101,7 @@ After go-live, match gateway settlements to orders every day. This is where an E
 - **Odoo and other ERPs:** through the provider's module or a custom payment connector. Each successful payment can register against the sales order or invoice, the gateway fee can post to an expense account, and daily settlements can reconcile against the bank statement.
 - **Custom websites and mobile apps:** direct integration or the provider's API and SDKs. In apps, open the hosted payment page in a secure in-app browser and confirm the result from your server.
 
-Our guide to [connecting your ERP to KNET, banks and e-commerce](/blog/erp-integrations-kuwait-knet-banks-ecommerce) covers the reconciliation side in more depth.
+Our guide to [connecting your ERP to KNET, banks and e-commerce](/blog/erp-integrations-kuwait-knet-banks-ecommerce) covers the reconciliation side in more depth. If you need a team to build the payment flow into your website or app, see our [software company in Kuwait](/software-company-kuwait) page.
 
 ## Apple Pay and cards
 
