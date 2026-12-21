@@ -76,7 +76,7 @@ Odoo 20 also adds multiple partner identifiers such as national ID, Iqama or GCC
 
 ## Step 2: Arabic invoices
 
-**Saudi tax and simplified invoices must be in Arabic; they may also be in English.** Turn on the Gulf Cooperation Council format in Accounting settings for invoices, and in Point of Sale settings for receipts, then print one of each with a long Arabic customer name.
+**Saudi tax and simplified invoices must be in Arabic; they may also be in English.** Turn on the Gulf Cooperation Council format in Accounting settings for invoices, and in Point of Sale settings for receipts, then print one of each with a long Arabic customer name. See [Odoo in Arabic](/blog/odoo-arabic) for Arabic product names and fonts.
 
 ## Step 3: Test in sandbox, then simulation
 

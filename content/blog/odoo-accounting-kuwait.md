@@ -71,7 +71,7 @@ We did not find separate related-party accounts for receivables and payables in 
 
 ## Arabic and bilingual invoices
 
-**Turn on the Gulf Cooperation Council format and each document prints in the customer's language plus Arabic.** Odoo describes the setting in its [Oman guide](https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/oman.html), and the Kuwait package loads the same invoice module. Print a real invoice with a long Arabic customer name before go-live.
+**Turn on the Gulf Cooperation Council format and each document prints in the customer's language plus Arabic.** Odoo describes the setting in its [Oman guide](https://www.odoo.com/documentation/19.0/applications/finance/fiscal_localizations/oman.html), and the Kuwait package loads the same invoice module. Print a real invoice with a long Arabic customer name before go-live. Our guide to [Odoo in Arabic](/blog/odoo-arabic) covers Arabic product names, right-to-left screens and which documents stay in one language.
 
 ## Bank reconciliation
 
