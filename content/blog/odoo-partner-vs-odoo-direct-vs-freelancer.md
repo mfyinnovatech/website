@@ -143,7 +143,7 @@ The cheapest quote is rarely the cheapest project. Our [Odoo implementation cost
 | Arabic-speaking users | Training in Arabic, on site if needed |
 | Saudi branch | ZATCA Phase 2 set-up needs someone who has done it before |
 
-A Kuwaiti company of ten people using CRM, sales and invoicing can do well with a Success Pack. A trading company with warehouses, KNET, payroll and a Saudi branch should not rely on 25 remote hours or on one freelancer.
+A Kuwaiti company of ten people using CRM, sales and invoicing can do well with a Success Pack. A trading company with warehouses, KNET, payroll and a Saudi branch should not rely on 25 remote hours or on one freelancer. For what to ask a partner in each Gulf country, including UAE and Saudi e-invoicing, see [how to choose an Odoo partner in the UAE, Saudi Arabia, Qatar and Bahrain](/blog/odoo-partner-uae-saudi-arabia-qatar-bahrain).
 
 ## Can you mix them?
 
