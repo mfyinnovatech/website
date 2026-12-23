@@ -1,7 +1,7 @@
 ---
 title: "Why HR and Payroll System Implementations Go Over Budget (and How to Prevent It)"
-seoTitle: "Why HRIS Implementations Go Over Budget: 7 Causes and Fixes"
-description: "HRIS and payroll projects overrun because the budget covers the software, not the data, integrations, payroll rules and staff time. 7 causes, fixes and a checklist."
+seoTitle: "Why HRIS Implementations Go Over Budget: 7 Hidden Costs"
+description: "Most HRIS overruns come from what the quote leaves out: data cleanup, integrations, payroll rules and your team's time. 7 hidden costs and how to budget them."
 summary: "HR and payroll system implementations go over budget mainly because the budget covers the software but not the work around it: cleaning employee data, building integrations with finance and attendance systems, configuring local payroll rules, training, and the internal time of HR and IT staff. Projects also overrun when they are staffed part-time, customised before standard features are tried, and not tracked against budget at each stage. A written, phased scope with data cleanup from week one prevents most of it."
 date: "2026-11-08"
 updated: "2026-11-16"

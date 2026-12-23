@@ -1,7 +1,7 @@
 ---
 title: "Kuwait Qayd XBRL Filing From 1 January 2027: What Companies Must Do Now"
-seoTitle: "Kuwait Qayd XBRL Filing 2027: What Companies Must Do"
-description: "Qayd makes XBRL filing of financial statements mandatory in Kuwait from 1 January 2027. Who it covers, what changes, and a readiness checklist for your ERP."
+seoTitle: "Qayd Kuwait: XBRL Financial Statements Filing Guide (2027)"
+description: "Qayd, MOCI's XBRL filing system, is mandatory in Kuwait from 1 January 2027. Who must file, what the XBRL format changes, and a readiness checklist."
 summary: "Qayd is the Ministry of Commerce and Industry's system for filing financial statements electronically in XBRL. Filing is optional during 2026 and becomes mandatory for all legal entities from 1 January 2027, starting with private (W.L.L.) companies, single-person companies, simple partnerships and joint-stock companies. XBRL turns each line of your statements into tagged data, so your chart of accounts must map cleanly to the taxonomy. To get ready: clean and map your chart of accounts, agree with your auditor who produces and validates the XBRL file, test a filing in 2026 while it is still optional, and make sure your accounting system can produce the figures without manual spreadsheets."
 date: "2026-11-23"
 author: "Maryam Mehboob"

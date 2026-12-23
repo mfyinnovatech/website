@@ -1,7 +1,7 @@
 ---
 title: "KNET Payment Gateway Integration in Kuwait: How It Works, What It Costs and How Long It Takes"
-seoTitle: "KNET Payment Gateway Integration: Kuwait Guide (2026)"
-description: "How to add KNET to your website, app or ERP in Kuwait: direct bank vs MyFatoorah, Tap or UPayments, documents, fees, testing, Apple Pay and the 2026 changes."
+seoTitle: "KNET Payment Gateway Kuwait: How to Apply, Fees and Setup"
+description: "How to get KNET on your website, app or ERP: apply through a bank or MyFatoorah, Tap or UPayments, documents, fees, test cards, go-live time and Apple Pay."
 summary: "To accept KNET online in Kuwait you either integrate directly through a KNET member bank or go through a licensed payment provider such as MyFatoorah, Tap, UPayments or Hesabe. The direct route needs a merchant agreement with your bank, Transportal credentials, an HTTPS site and KNET certification, and usually has the lowest per-transaction fee; one bank's March 2026 schedule lists KD 200 setup, KD 30 a year and 0.100% plus KD 0.080 per KNET transaction. Providers are faster to start and bundle cards and Apple Pay, at a higher rate. Since a Central Bank of Kuwait circular in September 2025, merchants may not charge customers extra for paying by KNET or card."
 date: "2026-11-15"
 updated: "2026-12-23"

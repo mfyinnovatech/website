@@ -337,6 +337,7 @@ export const ar: Dict = {
     odooServices: "خدمات Odoo",
     allPosts: "كل المقالات",
     feedTitle: "MFY Innovatech — المدونة",
+    hubLabel: "جزء من دليلنا:",
     summaryLabel: "الإجابة المختصرة",
     relatedLabel: "تابع القراءة",
     updatedLabel: "آخر تحديث",

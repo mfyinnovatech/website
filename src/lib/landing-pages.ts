@@ -22,13 +22,13 @@ export const LANDINGS: Record<
   "odoo-partner-kuwait": {
     market: "KW",
     services: ["erp-odoo", "finance-ops", "automation-cloud", "ai-data"],
-    posts: ["odoo-partner-vs-odoo-direct-vs-freelancer", "odoo-partner-uae-saudi-arabia-qatar-bahrain", "odoo-implementation-cost-kuwait-gcc", "odoo-accounting-kuwait"],
+    posts: ["odoo-kuwait-gcc-guide", "odoo-partner-vs-odoo-direct-vs-freelancer", "odoo-partner-uae-saudi-arabia-qatar-bahrain", "odoo-implementation-cost-kuwait-gcc"],
     odooApps: true,
   },
   "odoo-developer-kuwait": {
     market: "KW",
     services: ["erp-odoo", "automation-cloud", "finance-ops", "ai-data"],
-    posts: ["odoo-developer-vs-functional-vs-techno-functional-consultant", "odoo-customization-cost", "upgrade-to-odoo-20", "odoo-partner-vs-odoo-direct-vs-freelancer"],
+    posts: ["odoo-kuwait-gcc-guide", "odoo-developer-vs-functional-vs-techno-functional-consultant", "odoo-customization-cost", "upgrade-to-odoo-20"],
     odooApps: true,
   },
   "software-development-company-usa": {

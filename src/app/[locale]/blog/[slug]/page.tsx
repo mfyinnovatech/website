@@ -7,6 +7,7 @@ import { TechGrid } from "@/components/brand/TechGrid";
 import { Stage } from "@/components/ui/Stage";
 import { formatDate, getAllPosts, getPost, getRelatedPosts, hasTranslation } from "@/lib/blog";
 import { serviceForPost, servicePath } from "@/lib/service-pages";
+import { hubForPost } from "@/lib/hubs";
 import { site } from "@/lib/content";
 import { OG_LOCALES, getContent, getDict, isLocale, localeHref, locales, type Locale } from "@/lib/i18n";
 import { JsonLd } from "@/components/seo/JsonLd";
@@ -71,6 +72,8 @@ export default async function BlogPost({ params }: { params: Promise<Params> }) 
   const next = all[(idx + 1) % all.length];
   const url = pageUrl(locale, `/blog/${post.slug}`);
   const related = getRelatedPosts(post.slug, locale, 3);
+  const hubSlug = hubForPost(post.slug);
+  const hub = hubSlug ? getPost(hubSlug, locale) : undefined;
   const svcSlug = serviceForPost(post.slug);
   const svc = svcSlug ? getContent(locale).services.find((s) => s.slug === svcSlug) : undefined;
 
@@ -164,6 +167,14 @@ export default async function BlogPost({ params }: { params: Promise<Params> }) 
                 <p className="eyebrow text-blue">{d.summaryLabel}</p>
                 <p className="mt-3 text-[1.0625rem] leading-relaxed text-ink">{post.summary}</p>
               </aside>
+            )}
+            {hub && (
+              <p className="mb-10 rounded-xl border border-line bg-white px-5 py-4 text-[0.95rem] text-ink-2">
+                <span className="eyebrow me-2 text-blue">{d.hubLabel}</span>
+                <Link href={L(`/blog/${hub.slug}`)} className="font-semibold text-ink underline decoration-line underline-offset-4 hover:text-blue">
+                  {hub.title}
+                </Link>
+              </p>
             )}
             <Markdown content={post.content} />
 

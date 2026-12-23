@@ -333,6 +333,7 @@ export const es: Dict = {
     odooServices: "Servicios de Odoo",
     allPosts: "Todos los artículos",
     feedTitle: "MFY Innovatech — Blog",
+    hubLabel: "Parte de nuestra guía:",
     summaryLabel: "Respuesta breve",
     relatedLabel: "Sigue leyendo",
     updatedLabel: "Actualizado",

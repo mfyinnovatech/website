@@ -335,6 +335,7 @@ export const en = {
     odooServices: "Odoo services",
     allPosts: "All posts",
     feedTitle: "MFY Innovatech — Blog",
+    hubLabel: "Part of our guide:",
     summaryLabel: "Short answer",
     relatedLabel: "Keep reading",
     updatedLabel: "Updated",

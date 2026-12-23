@@ -30,7 +30,7 @@ export const landingPagesAr: Record<string, LandingCopy> = {
     ],
   },
   "odoo-partner-kuwait": {
-    seoTitle: "شريك أودو (Odoo) في الكويت: تنفيذ نظام أودو ERP والدعم",
+    seoTitle: "أودو الكويت: شريك Odoo لتنفيذ نظام ERP والدعم",
     metaDescription:
       "شريك أودو في الكويت لتنفيذ نظام Odoo ERP والموديولات المخصصة والدعم: محاسبة الدينار، ومستندات عربية، ورواتب الكويت، وKNET. ونخدم الإمارات والسعودية.",
     eyebrow: "بارتنر أودو · الكويت",
@@ -59,7 +59,7 @@ export const landingPagesAr: Record<string, LandingCopy> = {
     ],
   },
   "odoo-developer-kuwait": {
-    seoTitle: "مبرمج أودو (Odoo) في الكويت: موديولات واستشارات",
+    seoTitle: "خدمات مبرمج أودو (Odoo) للشركات في الكويت",
     metaDescription:
       "مبرمجو أودو واستشاريون وظيفيون وتقنيون لشركات الكويت: موديولات مخصصة وتكاملات KNET والبنوك وإصلاحات وترقيات ودعم برنامج أودو.",
     eyebrow: "تطوير أودو · الكويت",

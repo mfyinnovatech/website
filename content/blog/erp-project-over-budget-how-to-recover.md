@@ -1,7 +1,7 @@
 ---
 title: "Your ERP Project Is Over Budget: How to Get It Back on Track"
-seoTitle: "ERP Implementation Over Budget? How to Recover"
-description: "Your ERP implementation is over budget and behind schedule. A practical recovery plan: stop the overrun, re-baseline scope, fix the data and get phase one live."
+seoTitle: "ERP Over Budget and Behind Schedule? How to Rescue It"
+description: "Your ERP implementation went over budget: what usually went wrong, and a recovery plan to stop the overrun, cut scope, fix the data and get phase one live."
 summary: "When an ERP implementation runs over budget, stop adding scope, find out where the money actually went, and re-baseline the project around a smaller phase one that can go live. Most rescues come down to four moves: freeze changes, audit the configuration and data, cut phase one back to standard processes, and put one decision-maker on each side in charge. Customisations and nice-to-haves move to a written phase-two backlog."
 date: "2026-11-08"
 author: "Maryam Mehboob"

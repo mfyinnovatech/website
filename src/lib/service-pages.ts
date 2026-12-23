@@ -51,6 +51,7 @@ export const SERVICE_POSTS: Record<string, string[]> = {
 };
 
 const POST_SERVICE: Record<string, string> = {
+  "odoo-kuwait-gcc-guide": "erp-odoo",
   "upgrade-to-odoo-20": "erp-odoo",
   "odoo-zatca-phase-2-integration": "erp-odoo",
   "odoo-developer-vs-functional-vs-techno-functional-consultant": "erp-odoo",

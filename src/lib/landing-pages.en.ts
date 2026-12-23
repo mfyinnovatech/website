@@ -43,7 +43,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     ],
   },
   "odoo-partner-kuwait": {
-    seoTitle: "Odoo Partner Kuwait: Odoo ERP Implementation & Support",
+    seoTitle: "Odoo Kuwait: Odoo Partner for ERP Implementation & Support",
     metaDescription:
       "Odoo partner in Kuwait for Odoo ERP implementation, custom modules and support: KWD accounting, Arabic documents, Kuwait payroll and KNET. Also UAE and KSA.",
     eyebrow: "Odoo partner · Kuwait",
@@ -72,9 +72,9 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     ],
   },
   "odoo-developer-kuwait": {
-    seoTitle: "Odoo Developer in Kuwait: Custom Modules & Consultants",
+    seoTitle: "Hire an Odoo Developer in Kuwait: Modules & Consultants",
     metaDescription:
-      "Odoo developers, functional and techno-functional consultants for companies in Kuwait: custom modules, KNET and bank integrations, fixes, upgrades and support.",
+      "Hire Odoo developers, functional and techno-functional consultants for your company in Kuwait: custom modules, KNET and bank integrations, fixes and upgrades.",
     eyebrow: "Odoo development · Kuwait",
     h1: "Odoo developers and consultants for companies in Kuwait.",
     lead: "One team for the code and the process: Odoo development, functional consulting and techno-functional support, from an official Odoo partner that answers on WhatsApp.",
