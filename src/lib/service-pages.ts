@@ -46,11 +46,12 @@ export const SERVICE_POSTS: Record<string, string[]> = {
   "web-saas": ["saas-vs-custom-software-cost-ai-era", "knet-payment-gateway-integration-kuwait"],
   "ai-data": ["ai-in-erp-2026-what-actually-works", "saas-vs-custom-software-cost-ai-era"],
   "automation-cloud": ["knet-payment-gateway-integration-kuwait", "erp-integrations-kuwait-knet-banks-ecommerce", "ai-in-erp-2026-what-actually-works"],
-  "finance-ops": ["uae-e-invoicing-odoo", "odoo-accounting-kuwait", "kuwait-qayd-xbrl-financial-statements-2027", "why-hr-payroll-implementations-go-over-budget"],
+  "finance-ops": ["odoo-payroll-kuwait", "uae-e-invoicing-odoo", "odoo-accounting-kuwait", "kuwait-qayd-xbrl-financial-statements-2027"],
   "3d": ["3d-product-animation-medical-equipment-case-study"],
 };
 
 const POST_SERVICE: Record<string, string> = {
+  "odoo-payroll-kuwait": "erp-odoo",
   "odoo-kuwait-gcc-guide": "erp-odoo",
   "upgrade-to-odoo-20": "erp-odoo",
   "odoo-zatca-phase-2-integration": "erp-odoo",

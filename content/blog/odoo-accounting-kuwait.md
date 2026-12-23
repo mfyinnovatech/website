@@ -79,7 +79,7 @@ We did not find separate related-party accounts for receivables and payables in 
 
 ## End of service, leave and payroll
 
-**Accrue them monthly, even if payroll stays outside Odoo at first.** The accounts exist in the chart. On Odoo 19 the calculation does not; [Odoo 20](/blog/upgrade-to-odoo-20) adds a Kuwait payroll package with social insurance, end-of-service provisions and leave, which you should test against your own rules. A monthly journal from your payroll system is better than one large year-end adjustment. Our [HR and payroll article](/blog/why-hr-payroll-implementations-go-over-budget) explains where these projects overrun.
+**Accrue them monthly, even if payroll stays outside Odoo at first.** The accounts exist in the chart. On Odoo 19 the calculation does not; [Odoo 20](/blog/upgrade-to-odoo-20) adds a Kuwait payroll package with social insurance, end-of-service provisions and leave, which you should test against your own rules; our [Odoo payroll guide for Kuwait](/blog/odoo-payroll-kuwait) covers indemnity, PIFSS and the bank file. A monthly journal from your payroll system is better than one large year-end adjustment. Our [HR and payroll article](/blog/why-hr-payroll-implementations-go-over-budget) explains where these projects overrun.
 
 ## Government contracts and the 5% retention
 

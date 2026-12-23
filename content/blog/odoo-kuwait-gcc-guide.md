@@ -60,6 +60,7 @@ Ready to talk to a partner? See our [Odoo partner page for Kuwait](/odoo-partner
 **Set up the country package before the first entry; e-invoicing differs in every country.**
 
 - [Odoo accounting in Kuwait](/blog/odoo-accounting-kuwait): the Kuwait chart of accounts, three-decimal KWD, end-of-service and audit readiness.
+- [Odoo payroll in Kuwait](/blog/odoo-payroll-kuwait): the Odoo 20 Kuwait package, indemnity, PIFSS, leave and the new wage protection rules.
 - [Kuwait Qayd XBRL filing from 2027](/blog/kuwait-qayd-xbrl-financial-statements-2027): who must file, what changes and how to prepare your accounts.
 - [Odoo ZATCA Phase 2 integration](/blog/odoo-zatca-phase-2-integration): Wave 25 by 1 February 2027, onboarding and a six-week plan.
 - [UAE e-invoicing in Odoo](/blog/uae-e-invoicing-odoo): the 2027 dates, Odoo's PINT AE module, choosing an accredited provider and the penalties.
@@ -78,7 +79,7 @@ Ready to talk to a partner? See our [Odoo partner page for Kuwait](/odoo-partner
 
 - [Odoo for trading and distribution companies in Kuwait](/blog/odoo-trading-distribution-kuwait): warehouses, lots and expiry, pricelists, imports and landed costs, KNET and delivery.
 
-More industry guides are on the way, including payroll for Kuwait, Point of Sale, restaurants and construction.
+More industry guides are on the way, including Point of Sale, restaurants and construction.
 
 ## Need help with Odoo?
 

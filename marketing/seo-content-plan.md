@@ -62,7 +62,7 @@ Demand evidence: Google autocomplete, Kuwait (gl=kw), 18 Nov 2026.
 | O4 | Odoo in Arabic: bilingual invoices, right-to-left layouts and Arabic reports | KW, GCC (AR matters) | "odoo arabic", "odoo arabic invoice", "odoo arabic right to left", "arabic odoo erp kuwait", "برنامج اودو الكويت", "برنامج أودو المحاسبي بالعربي". | done 22 Dec (odoo-arabic) |
 | O5 | How to choose an Odoo partner in the UAE, Saudi Arabia, Qatar and Bahrain: localisation, proof of work and red flags | AE, SA, QA, BH | "odoo partner uae / saudi arabia / qatar / bahrain", "best odoo partner in saudi arabia / uae / bahrain", "odoo implementation partners uae". Follow the partner wording rule above. | done 22 Dec (odoo-partner-uae-saudi-arabia-qatar-bahrain) |
 | O6 | Odoo for trading and distribution companies in Kuwait: inventory, pricelists, multi-currency purchasing, KNET and delivery apps | KW | "odoo erp kuwait", "odoo system kuwait", "برنامج اودو للمخازن". Link the US distributor case study only as an example of results. | done 23 Dec (odoo-trading-distribution-kuwait) |
-| O7 | Odoo payroll for Kuwait: end-of-service, leave, PIFSS and the bank salary file (merges M6) | KW (EN + AR) | "odoo payroll", "odoo saudi hr" pattern; Kuwait payroll queries from M6. Follow M1/M2 fact caveats. | next |
+| O7 | Odoo payroll for Kuwait: end-of-service, leave, PIFSS and the bank salary file (merges M6) | KW (EN + AR) | "odoo payroll", "odoo saudi hr" pattern; Kuwait payroll queries from M6. Follow M1/M2 fact caveats. | done 2026-12-24 |
 | O8 | Odoo support and rescue: taking over a stalled or failed Odoo implementation | KW, GCC | "odoo support", "odoo developer kuwait". Link erp-project-over-budget-how-to-recover. | |
 
 ## ERP modules and payroll (M rows)

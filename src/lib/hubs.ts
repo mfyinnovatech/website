@@ -29,6 +29,7 @@ export const HUBS: { slug: string; members: string[] }[] = [
       "knet-payment-gateway-integration-kuwait",
       "erp-integrations-kuwait-knet-banks-ecommerce",
       "odoo-trading-distribution-kuwait",
+      "odoo-payroll-kuwait",
     ],
   },
 ];
