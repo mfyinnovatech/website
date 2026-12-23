@@ -132,6 +132,8 @@ export function ContactForm() {
             </button>
           </div>
 
+          <p className="mt-6 text-sm text-ink-2">{t.jobsNote}</p>
+
           <dl className="mt-10 divide-y divide-line border-y border-line">
             <Row label={t.rowLinkedIn}>
               <a href={site.linkedin} target="_blank" rel="noreferrer" className="inline-flex items-center gap-1 hover:text-blue">

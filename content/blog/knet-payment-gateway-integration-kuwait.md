@@ -4,6 +4,7 @@ seoTitle: "KNET Payment Gateway Integration: Kuwait Guide (2026)"
 description: "How to add KNET to your website, app or ERP in Kuwait: direct bank vs MyFatoorah, Tap or UPayments, documents, fees, testing, Apple Pay and the 2026 changes."
 summary: "To accept KNET online in Kuwait you either integrate directly through a KNET member bank or go through a licensed payment provider such as MyFatoorah, Tap, UPayments or Hesabe. The direct route needs a merchant agreement with your bank, Transportal credentials, an HTTPS site and KNET certification, and usually has the lowest per-transaction fee; one bank's March 2026 schedule lists KD 200 setup, KD 30 a year and 0.100% plus KD 0.080 per KNET transaction. Providers are faster to start and bundle cards and Apple Pay, at a higher rate. Since a Central Bank of Kuwait circular in September 2025, merchants may not charge customers extra for paying by KNET or card."
 date: "2026-11-15"
+updated: "2026-12-23"
 author: "Maryam Mehboob"
 category: "Payments & integrations"
 tags: ["KNET", "Payment gateway", "Kuwait", "E-commerce", "Integration", "MyFatoorah", "Tap Payments", "Apple Pay", "Odoo"]
@@ -98,7 +99,7 @@ After go-live, match gateway settlements to orders every day. This is where an E
 ## Connecting KNET to Odoo, Shopify or your own system
 
 - **Shopify and similar platforms:** usually through a payment provider's app, because the platform limits custom checkout code.
-- **Odoo and other ERPs:** through the provider's module or a custom payment connector. Each successful payment can register against the sales order or invoice, the gateway fee can post to an expense account, and daily settlements can reconcile against the bank statement.
+- **Odoo and other ERPs:** through the provider's module or a custom payment connector. Odoo 20 also lists KNET as a standard payment method of its Amazon Payment Services provider, for Kuwait and KWD; see [Odoo for trading companies in Kuwait](/blog/odoo-trading-distribution-kuwait). Each successful payment can register against the sales order or invoice, the gateway fee can post to an expense account, and daily settlements can reconcile against the bank statement.
 - **Custom websites and mobile apps:** direct integration or the provider's API and SDKs. In apps, open the hosted payment page in a secure in-app browser and confirm the result from your server.
 
 Our guide to [connecting your ERP to KNET, banks and e-commerce](/blog/erp-integrations-kuwait-knet-banks-ecommerce) covers the reconciliation side in more depth. If you need a team to build the payment flow into your website or app, see our [software company in Kuwait](/software-company-kuwait) page.

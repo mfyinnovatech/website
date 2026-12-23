@@ -38,10 +38,10 @@ export const PROOF: Record<string, "videos" | "stories" | "quotes"> = {
    post is also the service that post links back to. */
 export const SERVICE_POSTS: Record<string, string[]> = {
   "erp-odoo": [
+    "odoo-trading-distribution-kuwait",
     "odoo-partner-uae-saudi-arabia-qatar-bahrain",
     "odoo-arabic",
     "odoo-customization-cost",
-    "upgrade-to-odoo-20",
   ],
   "web-saas": ["saas-vs-custom-software-cost-ai-era", "knet-payment-gateway-integration-kuwait"],
   "ai-data": ["ai-in-erp-2026-what-actually-works", "saas-vs-custom-software-cost-ai-era"],
@@ -51,6 +51,7 @@ export const SERVICE_POSTS: Record<string, string[]> = {
 };
 
 const POST_SERVICE: Record<string, string> = {
+  "upgrade-to-odoo-20": "erp-odoo",
   "odoo-zatca-phase-2-integration": "erp-odoo",
   "odoo-developer-vs-functional-vs-techno-functional-consultant": "erp-odoo",
   "odoo-partner-vs-odoo-direct-vs-freelancer": "erp-odoo",

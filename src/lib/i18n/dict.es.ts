@@ -305,6 +305,7 @@ export const es: Dict = {
     fallbackA: "El envío de correo aún no está configurado en este servidor.",
     fallbackLink: "Abre el mensaje en tu aplicación de correo",
     fallbackB: "como alternativa.",
+    jobsNote: "¿Buscas empleo? Por favor, no envíes CV a través de este formulario ni de nuestro correo: son solo para consultas de proyectos.",
     idle: "Tus datos llegan directamente a nuestra bandeja de entrada y a ningún otro sitio.",
     send: "Enviar consulta",
     sending: "Enviando",

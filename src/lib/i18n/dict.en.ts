@@ -307,6 +307,7 @@ export const en = {
     fallbackA: "Email sending is not set up on this server yet.",
     fallbackLink: "Open the message in your mail app",
     fallbackB: "instead.",
+    jobsNote: "Looking for a job? Please don't send CVs through this form or our email. They are for project inquiries only.",
     idle: "Your details go straight to our inbox and nowhere else.",
     send: "Send inquiry",
     sending: "Sending",

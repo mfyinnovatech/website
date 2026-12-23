@@ -305,6 +305,7 @@ export const de: Dict = {
     fallbackA: "Der E-Mail-Versand ist auf diesem Server noch nicht eingerichtet.",
     fallbackLink: "Nachricht stattdessen im Mailprogramm öffnen",
     fallbackB: "und dort absenden.",
+    jobsNote: "Auf Jobsuche? Bitte senden Sie keine Lebensläufe über dieses Formular oder per E-Mail. Beides ist nur für Projektanfragen gedacht.",
     idle: "Ihre Angaben gehen direkt in unser Postfach und nirgendwo sonst hin.",
     send: "Anfrage senden",
     sending: "Wird gesendet",

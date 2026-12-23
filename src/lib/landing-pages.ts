@@ -40,7 +40,7 @@ export const LANDINGS: Record<
   "erp-for-wholesale-distributors": {
     market: "US",
     services: ["erp-odoo", "automation-cloud", "finance-ops", "ai-data"],
-    posts: ["us-distributor-quickbooks-to-erp-case-study", "how-long-does-an-erp-implementation-take", "how-to-plan-an-erp-budget", "saas-vs-custom-software-cost-ai-era"],
+    posts: ["us-distributor-quickbooks-to-erp-case-study", "odoo-trading-distribution-kuwait", "how-long-does-an-erp-implementation-take", "how-to-plan-an-erp-budget"],
     odooApps: true,
   },
   "odoo-partner-europe": {

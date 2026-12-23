@@ -120,7 +120,7 @@ This is general information, not legal or accounting advice. Confirm the require
 
 MFY Innovatech is an official Odoo partner with its own finance team. For Qayd, we review your chart of accounts, restructure it so it maps cleanly to IFRS statement lines, set up three-decimal KWD, payroll accruals and related-party accounts in Odoo, and work with your auditor on the export route that fits your system. If you are not on Odoo, we can do the same review on your current system or plan a move.
 
-See our [finance and accounting services](/services/finance-operations) and [Odoo partner in Kuwait](/odoo-partner-kuwait) page, or [send us your requirements](/contact) and message us on WhatsApp at +965 5566 3826.
+See our [finance and accounting services](/services/finance-operations) and [Odoo partner in Kuwait](/odoo-partner-kuwait) page, or [send us your requirements](/contact) and message us on WhatsApp at +965 5566 3826. This service is for companies preparing their Qayd filing; we do not take job applications through these channels.
 
 ### Sources
 
