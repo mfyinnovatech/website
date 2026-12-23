@@ -25,7 +25,7 @@ faqs:
 
 "Why pay for Odoo when there is a free version?" It is a fair question, and the honest answer is that some companies should not pay. This guide compares the two editions using [Odoo's own edition list](https://www.odoo.com/page/editions), checked on 3 December 2026, and shows what the difference means for a company in Kuwait or the Gulf.
 
-A note on bias: MFY Innovatech is an official Odoo partner. We say below where Community is the better choice.
+A note on bias: MFYInnovatech is an official Odoo partner. We say below where Community is the better choice.
 
 ## Odoo Enterprise vs Community at a glance
 
@@ -131,9 +131,9 @@ If those six items cost less than the licence, Community is the right answer. Fo
 5. Which third-party modules would you depend on, and who maintains them?
 6. What is the five-year total for each option, including people?
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner working in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. We map your processes to the two editions, tell you plainly if Community is enough, and give you a written scope per phase if it is not. See our [Odoo partner in Kuwait](/odoo-partner-kuwait) page and [ERP services](/services/erp-implementation), or [send us your requirements](/contact) or a WhatsApp message at +965 5566 3826.
+MFYInnovatech is an official Odoo partner working in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. We map your processes to the two editions, tell you plainly if Community is enough, and give you a written scope per phase if it is not. See our [Odoo partner in Kuwait](/odoo-partner-kuwait) page and [ERP services](/services/erp-implementation), or [send us your requirements](/contact) or a WhatsApp message at +965 5566 3826.
 
 ### Sources
 

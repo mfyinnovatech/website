@@ -170,4 +170,4 @@ Our article on [why HR and payroll implementations go over budget](/blog/why-hr-
 
 ## Need help with Odoo payroll in Kuwait?
 
-MFY Innovatech is an Odoo partner working with companies in Kuwait and the GCC. We set up Odoo payroll, test it against your current payroll, and build the bank export your bank needs. See our [Odoo partner page for Kuwait](/odoo-partner-kuwait), the complete [Odoo in Kuwait and the GCC guide](/blog/odoo-kuwait-gcc-guide), or [contact us](/contact) for a written, phased scope.
+MFYInnovatech is an Odoo partner working with companies in Kuwait and the GCC. We set up Odoo payroll, test it against your current payroll, and build the bank export your bank needs. See our [Odoo partner page for Kuwait](/odoo-partner-kuwait), the complete [Odoo in Kuwait and the GCC guide](/blog/odoo-kuwait-gcc-guide), or [contact us](/contact) for a written, phased scope.

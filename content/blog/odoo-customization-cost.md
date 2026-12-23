@@ -24,7 +24,7 @@ faqs:
 
 "Can Odoo do it?" is almost always yes. The better question is *how*: by a setting, by Studio, by code, or by connecting another system, because each answer has a different price today and a different bill at every upgrade. This guide gives you the levels, the catches and a way to decide.
 
-A note on bias: MFY Innovatech is an official Odoo partner and builds Odoo modules, and we still advise most clients to customise less.
+A note on bias: MFYInnovatech is an official Odoo partner and builds Odoo modules, and we still advise most clients to customise less.
 
 ## What are the levels of Odoo customization?
 
@@ -115,9 +115,9 @@ A partner who reads this should be able to say whether it is configuration, Stud
 5. Maintenance agreed: partner, in-house or covered by Odoo.
 6. Upgrade impact estimated for the next version.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech's functional consultants and developers work as one team. We start by trying to solve each request without code, and build modules only where they pay for themselves, documented and upgrade-ready. See [Odoo developers in Kuwait](/odoo-developer-kuwait) and our guide to [which Odoo role you need](/blog/odoo-developer-vs-functional-vs-techno-functional-consultant), or [send us your list of changes](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech's functional consultants and developers work as one team. We start by trying to solve each request without code, and build modules only where they pay for themselves, documented and upgrade-ready. See [Odoo developers in Kuwait](/odoo-developer-kuwait) and our guide to [which Odoo role you need](/blog/odoo-developer-vs-functional-vs-techno-functional-consultant), or [send us your list of changes](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 

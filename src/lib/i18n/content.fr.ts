@@ -9,7 +9,7 @@ const by = <T, K extends keyof T>(list: T[], key: K, map: Record<string, Partial
 export const site = {
   ...en.site,
   description:
-    "MFY Innovatech est une société de logiciels, d’ERP et d’IA qui développe des produits web et mobiles sur mesure, des systèmes ERP, des solutions d’IA et de données et des animations 3D de produits pour des entreprises sur cinq continents. Elle est aussi partenaire officiel Odoo.",
+    "MFYInnovatech est une société de logiciels, d’ERP et d’IA qui développe des produits web et mobiles sur mesure, des systèmes ERP, des solutions d’IA et de données et des animations 3D de produits pour des entreprises sur cinq continents. Elle est aussi partenaire officiel Odoo.",
   location: "À distance · Clients sur cinq continents",
   partner: { ...en.site.partner, label: "Partenaire officiel Odoo" },
 };
@@ -111,7 +111,7 @@ export const videoTestimonials: en.VideoTestimonial[] = by(en.videoTestimonials,
 export const testimonials: en.TextTestimonial[] = [
   {
     ...en.testimonials[0],
-    quote: "Le souci du détail et la maîtrise technique de l’équipe MFY Innovatech sont inégalés. Elle a livré notre intégration Odoo en avance sur le calendrier et avec une précision parfaite.",
+    quote: "Le souci du détail et la maîtrise technique de l’équipe MFYInnovatech sont inégalés. Elle a livré notre intégration Odoo en avance sur le calendrier et avec une précision parfaite.",
     name: "Client",
     role: "Direction des opérations (traduit de l’anglais)",
     service: "ERP Odoo",
@@ -218,7 +218,7 @@ export const featuredTools = en.featuredTools;
 export const brandVideo = {
   ...en.brandVideo,
   description:
-    "La plupart des entreprises fonctionnent avec des tableurs, des applications isolées et quelqu’un qui copie les données de l’un à l’autre. MFY Innovatech remplace tout cela par un système unique et synchronisé pour les ventes, le stock, les achats, la comptabilité, les RH et la paie, et développe des logiciels sur mesure, des applications iOS et Android, de l’IA, des automatisations et des animations 3D de produits photoréalistes.",
+    "La plupart des entreprises fonctionnent avec des tableurs, des applications isolées et quelqu’un qui copie les données de l’un à l’autre. MFYInnovatech remplace tout cela par un système unique et synchronisé pour les ventes, le stock, les achats, la comptabilité, les RH et la paie, et développe des logiciels sur mesure, des applications iOS et Android, de l’IA, des automatisations et des animations 3D de produits photoréalistes.",
   chapters: [
     { t: 0, label: "Tableurs ou système unique" },
     { t: 21, label: "Qui nous sommes" },

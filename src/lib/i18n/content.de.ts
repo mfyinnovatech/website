@@ -9,7 +9,7 @@ const by = <T, K extends keyof T>(list: T[], key: K, map: Record<string, Partial
 export const site = {
   ...en.site,
   description:
-    "MFY Innovatech ist ein Unternehmen für Software, ERP und KI: individuelle Web- und Mobile-Produkte, ERP-Systeme, KI- und Datenlösungen sowie 3D-Produktanimation für Unternehmen auf fünf Kontinenten. Außerdem sind wir offizieller Odoo-Partner.",
+    "MFYInnovatech ist ein Unternehmen für Software, ERP und KI: individuelle Web- und Mobile-Produkte, ERP-Systeme, KI- und Datenlösungen sowie 3D-Produktanimation für Unternehmen auf fünf Kontinenten. Außerdem sind wir offizieller Odoo-Partner.",
   location: "Remote-first · Kunden auf fünf Kontinenten",
   partner: { ...en.site.partner, label: "Offizieller Odoo-Partner" },
 };
@@ -109,7 +109,7 @@ export const videoTestimonials: en.VideoTestimonial[] = by(en.videoTestimonials,
 export const testimonials: en.TextTestimonial[] = [
   {
     ...en.testimonials[0],
-    quote: "Die Liebe zum Detail und das technische Können des Teams von MFY Innovatech sind unübertroffen. Unsere Odoo-Einführung wurde vor dem Zeitplan und mit absoluter Präzision geliefert.",
+    quote: "Die Liebe zum Detail und das technische Können des Teams von MFYInnovatech sind unübertroffen. Unsere Odoo-Einführung wurde vor dem Zeitplan und mit absoluter Präzision geliefert.",
     name: "Kunde",
     role: "Operative Leitung (aus dem Englischen übersetzt)",
     service: "Odoo ERP",
@@ -216,7 +216,7 @@ export const featuredTools = en.featuredTools;
 export const brandVideo = {
   ...en.brandVideo,
   description:
-    "Die meisten Unternehmen arbeiten mit Tabellen, nicht verbundenen Apps und jemandem, der Daten zwischen ihnen kopiert. MFY Innovatech ersetzt das durch ein synchronisiertes System für Verkauf, Lager, Einkauf, Buchhaltung, Personal und Lohn und entwickelt Individualsoftware, iOS- und Android-Apps, KI und Automatisierung sowie fotorealistische 3D-Produktanimation.",
+    "Die meisten Unternehmen arbeiten mit Tabellen, nicht verbundenen Apps und jemandem, der Daten zwischen ihnen kopiert. MFYInnovatech ersetzt das durch ein synchronisiertes System für Verkauf, Lager, Einkauf, Buchhaltung, Personal und Lohn und entwickelt Individualsoftware, iOS- und Android-Apps, KI und Automatisierung sowie fotorealistische 3D-Produktanimation.",
   chapters: [
     { t: 0, label: "Tabellen oder ein System" },
     { t: 21, label: "Wer wir sind" },

@@ -60,6 +60,6 @@ The five animations are in our [3D portfolio](/services/3d-product-animation).
 
 If you are deciding how to budget for visual content alongside software, our guide to [SaaS versus custom software costs](/blog/saas-vs-custom-software-cost-ai-era) explains how we scope and price custom work.
 
-## How MFY Innovatech works on 3D product animation
+## How MFYInnovatech works on 3D product animation
 
 Our team models, lights and animates products in-house to produce launch films, explainer animations, industrial visualizations and e-commerce renders for companies in the United States, the Gulf and Europe. Nine productions have been released so far, from medical chambers to consumer packaging, and every project hands over the native scene files with the renders. See our [3D product animation services](/services/3d-product-animation) or our work for [US companies](/software-development-company-usa).

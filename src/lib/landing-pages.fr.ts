@@ -12,7 +12,7 @@ export const landingPagesFr: Record<string, LandingCopy> = {
     h1: "Votre partenaire Odoo en France, du premier atelier à la clôture mensuelle.",
     lead: "Un intégrateur Odoo officiel qui déploie, adapte et fait évoluer l’ERP des PME françaises, avec une comptabilité paramétrée correctement dès le départ.",
     answer:
-      "MFY Innovatech est un partenaire officiel Odoo qui accompagne à distance les PME en France, ainsi qu’en Belgique, en Suisse et au Luxembourg. Notre équipe assure l’intégration ERP de bout en bout : ventes, stock, achats, comptabilité, production et RH, avec la localisation française d’Odoo (plan comptable PCG et export FEC), la préparation à la facturation électronique et les modules sur mesure. Une première phase ciblée est généralement mise en service en 8 à 14 semaines.",
+      "MFYInnovatech est un partenaire officiel Odoo qui accompagne à distance les PME en France, ainsi qu’en Belgique, en Suisse et au Luxembourg. Notre équipe assure l’intégration ERP de bout en bout : ventes, stock, achats, comptabilité, production et RH, avec la localisation française d’Odoo (plan comptable PCG et export FEC), la préparation à la facturation électronique et les modules sur mesure. Une première phase ciblée est généralement mise en service en 8 à 14 semaines.",
     pointsLabel: "Pensé pour la France",
     pointsTitle: "Ce qu’une PME française attend de son ERP, dès le premier jour.",
     points: [
@@ -23,7 +23,7 @@ export const landingPagesFr: Record<string, LandingCopy> = {
     ],
     servicesTitle: "Nos services autour de votre ERP Odoo.",
     faqs: [
-      { q: "MFY Innovatech a-t-il un bureau en France ?", a: "Non. MFYINNOVATECH LLC est une société immatriculée aux États-Unis qui travaille entièrement à distance, sans bureau en France. Les ateliers, la formation et le suivi se font en visioconférence, sur des plages horaires définies avec vous." },
+      { q: "MFYInnovatech a-t-il un bureau en France ?", a: "Non. MFYINNOVATECH LLC est une société immatriculée aux États-Unis qui travaille entièrement à distance, sans bureau en France. Les ateliers, la formation et le suivi se font en visioconférence, sur des plages horaires définies avec vous." },
       { q: "Dans quelle langue se déroule le projet ?", a: "La langue du projet est convenue dès le départ ; l’anglais est notre langue de travail standard. L’interface et les documents d’Odoo peuvent, eux, être en français." },
       { q: "Quelles sont les dates de la facturation électronique ?", a: "Depuis le 1er septembre 2026, toutes les entreprises assujetties à la TVA doivent pouvoir recevoir des factures électroniques, et les grandes entreprises et ETI doivent en émettre. Les PME et micro-entreprises devront en émettre à partir du 1er septembre 2027. Les factures transitent par une plateforme agréée : vérifiez votre situation avec votre expert-comptable ou sur impots.gouv.fr." },
       { q: "Odoo est-il adapté à la comptabilité française ?", a: "Oui. Odoo propose une localisation française avec le plan comptable PCG et l’export FEC. Encore faut-il bien la paramétrer : nous validons le plan comptable, les taxes et les journaux avec votre expert-comptable avant toute saisie." },
@@ -40,7 +40,7 @@ export const landingPagesFr: Record<string, LandingCopy> = {
     h1: "Développement logiciel sur mesure pour les entreprises en France.",
     lead: "Applications métier, plateformes SaaS, applications mobiles, IA et intégrations : une seule équipe, à distance, du cadrage écrit à l’exploitation.",
     answer:
-      "MFY Innovatech est une société de développement logiciel sur mesure qui travaille à distance avec les entreprises en France, en Belgique, en Suisse et au Luxembourg. Notre équipe conçoit des applications métier et des plateformes SaaS, des applications iOS et Android, des solutions d’IA et des intégrations avec votre ERP ou votre CRM. Le périmètre et les jalons sont validés par écrit avant le développement, et le code source vous est remis à la livraison.",
+      "MFYInnovatech est une société de développement logiciel sur mesure qui travaille à distance avec les entreprises en France, en Belgique, en Suisse et au Luxembourg. Notre équipe conçoit des applications métier et des plateformes SaaS, des applications iOS et Android, des solutions d’IA et des intégrations avec votre ERP ou votre CRM. Le périmètre et les jalons sont validés par écrit avant le développement, et le code source vous est remis à la livraison.",
     pointsLabel: "Pourquoi nous choisir",
     pointsTitle: "Un logiciel à vos mesures, et qui vous appartient.",
     points: [
@@ -51,7 +51,7 @@ export const landingPagesFr: Record<string, LandingCopy> = {
     ],
     servicesTitle: "Ce que nous développons pour vous.",
     faqs: [
-      { q: "MFY Innovatech est-elle une société française ?", a: "Non. MFYINNOVATECH LLC est immatriculée aux États-Unis et travaille entièrement à distance, sans bureau en France. Les réunions se tiennent en visioconférence, sur des plages horaires définies avec vous." },
+      { q: "MFYInnovatech est-elle une société française ?", a: "Non. MFYINNOVATECH LLC est immatriculée aux États-Unis et travaille entièrement à distance, sans bureau en France. Les réunions se tiennent en visioconférence, sur des plages horaires définies avec vous." },
       { q: "Dans quelle langue travaillez-vous ?", a: "La langue du projet est convenue dès le départ ; l’anglais est notre langue de travail standard. L’interface de votre application peut être développée en français." },
       { q: "Avez-vous déjà des clients en France ?", a: "Oui. Heykiz, e-commerce beauté en France, compte parmi nos clients, aux côtés d’entreprises d’Europe, d’Amérique du Nord, du Golfe, d’Afrique et d’Australie." },
       { q: "Logiciel sur mesure ou solution standard : que choisir ?", a: "Si un logiciel standard ou un ERP couvre votre besoin avec peu d’adaptations, c’est souvent le meilleur choix, et nous vous le dirons. Le sur-mesure se justifie quand votre processus fait votre différence, ou quand vos équipes contournent l’outil au quotidien." },

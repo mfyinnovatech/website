@@ -9,7 +9,7 @@ const by = <T, K extends keyof T>(list: T[], key: K, map: Record<string, Partial
 export const site = {
   ...en.site,
   description:
-    "MFY Innovatech es una empresa de software, ERP e IA que crea productos web y móviles a medida, sistemas ERP, soluciones de IA y datos y animación 3D de producto para empresas en cinco continentes. También es partner oficial de Odoo.",
+    "MFYInnovatech es una empresa de software, ERP e IA que crea productos web y móviles a medida, sistemas ERP, soluciones de IA y datos y animación 3D de producto para empresas en cinco continentes. También es partner oficial de Odoo.",
   location: "En remoto · Clientes en cinco continentes",
   partner: { ...en.site.partner, label: "Partner oficial de Odoo" },
 };
@@ -109,7 +109,7 @@ export const videoTestimonials: en.VideoTestimonial[] = by(en.videoTestimonials,
 export const testimonials: en.TextTestimonial[] = [
   {
     ...en.testimonials[0],
-    quote: "La atención al detalle y la destreza técnica del equipo de MFY Innovatech son inigualables. Entregaron nuestra implantación de Odoo antes de lo previsto y con una precisión perfecta.",
+    quote: "La atención al detalle y la destreza técnica del equipo de MFYInnovatech son inigualables. Entregaron nuestra implantación de Odoo antes de lo previsto y con una precisión perfecta.",
     name: "Cliente",
     role: "Responsable de operaciones, traducido del inglés",
     service: "Odoo ERP",
@@ -216,7 +216,7 @@ export const featuredTools = en.featuredTools;
 export const brandVideo = {
   ...en.brandVideo,
   description:
-    "La mayoría de las empresas funcionan con hojas de cálculo, aplicaciones inconexas y alguien que copia datos de una a otra. MFY Innovatech lo sustituye por un único sistema sincronizado para ventas, inventario, compras, contabilidad, RR. HH. y nóminas, y crea software a medida, apps iOS y Android, IA y automatización, y animación 3D fotorrealista de producto.",
+    "La mayoría de las empresas funcionan con hojas de cálculo, aplicaciones inconexas y alguien que copia datos de una a otra. MFYInnovatech lo sustituye por un único sistema sincronizado para ventas, inventario, compras, contabilidad, RR. HH. y nóminas, y crea software a medida, apps iOS y Android, IA y automatización, y animación 3D fotorrealista de producto.",
   chapters: [
     { t: 0, label: "Hojas de cálculo frente a un solo sistema" },
     { t: 21, label: "Quiénes somos" },

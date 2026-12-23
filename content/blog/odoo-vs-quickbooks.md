@@ -24,7 +24,7 @@ faqs:
 
 QuickBooks is often the first accounting system a company buys, and for many it stays the right one. The question usually comes up when stock is wrong, staff retype orders, or a second company opens. This guide compares Odoo and QuickBooks for growing companies in Kuwait and the USA.
 
-A note on bias: MFY Innovatech is an official Odoo partner. We say clearly when QuickBooks is the better choice.
+A note on bias: MFYInnovatech is an official Odoo partner. We say clearly when QuickBooks is the better choice.
 
 ## Odoo vs QuickBooks at a glance
 
@@ -118,9 +118,9 @@ One or two of these can be fixed inside QuickBooks. Five or more usually means t
 4. Ask for a written Odoo scope for phase one only.
 5. Plan the move with our [Odoo migration guide](/blog/how-to-migrate-to-odoo).
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner serving Kuwait, the Gulf and the USA. We will tell you if QuickBooks is still enough. If it is not, we scope a first phase, migrate the open items and reconcile them with your finance team. See [ERP services](/services/erp-implementation) and [Odoo partner in Kuwait](/odoo-partner-kuwait), or [contact us](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an official Odoo partner serving Kuwait, the Gulf and the USA. We will tell you if QuickBooks is still enough. If it is not, we scope a first phase, migrate the open items and reconcile them with your finance team. See [ERP services](/services/erp-implementation) and [Odoo partner in Kuwait](/odoo-partner-kuwait), or [contact us](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 
@@ -129,4 +129,4 @@ MFY Innovatech is an official Odoo partner serving Kuwait, the Gulf and the USA.
 - Method: [QuickBooks Desktop status](https://www.method.me/blog/quickbooks-desktop-discontinued/) (third-party)
 - Odoo: [currency data](https://github.com/odoo/odoo/blob/19.0/odoo/addons/base/data/res_currency_data.xml) and [pricing configurator](https://www.odoo.com/pricing-configurator)
 
-Facts checked on 3 December 2026. QuickBooks is a trademark of Intuit; MFY Innovatech is not affiliated with Intuit.
+Facts checked on 3 December 2026. QuickBooks is a trademark of Intuit; MFYInnovatech is not affiliated with Intuit.

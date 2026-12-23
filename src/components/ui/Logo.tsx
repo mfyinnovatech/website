@@ -23,7 +23,7 @@ export function Logo({
   return (
     <Image
       src={src}
-      alt="MFY Innovatech"
+      alt="MFYInnovatech"
       width={width}
       height={Math.round(width / ratio)}
       priority={priority}
@@ -36,7 +36,7 @@ export function Logo({
 export function LogoLink(props: Props & { href?: string }) {
   const { href = "/", ...rest } = props;
   return (
-    <Link href={href} aria-label="MFY Innovatech — home" className="inline-flex items-center">
+    <Link href={href} aria-label="MFYInnovatech — home" className="inline-flex items-center">
       <Logo {...rest} />
     </Link>
   );

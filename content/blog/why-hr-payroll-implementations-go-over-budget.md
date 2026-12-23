@@ -95,7 +95,7 @@ Projects that switch payroll over without a parallel run find errors on payday, 
 8. Track budget against actuals at each milestone.
 9. Hold 10 to 15 percent contingency for genuine surprises.
 
-## How MFY Innovatech runs HR and payroll projects
+## How MFYInnovatech runs HR and payroll projects
 
 We implement HR and payroll inside the ERP wherever finance already lives there, so payroll posts to the ledger without another integration. As an [official Odoo partner](/services/erp-implementation), we configure employees, attendance, leave and payroll rules, including [Kuwait-specific rules](/odoo-partner-kuwait), and test them with a parallel run before go-live. The scope, milestones and data plan are written down before configuration starts.
 

@@ -42,7 +42,7 @@ Still deciding between Odoo, SAP Business One and Business Central? Start with o
 
 ### 1. An Odoo partnership, backed by proof of work
 
-Ask whether the company is an Odoo partner, then ask what matters more: what it has actually delivered. (If you are still deciding between a partner, Odoo's own consultants and a freelancer, read [Odoo partner vs Odoo direct vs freelancer](/blog/odoo-partner-vs-odoo-direct-vs-freelancer).) A partnership gives access to Odoo's partner resources and a direct line to Odoo when something in the core product needs a fix. Proof of work tells you whether the team can deliver for a company like yours: live systems, real documents, references and the people who will configure your system. MFY Innovatech is an [official Odoo partner](/services/erp-implementation), and we expect to show you all of this before you sign.
+Ask whether the company is an Odoo partner, then ask what matters more: what it has actually delivered. (If you are still deciding between a partner, Odoo's own consultants and a freelancer, read [Odoo partner vs Odoo direct vs freelancer](/blog/odoo-partner-vs-odoo-direct-vs-freelancer).) A partnership gives access to Odoo's partner resources and a direct line to Odoo when something in the core product needs a fix. Proof of work tells you whether the team can deliver for a company like yours: live systems, real documents, references and the people who will configure your system. MFYInnovatech is an [official Odoo partner](/services/erp-implementation), and we expect to show you all of this before you sign.
 
 ### 2. Kuwaiti dinar and three-decimal accounting
 
@@ -91,7 +91,7 @@ Kuwait's Odoo demand comes mostly from distribution and trading companies, contr
 
 For what drives the licence and implementation cost, see [Odoo implementation cost in Kuwait and the GCC](/blog/odoo-implementation-cost-kuwait-gcc).
 
-## How MFY Innovatech works with Kuwaiti companies
+## How MFYInnovatech works with Kuwaiti companies
 
 We are an official Odoo partner working remote-first with clients in Kuwait, the UAE, Saudi Arabia and Qatar, with overlap hours agreed per project. Our process is written down before we build: [discover, define, build, run](/services#process). Scope and milestones are agreed in writing, and any change is discussed openly before we continue.
 

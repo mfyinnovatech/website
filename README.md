@@ -1,6 +1,6 @@
-# MFY Innovatech — website
+# MFYInnovatech — website
 
-Marketing site for [MFY Innovatech](https://mfyinnova.tech), an official Odoo partner and software studio.
+Marketing site for [MFYInnovatech](https://mfyinnova.tech), an official Odoo partner and software studio.
 
 Built with Next.js 16 (App Router), Tailwind CSS v4 and Framer Motion. Fonts (Sora, Source Sans 3, DM Mono) are self-hosted through `next/font`.
 

@@ -114,9 +114,9 @@ We did not find separate related-party accounts for receivables and payables in 
 
 This is general information, not accounting, legal or tax advice. Confirm the treatment with your auditor.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner with its own finance team. We set up the Kuwait chart, three-decimal KWD, bilingual documents, KNET matching and monthly accruals, and work with your auditor on Qayd. See our [finance operations](/services/finance-operations) and [Odoo partner in Kuwait](/odoo-partner-kuwait) pages, or [send us your requirements](/contact) or a WhatsApp message at +965 5566 3826.
+MFYInnovatech is an official Odoo partner with its own finance team. We set up the Kuwait chart, three-decimal KWD, bilingual documents, KNET matching and monthly accruals, and work with your auditor on Qayd. See our [finance operations](/services/finance-operations) and [Odoo partner in Kuwait](/odoo-partner-kuwait) pages, or [send us your requirements](/contact) or a WhatsApp message at +965 5566 3826.
 
 ### Sources
 

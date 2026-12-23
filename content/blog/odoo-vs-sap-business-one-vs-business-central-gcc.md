@@ -24,7 +24,7 @@ faqs:
 
 Almost every ERP conversation we have in Kuwait and the Gulf ends up at the same shortlist: **Odoo, SAP Business One and Microsoft Dynamics 365 Business Central**. All three are serious products used by thousands of small and mid-sized companies. The right choice depends on your size, your existing systems, the countries you operate in and, more than anything, the partner who implements it.
 
-A note on bias first: MFY Innovatech is an official Odoo partner. We have tried to keep this comparison fair, and we say plainly where SAP Business One or Business Central is the better fit.
+A note on bias first: MFYInnovatech is an official Odoo partner. We have tried to keep this comparison fair, and we say plainly where SAP Business One or Business Central is the better fit.
 
 ## Odoo vs SAP Business One vs Business Central at a glance
 
@@ -113,7 +113,7 @@ Many of the companies we work with are headquartered in the USA with a subsidiar
 4. **Compare five-year cost, not year-one licences.** Include implementation, integrations, support, upgrades and internal time. Our [ERP timeline guide](/blog/how-long-does-an-erp-implementation-take) helps you estimate the project length too.
 5. **Choose the partner as carefully as the product.** Most ERP failures are delivery failures. Our checklist for [choosing an Odoo implementation company in Kuwait](/blog/best-odoo-implementation-company-in-kuwait) applies to any ERP partner.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
 As an official Odoo partner, our team implements Odoo for companies in Kuwait, the GCC and the USA, including Arabic documents, three-decimal KWD, KNET and bank integrations and local payroll. If Odoo is not the right fit for you, we will say so. See our [ERP implementation services](/services/erp-implementation) and our [Odoo partner page for Kuwait](/odoo-partner-kuwait).
 

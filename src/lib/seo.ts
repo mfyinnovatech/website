@@ -39,6 +39,7 @@ export function organizationGraph(locale: Locale) {
       "@type": "Organization",
       "@id": ORG_ID,
       name: site.name,
+      alternateName: ["MFY Innovatech", "MFY"],
       legalName: site.legalName,
       url: site.url,
       logo: { "@type": "ImageObject", url: `${site.url}/brand/logo-blue.png`, width: 1600, height: 902 },

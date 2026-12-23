@@ -73,4 +73,4 @@ faqs:
 
 المشاريع التي تبقى ضمن الميزانية ليست تلك التي تحمل أقل تقدير، بل تلك التي لديها نطاق مكتوب، ومرحلة أولى قياسية، وبيانات نظيفة، وقرارات سريعة. ولأكثر أسباب فشل الميزانيات شيوعاً، اقرأ [لماذا تتجاوز مشاريع ERP ميزانيتها](/ar/blog/why-erp-projects-go-over-budget). وإذا كان المشروع قد تجاوزها بالفعل، فاطّلع على [كيف تعيده إلى مساره](/ar/blog/erp-project-over-budget-how-to-recover).
 
-MFY Innovatech [شريك Odoo رسمي](/ar/services/erp-implementation) يكتب النطاق قبل البناء ويُبقي المرحلة الأولى قريبة من القياسي. نعمل مع شركات في [الولايات المتحدة](/ar/software-development-company-usa) و[الكويت](/ar/odoo-partner-kuwait) وفي أنحاء الخليج وأوروبا.
+MFYInnovatech [شريك Odoo رسمي](/ar/services/erp-implementation) يكتب النطاق قبل البناء ويُبقي المرحلة الأولى قريبة من القياسي. نعمل مع شركات في [الولايات المتحدة](/ar/software-development-company-usa) و[الكويت](/ar/odoo-partner-kuwait) وفي أنحاء الخليج وأوروبا.

@@ -50,7 +50,7 @@ function toMeta(slug: string, data: Record<string, unknown>, content: string, lo
     summary: data.summary ? String(data.summary) : undefined,
     date: String(data.date ?? new Date().toISOString().slice(0, 10)),
     updated: data.updated ? String(data.updated) : undefined,
-    author: String(data.author ?? "MFY Innovatech"),
+    author: String(data.author ?? "MFYInnovatech"),
     tags: Array.isArray(data.tags) ? data.tags.map(String) : [],
     category: String(data.category ?? "Insights"),
     readingMinutes: readingTime(content),

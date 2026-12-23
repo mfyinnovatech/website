@@ -1,10 +1,10 @@
 /* UI strings — English. The Arabic file mirrors this shape exactly. */
 export const en = {
   meta: {
-    title: "MFY Innovatech — Odoo Partner, Custom Software, AI & 3D Studio",
+    title: "MFYInnovatech — Odoo Partner, Custom Software, AI & 3D Studio",
     description:
       "Official Odoo partner and software studio: custom web and mobile apps, AI and data, Odoo ERP implementation and 3D product animation for clients worldwide.",
-    ogAlt: "MFY Innovatech",
+    ogAlt: "MFYInnovatech",
   },
   nav: {
     home: "Home",
@@ -17,7 +17,7 @@ export const en = {
     ctaShort: "Start",
     openMenu: "Open menu",
     closeMenu: "Close menu",
-    logoAria: "MFY Innovatech — home",
+    logoAria: "MFYInnovatech — home",
     switchTo: "العربية",
     switchAria: "Switch to Arabic",
   },
@@ -32,7 +32,7 @@ export const en = {
     disciplinesAria: "Disciplines",
     disciplines: ["Software & AI", "ERP · Odoo", "3D animation", "Finance ops"],
     landmarksCaption: "Across the globe",
-    playReel: "Play the MFY Innovatech video",
+    playReel: "Play the MFYInnovatech video",
     reelLabel: "Watch · 2 min",
     reelNote: "Software · ERP · AI · 3D",
     proof: [
@@ -100,7 +100,7 @@ export const en = {
       eyebrow: "Selected work",
       h1a: "Products you can watch",
       h1b: "before they ship.",
-      metaDescription: "Photoreal 3D product animations for medical equipment, consumer products and packaging, modeled, lit and animated in-house by MFY Innovatech.",
+      metaDescription: "Photoreal 3D product animations for medical equipment, consumer products and packaging, modeled, lit and animated in-house by MFYInnovatech.",
       lead: "Nine 3D productions released to date, from hyperbaric medical equipment to consumer packaging. Software and ERP engagements are shared on request.",
       galleryLabel: "3D product animation",
       galleryH2a: "Every production,",
@@ -167,7 +167,7 @@ export const en = {
     button: "Start a project",
   },
   footer: {
-    heading: "Get connected with MFY Innovatech",
+    heading: "Get connected with MFYInnovatech",
     sub: "Odoo, AI and 3D notes, straight from the studio.",
     linkedin: "LinkedIn",
     founderLinkedin: "Maryam on LinkedIn",
@@ -210,11 +210,11 @@ export const en = {
     callPakistan: "Pakistan",
     email: "Email",
     form: "Send a project brief",
-    prefill: "Hi MFY Innovatech, I'm reading \"{topic}\" on your website and would like to talk about a project.",
+    prefill: "Hi MFYInnovatech, I'm reading \"{topic}\" on your website and would like to talk about a project.",
   },
   brandVideo: {
     eyebrow: "Watch · 2 min",
-    heading: "MFY Innovatech in two minutes.",
+    heading: "MFYInnovatech in two minutes.",
     play: "Play video",
     chapters: "In this video",
     langNote: "",
@@ -222,7 +222,7 @@ export const en = {
   about: {
     metaTitle: "About",
     metaDescription:
-      "MFY Innovatech is a founder-led software studio: precise, bold and built to be trusted. Web, mobile, AI, Odoo ERP and 3D visualization from one accountable team.",
+      "MFYInnovatech is a founder-led software studio: precise, bold and built to be trusted. Web, mobile, AI, Odoo ERP and 3D visualization from one accountable team.",
     eyebrow: "About the studio",
     h1a: "Precise, bold and",
     h1b: "built to be trusted.",
@@ -231,7 +231,7 @@ export const en = {
     storyLabel: "The studio",
     storyH2: "One team, from the first diagram to the accounting close.",
     story: [
-      "MFY Innovatech started with a simple observation: most companies do not need five vendors, they need one team that understands the whole system. The software, the ERP it feeds, the accounting it produces, and the story that sells it.",
+      "MFYInnovatech started with a simple observation: most companies do not need five vendors, they need one team that understands the whole system. The software, the ERP it feeds, the accounting it produces, and the story that sells it.",
       "So we built a studio around that. Engineers who ship web, mobile and AI products. Odoo specialists who structure the chart of accounts before the first invoice. A 3D team that models, lights and animates the product before it exists.",
       "We work remote-first, with clients across North America, Europe, the Gulf, Africa and Australia, and an official Odoo partnership behind every ERP engagement.",
     ],
@@ -277,7 +277,7 @@ export const en = {
   },
   contact: {
     metaTitle: "Contact",
-    metaDescription: "Start a project with MFY Innovatech. Email and a short project brief. Replies within one business day.",
+    metaDescription: "Start a project with MFYInnovatech. Email and a short project brief. Replies within one business day.",
     eyebrow: "Contact",
     h1a: "Tell us what you need to ship.",
     h1b: "We'll reply with questions.",
@@ -316,8 +316,8 @@ export const en = {
   blog: {
     metaTitle: "Blog",
     metaDescription:
-      "Practical writing on Odoo ERP, AI in operations, 3D product visualization and shipping software that holds up. From the MFY Innovatech team.",
-    ogAlt: "MFY Innovatech blog",
+      "Practical writing on Odoo ERP, AI in operations, 3D product visualization and shipping software that holds up. From the MFYInnovatech team.",
+    ogAlt: "MFYInnovatech blog",
     eyebrow: "Blog",
     h1a: "Notes from the studio.",
     h1b: "Odoo, AI and shipping software.",
@@ -334,7 +334,7 @@ export const en = {
     start: "Start a project",
     odooServices: "Odoo services",
     allPosts: "All posts",
-    feedTitle: "MFY Innovatech — Blog",
+    feedTitle: "MFYInnovatech — Blog",
     hubLabel: "Part of our guide:",
     summaryLabel: "Short answer",
     relatedLabel: "Keep reading",
@@ -349,8 +349,8 @@ export const en = {
     eyebrow: "Legal",
     privacyTitle: "Privacy policy",
     termsTitle: "Terms of service",
-    privacyDescription: "How MFY Innovatech collects, uses and protects the information you share through this website, and how to access or delete it.",
-    termsDescription: "The terms that govern use of the MFY Innovatech website, its content, portfolio material and our project engagements.",
+    privacyDescription: "How MFYInnovatech collects, uses and protects the information you share through this website, and how to access or delete it.",
+    termsDescription: "The terms that govern use of the MFYInnovatech website, its content, portfolio material and our project engagements.",
     privacy: {
       intro: (legal: string, url: string) => `${legal} (“MFY”, “we”) operates ${url}. This policy explains what we collect when you use the site and how we use it.`,
       collectH: "What we collect",
@@ -371,7 +371,7 @@ export const en = {
       useH: "Use of the site",
       use: "The content on this site is provided for general information about our services. You may not copy, redistribute or use our logos, brand assets or portfolio material without written permission.",
       portfolioH: "Portfolio and client work",
-      portfolio: "3D productions shown here are the work of MFY Innovatech. Client names and confidential details are shared only with permission; representative engagements are described in anonymized form.",
+      portfolio: "3D productions shown here are the work of MFYInnovatech. Client names and confidential details are shared only with permission; representative engagements are described in anonymized form.",
       engagementsH: "Engagements",
       engagements: "Proposals, estimates and project work are governed by a separate written agreement. Nothing on this site constitutes an offer or a guarantee of results.",
       liabilityH: "Liability",

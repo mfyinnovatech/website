@@ -3,10 +3,10 @@ import type { Dict } from "./dict.en";
 /* UI strings — Spanish (Spain, "tú"). Mirrors dict.en.ts exactly. */
 export const es: Dict = {
   meta: {
-    title: "MFY Innovatech — Partner de Odoo, software a medida, IA y 3D",
+    title: "MFYInnovatech — Partner de Odoo, software a medida, IA y 3D",
     description:
       "Partner oficial de Odoo y estudio de software: aplicaciones web y móviles a medida, IA y datos, implantación de Odoo ERP y animación 3D de producto.",
-    ogAlt: "MFY Innovatech",
+    ogAlt: "MFYInnovatech",
   },
   nav: {
     home: "Inicio",
@@ -19,7 +19,7 @@ export const es: Dict = {
     ctaShort: "Empezar",
     openMenu: "Abrir menú",
     closeMenu: "Cerrar menú",
-    logoAria: "MFY Innovatech — inicio",
+    logoAria: "MFYInnovatech — inicio",
     switchTo: "English",
     switchAria: "Cambiar a inglés",
   },
@@ -34,7 +34,7 @@ export const es: Dict = {
     disciplinesAria: "Especialidades",
     disciplines: ["Software e IA", "ERP · Odoo", "Animación 3D", "Finanzas"],
     landmarksCaption: "En todo el mundo",
-    playReel: "Reproducir el vídeo de MFY Innovatech",
+    playReel: "Reproducir el vídeo de MFYInnovatech",
     reelLabel: "Ver · 2 min",
     reelNote: "Software · ERP · IA · 3D",
     proof: [
@@ -102,7 +102,7 @@ export const es: Dict = {
       eyebrow: "Trabajos destacados",
       h1a: "Productos que puedes ver",
       h1b: "antes de que existan.",
-      metaDescription: "Animaciones 3D fotorrealistas de equipos médicos, productos de consumo y packaging, modeladas, iluminadas y animadas por el equipo de MFY Innovatech.",
+      metaDescription: "Animaciones 3D fotorrealistas de equipos médicos, productos de consumo y packaging, modeladas, iluminadas y animadas por el equipo de MFYInnovatech.",
       lead: "Nueve producciones 3D publicadas hasta la fecha, de equipos médicos hiperbáricos a packaging de consumo. Los proyectos de software y ERP los compartimos bajo petición.",
       galleryLabel: "Animación 3D de producto",
       galleryH2a: "Cada producción,",
@@ -169,7 +169,7 @@ export const es: Dict = {
     button: "Empezar un proyecto",
   },
   footer: {
-    heading: "Conecta con MFY Innovatech",
+    heading: "Conecta con MFYInnovatech",
     sub: "Notas sobre Odoo, IA y 3D, directas del estudio.",
     linkedin: "LinkedIn",
     founderLinkedin: "Maryam en LinkedIn",
@@ -208,11 +208,11 @@ export const es: Dict = {
     callPakistan: "Pakistán",
     email: "Correo",
     form: "Enviar tu proyecto",
-    prefill: "Hola, MFY Innovatech. Estoy leyendo «{topic}» en vuestra web y me gustaría hablar sobre un proyecto.",
+    prefill: "Hola, MFYInnovatech. Estoy leyendo «{topic}» en vuestra web y me gustaría hablar sobre un proyecto.",
   },
   brandVideo: {
     eyebrow: "Ver · 2 min",
-    heading: "MFY Innovatech en dos minutos.",
+    heading: "MFYInnovatech en dos minutos.",
     play: "Reproducir vídeo",
     chapters: "En este vídeo",
     langNote: "Vídeo en inglés",
@@ -220,7 +220,7 @@ export const es: Dict = {
   about: {
     metaTitle: "Nosotros",
     metaDescription:
-      "MFY Innovatech, estudio de software dirigido por su fundadora: web, móvil, IA, Odoo ERP y visualización 3D con un único equipo responsable.",
+      "MFYInnovatech, estudio de software dirigido por su fundadora: web, móvil, IA, Odoo ERP y visualización 3D con un único equipo responsable.",
     eyebrow: "Sobre el estudio",
     h1a: "Precisos, audaces y",
     h1b: "dignos de confianza.",
@@ -229,7 +229,7 @@ export const es: Dict = {
     storyLabel: "El estudio",
     storyH2: "Un solo equipo, del primer diagrama al cierre contable.",
     story: [
-      "MFY Innovatech nació de una observación sencilla: la mayoría de las empresas no necesitan cinco proveedores, sino un equipo que entienda el sistema completo. El software, el ERP que alimenta, la contabilidad que genera y la historia que lo vende.",
+      "MFYInnovatech nació de una observación sencilla: la mayoría de las empresas no necesitan cinco proveedores, sino un equipo que entienda el sistema completo. El software, el ERP que alimenta, la contabilidad que genera y la historia que lo vende.",
       "Así que creamos un estudio en torno a esa idea. Ingenieros que lanzan productos web, móviles y de IA. Especialistas en Odoo que estructuran el plan de cuentas antes de la primera factura. Un equipo 3D que modela, ilumina y anima el producto antes de que exista.",
       "Trabajamos en remoto, con clientes en Norteamérica, Europa, el Golfo, África y Australia, y cada proyecto de ERP cuenta con el respaldo de nuestra condición de partner oficial de Odoo.",
     ],
@@ -275,7 +275,7 @@ export const es: Dict = {
   },
   contact: {
     metaTitle: "Contacto",
-    metaDescription: "Empieza un proyecto con MFY Innovatech. Correo electrónico y un breve formulario. Respondemos en un día laborable.",
+    metaDescription: "Empieza un proyecto con MFYInnovatech. Correo electrónico y un breve formulario. Respondemos en un día laborable.",
     eyebrow: "Contacto",
     h1a: "Cuéntanos qué necesitas lanzar.",
     h1b: "Te responderemos con preguntas.",
@@ -314,8 +314,8 @@ export const es: Dict = {
   blog: {
     metaTitle: "Blog",
     metaDescription:
-      "Artículos prácticos, en inglés, sobre Odoo ERP, IA en las operaciones, visualización 3D de producto y software sólido, del equipo de MFY Innovatech.",
-    ogAlt: "Blog de MFY Innovatech",
+      "Artículos prácticos, en inglés, sobre Odoo ERP, IA en las operaciones, visualización 3D de producto y software sólido, del equipo de MFYInnovatech.",
+    ogAlt: "Blog de MFYInnovatech",
     eyebrow: "Blog",
     h1a: "Notas del estudio.",
     h1b: "Odoo, IA y desarrollo de software.",
@@ -332,7 +332,7 @@ export const es: Dict = {
     start: "Empezar un proyecto",
     odooServices: "Servicios de Odoo",
     allPosts: "Todos los artículos",
-    feedTitle: "MFY Innovatech — Blog",
+    feedTitle: "MFYInnovatech — Blog",
     hubLabel: "Parte de nuestra guía:",
     summaryLabel: "Respuesta breve",
     relatedLabel: "Sigue leyendo",
@@ -347,8 +347,8 @@ export const es: Dict = {
     eyebrow: "Legal",
     privacyTitle: "Política de privacidad",
     termsTitle: "Términos del servicio",
-    privacyDescription: "Cómo MFY Innovatech recoge, utiliza y protege la información que compartes en este sitio web, y cómo acceder a ella o eliminarla.",
-    termsDescription: "Los términos que rigen el uso del sitio web de MFY Innovatech, su contenido, el material de su portfolio y nuestros proyectos.",
+    privacyDescription: "Cómo MFYInnovatech recoge, utiliza y protege la información que compartes en este sitio web, y cómo acceder a ella o eliminarla.",
+    termsDescription: "Los términos que rigen el uso del sitio web de MFYInnovatech, su contenido, el material de su portfolio y nuestros proyectos.",
     privacy: {
       intro: (legal: string, url: string) => `${legal} («MFY», «nosotros») gestiona ${url}. Esta política explica qué información recogemos cuando utilizas el sitio y cómo la usamos.`,
       collectH: "Qué recogemos",
@@ -369,7 +369,7 @@ export const es: Dict = {
       useH: "Uso del sitio",
       use: "El contenido de este sitio se ofrece como información general sobre nuestros servicios. No puedes copiar, redistribuir ni utilizar nuestros logotipos, recursos de marca o material del portfolio sin permiso por escrito.",
       portfolioH: "Portfolio y trabajos para clientes",
-      portfolio: "Las producciones 3D que se muestran aquí son obra de MFY Innovatech. Los nombres de clientes y los detalles confidenciales solo se comparten con permiso; los proyectos representativos se describen de forma anónima.",
+      portfolio: "Las producciones 3D que se muestran aquí son obra de MFYInnovatech. Los nombres de clientes y los detalles confidenciales solo se comparten con permiso; los proyectos representativos se describen de forma anónima.",
       engagementsH: "Proyectos",
       engagements: "Las propuestas, las estimaciones y el trabajo de los proyectos se rigen por un acuerdo escrito independiente. Nada de lo publicado en este sitio constituye una oferta ni una garantía de resultados.",
       liabilityH: "Responsabilidad",

@@ -83,6 +83,6 @@ More industry guides are on the way, including Point of Sale, restaurants and co
 
 ## Need help with Odoo?
 
-MFY Innovatech is an Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. Tell us what you run today and where you want to be, and we will reply with a written, phased scope. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [contact us](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. Tell us what you run today and where you want to be, and we will reply with a written, phased scope. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [contact us](/contact), or message us on WhatsApp at +965 5566 3826.
 
 This page was last reviewed on 23 December 2026 and is updated whenever we publish a new Odoo guide.

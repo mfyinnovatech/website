@@ -149,9 +149,9 @@ A rejected invoice stays rejected and is **not legally valid**. If an outage sto
 
 This is general information, not tax advice. Confirm your obligations with ZATCA and your adviser.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner working with companies in Saudi Arabia, Kuwait and the Gulf. We clean the data, run sandbox and simulation tests with your real invoice types, onboard each journal and till, and stay with you for the first live invoices. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), or [send us your setup](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an official Odoo partner working with companies in Saudi Arabia, Kuwait and the Gulf. We clean the data, run sandbox and simulation tests with your real invoice types, onboard each journal and till, and stay with you for the first live invoices. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), or [send us your setup](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 

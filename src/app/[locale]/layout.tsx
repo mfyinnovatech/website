@@ -23,12 +23,12 @@ const mono = DM_Mono({ subsets: ["latin"], weight: ["400", "500"], variable: "--
 const arabic = IBM_Plex_Sans_Arabic({ subsets: ["arabic", "latin"], weight: ["400", "700"], variable: "--font-arabic", display: "swap", preload: false });
 
 const KEYWORDS: Record<Locale, string[]> = {
-  en: ["Odoo partner", "Odoo implementation", "ERP implementation", "custom software development", "AI development", "3D product animation", "Flutter app development", "MFY Innovatech"],
-  ar: ["شريك Odoo", "تنفيذ Odoo", "تطبيق ERP", "تطوير برمجيات مخصصة", "الذكاء الاصطناعي", "رسوم ثلاثية الأبعاد للمنتجات", "تطوير تطبيقات Flutter", "Odoo الكويت", "MFY Innovatech"],
-  de: ["Odoo Partner", "Odoo Implementierung", "ERP Einführung", "Individualsoftware", "KI-Entwicklung", "3D-Produktanimation", "App-Entwicklung", "MFY Innovatech"],
-  fr: ["partenaire Odoo", "intégrateur Odoo", "intégration ERP", "développement logiciel sur mesure", "développement IA", "animation 3D produit", "développement application mobile", "MFY Innovatech"],
-  es: ["partner Odoo", "implantación Odoo", "ERP para empresas", "desarrollo de software a medida", "desarrollo de IA", "animación 3D de producto", "desarrollo de apps", "MFY Innovatech"],
-  it: ["partner Odoo", "implementazione Odoo", "gestionale ERP", "sviluppo software su misura", "sviluppo IA", "animazione 3D prodotto", "sviluppo app", "MFY Innovatech"],
+  en: ["Odoo partner", "Odoo implementation", "ERP implementation", "custom software development", "AI development", "3D product animation", "Flutter app development", "MFYInnovatech"],
+  ar: ["شريك Odoo", "تنفيذ Odoo", "تطبيق ERP", "تطوير برمجيات مخصصة", "الذكاء الاصطناعي", "رسوم ثلاثية الأبعاد للمنتجات", "تطوير تطبيقات Flutter", "Odoo الكويت", "MFYInnovatech"],
+  de: ["Odoo Partner", "Odoo Implementierung", "ERP Einführung", "Individualsoftware", "KI-Entwicklung", "3D-Produktanimation", "App-Entwicklung", "MFYInnovatech"],
+  fr: ["partenaire Odoo", "intégrateur Odoo", "intégration ERP", "développement logiciel sur mesure", "développement IA", "animation 3D produit", "développement application mobile", "MFYInnovatech"],
+  es: ["partner Odoo", "implantación Odoo", "ERP para empresas", "desarrollo de software a medida", "desarrollo de IA", "animación 3D de producto", "desarrollo de apps", "MFYInnovatech"],
+  it: ["partner Odoo", "implementazione Odoo", "gestionale ERP", "sviluppo software su misura", "sviluppo IA", "animazione 3D prodotto", "sviluppo app", "MFYInnovatech"],
 };
 
 type Params = { locale: string };

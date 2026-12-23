@@ -19,12 +19,12 @@ export const landingPagesEn: Record<string, LandingCopy> = {
   "software-company-kuwait": {
     seoTitle: "Software Company in Kuwait: Custom Software, Apps & ERP",
     metaDescription:
-      "MFY Innovatech builds custom software, mobile apps, ERP and AI for businesses in Kuwait, with KWD accounting, Arabic documents and WhatsApp support.",
+      "MFYInnovatech builds custom software, mobile apps, ERP and AI for businesses in Kuwait, with KWD accounting, Arabic documents and WhatsApp support.",
     eyebrow: "Kuwait",
     h1: "A software company for Kuwaiti businesses that need it done right.",
     lead: "Custom software, iOS and Android apps, ERP, HR and payroll systems and AI for companies in Kuwait, from a team that works in your hours and answers on WhatsApp.",
     answer:
-      "MFY Innovatech is a software company serving businesses in Kuwait with custom web and mobile software, ERP implementation as an official Odoo partner, HR and payroll systems, AI and automation, and 3D product animation. We set up Kuwaiti dinar accounting to three decimals, issue Arabic and English documents, connect KNET payments, and support clients in Kuwaiti working hours by phone, email and WhatsApp on +965 5566 3826.",
+      "MFYInnovatech is a software company serving businesses in Kuwait with custom web and mobile software, ERP implementation as an official Odoo partner, HR and payroll systems, AI and automation, and 3D product animation. We set up Kuwaiti dinar accounting to three decimals, issue Arabic and English documents, connect KNET payments, and support clients in Kuwaiti working hours by phone, email and WhatsApp on +965 5566 3826.",
     pointsLabel: "Built for Kuwait",
     pointsTitle: "The details Kuwaiti companies need, set up from day one.",
     points: [
@@ -35,9 +35,9 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     ],
     servicesTitle: "What we build for companies in Kuwait.",
     faqs: [
-      { q: "Is MFY Innovatech based in Kuwait?", a: "MFY Innovatech is a remote-first company registered in the United States that serves clients in Kuwait and across the GCC. You can reach us on a Kuwait number and WhatsApp, +965 5566 3826, and we agree meeting hours that overlap with your working week." },
+      { q: "Is MFYInnovatech based in Kuwait?", a: "MFYInnovatech is a remote-first company registered in the United States that serves clients in Kuwait and across the GCC. You can reach us on a Kuwait number and WhatsApp, +965 5566 3826, and we agree meeting hours that overlap with your working week." },
       { q: "Can you build software and apps in Arabic?", a: "Yes. Interfaces, documents and reports can be in Arabic, English or both, with right-to-left layouts wherever Arabic is used." },
-      { q: "Do you implement ERP for Kuwaiti companies?", a: "Yes. MFY Innovatech is an official Odoo partner and implements ERP for Kuwaiti companies with Kuwaiti dinar accounting, bilingual documents and Kuwait payroll rules set up before go-live." },
+      { q: "Do you implement ERP for Kuwaiti companies?", a: "Yes. MFYInnovatech is an official Odoo partner and implements ERP for Kuwaiti companies with Kuwaiti dinar accounting, bilingual documents and Kuwait payroll rules set up before go-live." },
       { q: "Which payment gateways do you integrate in Kuwait?", a: "KNET and card payments, either directly through your acquiring bank or through gateways such as MyFatoorah or Tap. We connect them to your website, app and ERP so payments and refunds reconcile automatically." },
       { q: "How do we start a project?", a: "Message us on WhatsApp, call, email or send the contact form. The first conversation is about your business and goals, and the scope and milestones are agreed in writing before anything is built." },
     ],
@@ -50,7 +50,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     h1: "Your Odoo partner in Kuwait, from the first workshop to month-end close.",
     lead: "An official Odoo partner implementing, customising and supporting Odoo for Kuwaiti companies, with the accounting, Arabic and payroll details right from day one.",
     answer:
-      "MFY Innovatech is an official Odoo partner serving companies in Kuwait. We implement and support Odoo for sales, inventory, purchasing, accounting, manufacturing, HR and payroll, set up three-decimal Kuwaiti dinar accounting and bilingual documents, connect KNET payments, and build custom Odoo modules and integrations, and keep phase one close to standard Odoo so you go live sooner. We also implement Odoo for companies in the UAE, Saudi Arabia, Qatar and Bahrain. Talk to us on WhatsApp at +965 5566 3826.",
+      "MFYInnovatech is an official Odoo partner serving companies in Kuwait. We implement and support Odoo for sales, inventory, purchasing, accounting, manufacturing, HR and payroll, set up three-decimal Kuwaiti dinar accounting and bilingual documents, connect KNET payments, and build custom Odoo modules and integrations, and keep phase one close to standard Odoo so you go live sooner. We also implement Odoo for companies in the UAE, Saudi Arabia, Qatar and Bahrain. Talk to us on WhatsApp at +965 5566 3826.",
     pointsLabel: "Why companies choose us",
     pointsTitle: "An Odoo partner that also keeps the books.",
     points: [
@@ -61,7 +61,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     ],
     servicesTitle: "Services around your Odoo system.",
     faqs: [
-      { q: "Is MFY Innovatech an official Odoo partner?", a: "Yes. MFY Innovatech is an official Odoo partner and implements, customises and supports Odoo for companies in Kuwait, the GCC and beyond." },
+      { q: "Is MFYInnovatech an official Odoo partner?", a: "Yes. MFYInnovatech is an official Odoo partner and implements, customises and supports Odoo for companies in Kuwait, the GCC and beyond." },
       { q: "How long does an Odoo implementation take in Kuwait?", a: "A focused first phase typically goes live in 8 to 14 weeks. Timelines stretch when data is dirty, when every process is customised or when nobody inside the company owns the project." },
       { q: "Can you take over an Odoo system another partner set up?", a: "Yes. We audit the current configuration, data and customisations, agree what to keep, and fix what is wrong before adding anything new." },
       { q: "Does Odoo support Kuwaiti dinar and Arabic invoices?", a: "Yes. Odoo supports three-decimal currencies such as the Kuwaiti dinar, Arabic as an interface language, right-to-left layouts and bilingual documents. They need to be configured correctly before any transactions are entered." },
@@ -79,7 +79,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     h1: "Odoo developers and consultants for companies in Kuwait.",
     lead: "One team for the code and the process: Odoo development, functional consulting and techno-functional support, from an official Odoo partner that answers on WhatsApp.",
     answer:
-      "MFY Innovatech provides Odoo development and consulting to companies in Kuwait. Functional work covers workshops, configuration, testing and training. Technical work covers custom modules, reports, integrations such as KNET and banks, data migration and upgrades. Techno-functional work joins the two, so the person who understands the process also understands the code. You get a team rather than one freelancer, with a written scope before work starts. WhatsApp: +965 5566 3826.",
+      "MFYInnovatech provides Odoo development and consulting to companies in Kuwait. Functional work covers workshops, configuration, testing and training. Technical work covers custom modules, reports, integrations such as KNET and banks, data migration and upgrades. Techno-functional work joins the two, so the person who understands the process also understands the code. You get a team rather than one freelancer, with a written scope before work starts. WhatsApp: +965 5566 3826.",
     pointsLabel: "Three roles, one team",
     pointsTitle: "The right Odoo skill for the problem in front of you.",
     points: [
@@ -103,12 +103,12 @@ export const landingPagesEn: Record<string, LandingCopy> = {
   "software-development-company-usa": {
     seoTitle: "Software Development Company for US Businesses",
     metaDescription:
-      "MFY Innovatech, a US-registered LLC, builds custom software, mobile apps, ERP, AI and 3D product animation for American businesses, in your time zone.",
+      "MFYInnovatech, a US-registered LLC, builds custom software, mobile apps, ERP, AI and 3D product animation for American businesses, in your time zone.",
     eyebrow: "United States",
     h1: "Custom software and ERP for US businesses, from a US-registered team.",
     lead: "MFYINNOVATECH LLC is registered in the United States and builds web and mobile software, ERP systems, AI and 3D product animation for American companies, with hours agreed to overlap with yours.",
     answer:
-      "MFY Innovatech is a US-registered software development company (MFYINNOVATECH LLC) that builds custom web applications and SaaS platforms, iOS and Android apps, ERP systems as an official Odoo partner, AI and automation, and photoreal 3D product animation for US businesses. US clients include a hyperbaric chamber company and an aerial survey firm, and clients own the code and source files at handover.",
+      "MFYInnovatech is a US-registered software development company (MFYINNOVATECH LLC) that builds custom web applications and SaaS platforms, iOS and Android apps, ERP systems as an official Odoo partner, AI and automation, and photoreal 3D product animation for US businesses. US clients include a hyperbaric chamber company and an aerial survey firm, and clients own the code and source files at handover.",
     pointsLabel: "Why US companies work with us",
     pointsTitle: "One accountable team, on your schedule.",
     points: [
@@ -119,7 +119,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     ],
     servicesTitle: "What we build for US companies.",
     faqs: [
-      { q: "Is MFY Innovatech a US company?", a: "Yes. MFYINNOVATECH LLC is registered in the United States and works remote-first with clients across the US, Canada, Europe, the Gulf and Australia." },
+      { q: "Is MFYInnovatech a US company?", a: "Yes. MFYINNOVATECH LLC is registered in the United States and works remote-first with clients across the US, Canada, Europe, the Gulf and Australia." },
       { q: "Do you work in US time zones?", a: "Yes. Meeting and support hours are agreed per project so they overlap with your working day." },
       { q: "What kinds of US businesses do you work with?", a: "US clients include a hyperbaric chamber company and an aerial survey firm. We build custom software, websites, mobile apps, ERP systems and 3D product animation for companies that need them done carefully." },
       { q: "Can you implement an ERP system for a US company?", a: "Yes. As an official Odoo partner we implement ERP covering sales, inventory, purchasing, accounting, HR and payroll, and connect it to the tools you already use." },
@@ -134,7 +134,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     h1: "ERP and inventory software for distributors who have outgrown QuickBooks.",
     lead: "Inventory across every warehouse, automatic reordering, purchasing, lot and serial tracking and accounting in one system, implemented by a US-registered team and official Odoo partner.",
     answer:
-      "For a US wholesale distributor, the right ERP connects inventory in every warehouse with purchasing, sales and accounting in one system, so stock levels, reorder points and margins are accurate in real time instead of in spreadsheets. MFY Innovatech, a US-registered official Odoo partner, implements Odoo for distributors with multi-warehouse stock, reorder rules, lot and serial tracking, barcode scanning, landed costs and integrations with online stores and shipping carriers. One US distributor with 4 warehouses and more than 3,000 SKUs went live in 10 weeks and cut stock-outs from 2–3 a week to near zero within two months.",
+      "For a US wholesale distributor, the right ERP connects inventory in every warehouse with purchasing, sales and accounting in one system, so stock levels, reorder points and margins are accurate in real time instead of in spreadsheets. MFYInnovatech, a US-registered official Odoo partner, implements Odoo for distributors with multi-warehouse stock, reorder rules, lot and serial tracking, barcode scanning, landed costs and integrations with online stores and shipping carriers. One US distributor with 4 warehouses and more than 3,000 SKUs went live in 10 weeks and cut stock-outs from 2–3 a week to near zero within two months.",
     pointsLabel: "Built for distribution",
     pointsTitle: "The four problems every growing distributor hits, solved in one system.",
     points: [
@@ -160,7 +160,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     h1: "An Odoo partner for European companies that work across borders.",
     lead: "Odoo ERP implementation, customisation and support for companies in the Netherlands, Ireland, the Nordics, Switzerland, Austria, Belgium and the rest of Europe, from one remote team.",
     answer:
-      "MFY Innovatech is an official Odoo partner that implements, customises and supports Odoo for European companies. We set up sales, inventory, purchasing, accounting and HR with multi-currency and multi-company structures, configure Odoo's country localization with your accountant, and connect the online stores, banks and tools you already use. Projects run remotely in English, with hours agreed to overlap with your working day.",
+      "MFYInnovatech is an official Odoo partner that implements, customises and supports Odoo for European companies. We set up sales, inventory, purchasing, accounting and HR with multi-currency and multi-company structures, configure Odoo's country localization with your accountant, and connect the online stores, banks and tools you already use. Projects run remotely in English, with hours agreed to overlap with your working day.",
     pointsLabel: "Built for Europe",
     pointsTitle: "One system, several countries, one set of books.",
     points: [
@@ -171,7 +171,7 @@ export const landingPagesEn: Record<string, LandingCopy> = {
     ],
     servicesTitle: "Services around your Odoo system.",
     faqs: [
-      { q: "Is MFY Innovatech based in Europe?", a: "No. MFYINNOVATECH LLC is registered in the United States and works remote-first. We have clients in European countries including Germany, France, the Netherlands, Greece and Romania, and agree overlap hours per project." },
+      { q: "Is MFYInnovatech based in Europe?", a: "No. MFYINNOVATECH LLC is registered in the United States and works remote-first. We have clients in European countries including Germany, France, the Netherlands, Greece and Romania, and agree overlap hours per project." },
       { q: "Which European languages do you work in?", a: "Projects run in English. Odoo's interface and customer documents can be set up in your users' languages, and this website is available in German, French, Spanish and Italian." },
       { q: "Can you set up VAT and e-invoicing for my country?", a: "We configure Odoo's localization for your country, test it with real documents and have your accountant confirm the tax setup. Rules and dates differ by country and change, so we check the current ones when the scope is written." },
       { q: "Can you take over an Odoo system another partner set up?", a: "Yes. We audit the current configuration, data and customisations, agree what to keep, and fix what is wrong before adding anything new." },

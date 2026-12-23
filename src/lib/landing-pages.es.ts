@@ -11,7 +11,7 @@ export const landingPagesEs: Record<string, LandingCopy> = {
     h1: "Tu partner Odoo en España, del primer taller al cierre contable.",
     lead: "Implantamos, personalizamos y damos soporte a Odoo en remoto para pymes españolas: ventas, stock, compras, fabricación y contabilidad en un solo ERP.",
     answer:
-      "MFY Innovatech es partner oficial de Odoo y ofrece implantación Odoo en remoto a empresas de España: ventas, CRM, inventario, compras, contabilidad y fabricación en un único ERP para pymes. Configuramos la localización española de Odoo, con el plan de cuentas del PGC y compatibilidad con SII y VERI*FACTU, y comprobamos el calendario en vigor con la AEAT y con tu asesoría al definir el alcance. El alcance se redacta por fases y la primera se mantiene cerca del estándar para que arranques antes.",
+      "MFYInnovatech es partner oficial de Odoo y ofrece implantación Odoo en remoto a empresas de España: ventas, CRM, inventario, compras, contabilidad y fabricación en un único ERP para pymes. Configuramos la localización española de Odoo, con el plan de cuentas del PGC y compatibilidad con SII y VERI*FACTU, y comprobamos el calendario en vigor con la AEAT y con tu asesoría al definir el alcance. El alcance se redacta por fases y la primera se mantiene cerca del estándar para que arranques antes.",
     pointsLabel: "Odoo para España",
     pointsTitle: "Un partner Odoo que también entiende de contabilidad.",
     points: [
@@ -22,7 +22,7 @@ export const landingPagesEs: Record<string, LandingCopy> = {
     ],
     servicesTitle: "Servicios en torno a tu Odoo.",
     faqs: [
-      { q: "¿MFY Innovatech es partner oficial de Odoo?", a: "Sí. MFY Innovatech es partner oficial de Odoo: un equipo que implanta, personaliza y da soporte a Odoo para empresas de distintos países, también en Europa." },
+      { q: "¿MFYInnovatech es partner oficial de Odoo?", a: "Sí. MFYInnovatech es partner oficial de Odoo: un equipo que implanta, personaliza y da soporte a Odoo para empresas de distintos países, también en Europa." },
       { q: "¿Tenéis oficina en España?", a: "No. Somos MFYINNOVATECH LLC, una empresa registrada en Estados Unidos que trabaja en remoto. Las reuniones, la formación y el soporte se hacen en línea, con un horario común acordado en cada proyecto." },
       { q: "¿En qué idioma se trabaja el proyecto?", a: "El idioma del proyecto se acuerda al principio y lo habitual es el inglés. Odoo está disponible en español, así que tu equipo puede usar la aplicación en su idioma." },
       { q: "¿Odoo cumple con VERI*FACTU y el SII?", a: "La localización española de Odoo es compatible con VERI*FACTU y con el SII. El calendario de VERI*FACTU se ha aplazado más de una vez, por eso no damos fechas: comprobamos con la AEAT y con tu asesoría qué obligaciones y plazos se aplican a tu empresa y lo reflejamos en el alcance." },
@@ -39,7 +39,7 @@ export const landingPagesEs: Record<string, LandingCopy> = {
     h1: "Desarrollo de software a medida para empresas en España.",
     lead: "Aplicaciones web, plataformas SaaS, apps móviles, IA e integraciones con tu ERP, de un equipo remoto que define el alcance por escrito y te entrega el código.",
     answer:
-      "MFY Innovatech es una empresa de desarrollo de software a medida que trabaja en remoto y ofrece a las empresas de España aplicaciones web, plataformas SaaS, apps iOS y Android, IA, automatización e integraciones. Definimos el alcance, la arquitectura y los hitos por escrito antes de programar, y el código es tuyo en la entrega. Como también somos partner oficial de Odoo, podemos conectar el software con tu ERP.",
+      "MFYInnovatech es una empresa de desarrollo de software a medida que trabaja en remoto y ofrece a las empresas de España aplicaciones web, plataformas SaaS, apps iOS y Android, IA, automatización e integraciones. Definimos el alcance, la arquitectura y los hitos por escrito antes de programar, y el código es tuyo en la entrega. Como también somos partner oficial de Odoo, podemos conectar el software con tu ERP.",
     pointsLabel: "Por qué elegirnos",
     pointsTitle: "Un solo equipo responsable, del análisis a la producción.",
     points: [

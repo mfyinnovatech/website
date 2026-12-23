@@ -24,7 +24,7 @@ faqs:
 
 غالباً ما يكون QuickBooks أول نظام محاسبي تشتريه الشركة، ويبقى الخيار الصحيح لكثيرين. ويظهر السؤال عندما يخطئ المخزون أو يعيد الموظفون كتابة الطلبات أو تُفتح شركة ثانية. يقارن هذا الدليل بين أودو وQuickBooks للشركات النامية في الكويت وأمريكا.
 
-ملاحظة عن الحياد: MFY Innovatech شريك رسمي لأودو، ونذكر بوضوح متى يكون QuickBooks أفضل.
+ملاحظة عن الحياد: MFYInnovatech شريك رسمي لأودو، ونذكر بوضوح متى يكون QuickBooks أفضل.
 
 ## أودو وQuickBooks باختصار
 
@@ -118,9 +118,9 @@ faqs:
 4. اطلب نطاقاً مكتوباً للمرحلة الأولى فقط من أودو.
 5. خطط للانتقال عبر [دليل الانتقال إلى أودو](/ar/blog/how-to-migrate-to-odoo).
 
-## كيف تساعدك MFY Innovatech
+## كيف تساعدك MFYInnovatech
 
-MFY Innovatech شريك رسمي لأودو يخدم الكويت والخليج وأمريكا. سنخبرك إن كان QuickBooks ما زال كافياً. وإن لم يكن، نحدد مرحلة أولى وننقل البنود المفتوحة ونسوّيها مع فريقك المالي. اطّلع على [خدمات ERP](/ar/services/erp-implementation) و[شريك أودو في الكويت](/ar/odoo-partner-kuwait)، أو [تواصل معنا](/ar/contact)، أو راسلنا على واتساب ‎+965 5566 3826.
+MFYInnovatech شريك رسمي لأودو يخدم الكويت والخليج وأمريكا. سنخبرك إن كان QuickBooks ما زال كافياً. وإن لم يكن، نحدد مرحلة أولى وننقل البنود المفتوحة ونسوّيها مع فريقك المالي. اطّلع على [خدمات ERP](/ar/services/erp-implementation) و[شريك أودو في الكويت](/ar/odoo-partner-kuwait)، أو [تواصل معنا](/ar/contact)، أو راسلنا على واتساب ‎+965 5566 3826.
 
 ### المصادر
 
@@ -129,4 +129,4 @@ MFY Innovatech شريك رسمي لأودو يخدم الكويت والخليج
 - Method: [وضع QuickBooks Desktop](https://www.method.me/blog/quickbooks-desktop-discontinued/) (طرف ثالث)
 - Odoo: [بيانات العملات](https://github.com/odoo/odoo/blob/19.0/odoo/addons/base/data/res_currency_data.xml) و[أداة التسعير](https://www.odoo.com/pricing-configurator)
 
-تم التحقق من المعلومات في 3 ديسمبر 2026. QuickBooks علامة تجارية لشركة Intuit، وMFY Innovatech غير تابعة لها.
+تم التحقق من المعلومات في 3 ديسمبر 2026. QuickBooks علامة تجارية لشركة Intuit، وMFYInnovatech غير تابعة لها.

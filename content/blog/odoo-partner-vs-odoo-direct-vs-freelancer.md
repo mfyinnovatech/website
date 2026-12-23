@@ -24,7 +24,7 @@ faqs:
 
 You have decided on Odoo. Now three kinds of people offer to set it up: Odoo's own consultants, an Odoo partner company, and a freelancer who quotes half the price. Most comparisons online are written by partners and end with "choose a partner". This one starts from what Odoo itself publishes: its [Success Packs page](https://www.odoo.com/pricing-packs) and its [Enterprise subscription agreement](https://www.odoo.com/documentation/19.0/legal/terms/enterprise.html), both checked on 3 December 2026.
 
-A note on bias: MFY Innovatech is an official Odoo partner. We say below when Odoo direct or a freelancer is the better choice.
+A note on bias: MFYInnovatech is an official Odoo partner. We say below when Odoo direct or a freelancer is the better choice.
 
 ## Odoo partner vs Odoo direct vs freelancer: the short answer
 
@@ -167,9 +167,9 @@ Whatever the mix, one party must own the whole system. Split responsibility is h
 8. Agree support hours and response times for your working week.
 9. Keep phase one close to standard Odoo.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. We tell you plainly if a Success Pack or a single freelancer is enough for your case. If it is not, our team gives you a written scope per phase and shows you the Kuwaiti dinar and bilingual set-up before you commit. We also take over systems that were started by someone else. See our [Odoo partner in Kuwait](/odoo-partner-kuwait) page and [ERP services](/services/erp-implementation), or [send us your requirements](/contact) or a WhatsApp message at +965 5566 3826.
+MFYInnovatech is an official Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. We tell you plainly if a Success Pack or a single freelancer is enough for your case. If it is not, our team gives you a written scope per phase and shows you the Kuwaiti dinar and bilingual set-up before you commit. We also take over systems that were started by someone else. See our [Odoo partner in Kuwait](/odoo-partner-kuwait) page and [ERP services](/services/erp-implementation), or [send us your requirements](/contact) or a WhatsApp message at +965 5566 3826.
 
 ### Sources
 

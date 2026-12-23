@@ -24,7 +24,7 @@ faqs:
 
 Job titles around Odoo are confusing. A "consultant" may never have seen code, a "developer" may never have closed a month in accounting, and "techno-functional" can mean almost anything. Choosing the wrong one costs months. This guide explains the three roles for the company doing the hiring.
 
-MFY Innovatech is an official Odoo partner and provides all three, so read our view with that in mind.
+MFYInnovatech is an official Odoo partner and provides all three, so read our view with that in mind.
 
 ## Odoo developer vs functional vs techno-functional: the short answer
 
@@ -125,9 +125,9 @@ Experience with these matters more than the number of years on a CV.
 - "Everything needs customisation."
 - No test copy and no backup plan.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech provides Odoo functional, development and techno-functional work as one team for companies in Kuwait, the Gulf and the USA. Tell us the symptom and we will tell you which role it needs, even if the answer is a setting you can change yourself. See [Odoo developers in Kuwait](/odoo-developer-kuwait), our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), or [describe your problem](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech provides Odoo functional, development and techno-functional work as one team for companies in Kuwait, the Gulf and the USA. Tell us the symptom and we will tell you which role it needs, even if the answer is a setting you can change yourself. See [Odoo developers in Kuwait](/odoo-developer-kuwait), our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), or [describe your problem](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 

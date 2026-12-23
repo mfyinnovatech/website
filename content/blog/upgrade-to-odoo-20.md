@@ -119,9 +119,9 @@ There is no limit on test databases, and Odoo advises requesting a fresh one jus
 8. Production date outside closing periods, with a rollback plan.
 9. First week after go-live staffed.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner. We review your modules and integrations, tell you which can be dropped in Odoo 20, adapt the rest, run the test cycle with your team and stay for the first close. See [Odoo developers in Kuwait](/odoo-developer-kuwait), [ERP services](/services/erp-implementation), or [send us your version and module list](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an official Odoo partner. We review your modules and integrations, tell you which can be dropped in Odoo 20, adapt the rest, run the test cycle with your team and stay for the first close. See [Odoo developers in Kuwait](/odoo-developer-kuwait), [ERP services](/services/erp-implementation), or [send us your version and module list](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 

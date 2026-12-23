@@ -69,6 +69,6 @@ The ERP implementation covered **inventory, purchasing and manufacturing**.
 
 If you are planning a similar move, our guides on [planning an ERP budget](/blog/how-to-plan-an-erp-budget) and [SaaS versus custom software costs](/blog/saas-vs-custom-software-cost-ai-era) help you size it.
 
-## How MFY Innovatech works with distributors
+## How MFYInnovatech works with distributors
 
 Our team implements ERP for wholesale distributors in the United States as an official Odoo partner and a US-registered company: multi-warehouse inventory, reorder rules, purchasing, lot and serial tracking, and accounting in one system. See [ERP and inventory software for wholesale distributors](/erp-for-wholesale-distributors) and our [ERP implementation services](/services/erp-implementation).

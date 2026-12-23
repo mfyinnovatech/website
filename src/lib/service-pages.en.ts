@@ -2,7 +2,7 @@
    Copy is built only from facts already stated on the site and blog. */
 
 export type ServicePageCopy = {
-  seoTitle: string; // ≤ ~43 chars so "· MFY Innovatech" still fits in results
+  seoTitle: string; // ≤ ~43 chars so "· MFYInnovatech" still fits in results
   metaDescription: string; // ≤ 160 chars
   h1: string;
   lead: string;
@@ -16,11 +16,11 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
   "web-saas": {
     seoTitle: "Custom Software Development Company",
     metaDescription:
-      "MFY Innovatech designs and builds custom web applications and SaaS platforms: React and Next.js front-ends, typed APIs and infrastructure that scales.",
+      "MFYInnovatech designs and builds custom web applications and SaaS platforms: React and Next.js front-ends, typed APIs and infrastructure that scales.",
     h1: "Custom software development, built to hold up under real load.",
     lead: "We design and build web applications and multi-tenant SaaS platforms from the first architecture diagram to production, then stay on to run them.",
     answer:
-      "MFY Innovatech is a custom software development company that builds web applications and SaaS platforms for growing businesses. We work in React, Next.js, Node and Postgres, write the scope and architecture down before code, and hand over the repositories at the end of the project.",
+      "MFYInnovatech is a custom software development company that builds web applications and SaaS platforms for growing businesses. We work in React, Next.js, Node and Postgres, write the scope and architecture down before code, and hand over the repositories at the end of the project.",
     fit: [
       "You have outgrown spreadsheets or off-the-shelf tools and need software shaped to your process.",
       "You are launching a SaaS product and need multi-tenant architecture from day one.",
@@ -47,7 +47,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     h1: "iOS and Android apps that feel native on both platforms.",
     lead: "We design, build and publish mobile apps that ship through the App Store and Google Play without drama, and stay maintainable for years.",
     answer:
-      "MFY Innovatech builds iOS and Android apps with Flutter and React Native for one shared codebase, and with Swift and Kotlin where native code matters. We handle design, development, store submission and updates, and you own the source code.",
+      "MFYInnovatech builds iOS and Android apps with Flutter and React Native for one shared codebase, and with Swift and Kotlin where native code matters. We handle design, development, store submission and updates, and you own the source code.",
     fit: [
       "You need one app on both iOS and Android without paying for two teams.",
       "Your customers, staff or field teams need to work from their phones.",
@@ -70,11 +70,11 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
   "ai-data": {
     seoTitle: "AI Development & Data Solutions",
     metaDescription:
-      "AI models, LLM integration, data annotation and BI dashboards that answer real business questions. Practical AI from MFY Innovatech, measured by outcomes.",
+      "AI models, LLM integration, data annotation and BI dashboards that answer real business questions. Practical AI from MFYInnovatech, measured by outcomes.",
     h1: "AI and data that answer real business questions.",
     lead: "We train and fine-tune models on your data, prepare that data properly, and turn it into dashboards your team actually opens.",
     answer:
-      "MFY Innovatech builds practical AI and data solutions: custom and fine-tuned models, large language model integrations, data annotation and labeling, and business intelligence dashboards. We start from one measurable workflow, keep a human approval on anything that changes your records, and measure results against the number agreed at the start.",
+      "MFYInnovatech builds practical AI and data solutions: custom and fine-tuned models, large language model integrations, data annotation and labeling, and business intelligence dashboards. We start from one measurable workflow, keep a human approval on anything that changes your records, and measure results against the number agreed at the start.",
     fit: [
       "You have data in your ERP, CRM or spreadsheets but no clear view of what it says.",
       "You want AI for a specific task, such as reading documents or forecasting demand, not as a buzzword.",
@@ -97,11 +97,11 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
   "erp-odoo": {
     seoTitle: "ERP Implementation · Official Odoo Partner",
     metaDescription:
-      "ERP implementation for growing companies by MFY Innovatech, an official Odoo partner: accounting setup, multi-currency, custom modules, integrations, training.",
+      "ERP implementation for growing companies by MFYInnovatech, an official Odoo partner: accounting setup, multi-currency, custom modules, integrations, training.",
     h1: "ERP implementation your finance team will trust.",
     lead: "We design, implement and run ERP systems for growing companies, with the accounting discipline to keep them compliant. As an official Odoo partner, we implement Odoo where it fits.",
     answer:
-      "MFY Innovatech implements ERP systems for growing companies: process mapping, chart of accounts and tax setup, multi-currency, data migration, custom modules, integrations and role-based training. We are an official Odoo partner, write a phased scope before configuring anything, and keep phase one close to standard so you go live sooner.",
+      "MFYInnovatech implements ERP systems for growing companies: process mapping, chart of accounts and tax setup, multi-currency, data migration, custom modules, integrations and role-based training. We are an official Odoo partner, write a phased scope before configuring anything, and keep phase one close to standard so you go live sooner.",
     fit: [
       "Sales, stock and accounting live in separate tools and someone reconciles them by hand.",
       "Month-end close takes weeks instead of days.",
@@ -115,7 +115,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
       { title: "Training and go-live support", text: "Role-based training on your own data, a cut-over plan and support through the first month-end close." },
     ],
     faqs: [
-      { q: "Are you an official Odoo partner?", a: "Yes. MFY Innovatech is an official Odoo partner, and most of our ERP projects are Odoo implementations. We recommend it where it fits your business and say so when it does not." },
+      { q: "Are you an official Odoo partner?", a: "Yes. MFYInnovatech is an official Odoo partner, and most of our ERP projects are Odoo implementations. We recommend it where it fits your business and say so when it does not." },
       { q: "How long does an ERP implementation take?", a: "A focused first phase typically goes live in 8 to 14 weeks. Timelines stretch when data is dirty, when every process is customised or when nobody inside the company owns the project." },
       { q: "Can you fix an ERP that was implemented badly?", a: "Often that is the best starting point. We audit what exists, agree what to keep, and correct the configuration, data and reports before adding anything new." },
       { q: "Do you support Arabic documents and Gulf currencies?", a: "Yes. We set up bilingual Arabic and English documents, and currencies such as the Kuwaiti dinar with three-decimal precision, before any transactions are entered." },
@@ -128,7 +128,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     h1: "3D product animation that sells before the product ships.",
     lead: "Photoreal product films, industrial visualization and hero renders for launches, investor decks and online stores, all modeled, lit and animated in-house.",
     answer:
-      "MFY Innovatech is a 3D product animation studio. We model, light and animate products in Blender to produce launch films, explainer animations, industrial visualizations and e-commerce renders. Nine productions have been released so far, from hyperbaric medical chambers to consumer packaging, and you receive the native scene files, not just the renders.",
+      "MFYInnovatech is a 3D product animation studio. We model, light and animate products in Blender to produce launch films, explainer animations, industrial visualizations and e-commerce renders. Nine productions have been released so far, from hyperbaric medical chambers to consumer packaging, and you receive the native scene files, not just the renders.",
     fit: [
       "You are launching a product that is not manufactured yet, or is hard to film.",
       "You need to show how a machine or medical device works inside.",
@@ -155,7 +155,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     h1: "Automation and integrations that remove manual work.",
     lead: "We connect the systems you already run, automate the hand-offs between them, and keep the cloud infrastructure underneath lean, secure and observable.",
     answer:
-      "MFY Innovatech automates workflows and integrates business systems: quick wins with Zapier, Make and n8n, custom APIs where ready-made connectors fall short, and cloud consulting on AWS and other platforms. The goal is one flow of data between your tools, entered once, with every automation documented and monitored.",
+      "MFYInnovatech automates workflows and integrates business systems: quick wins with Zapier, Make and n8n, custom APIs where ready-made connectors fall short, and cloud consulting on AWS and other platforms. The goal is one flow of data between your tools, entered once, with every automation documented and monitored.",
     fit: [
       "Your team re-types the same data into several tools every day.",
       "Your ERP, CRM, store and payment tools do not talk to each other.",
@@ -182,7 +182,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     h1: "Finance operations run by people who know your ERP.",
     lead: "Ongoing accounting operations aligned with your ERP, from receivables and payables to the monthly close and the management reports built on it.",
     answer:
-      "MFY Innovatech runs finance operations for growing companies: bookkeeping, accounts receivable and payable, bank reconciliations, cash flow, payroll, internal controls and monthly P&L, balance sheet and management reporting. Because the same team implements ERP systems, the books are kept inside your ERP and the month closes from records that already exist.",
+      "MFYInnovatech runs finance operations for growing companies: bookkeeping, accounts receivable and payable, bank reconciliations, cash flow, payroll, internal controls and monthly P&L, balance sheet and management reporting. Because the same team implements ERP systems, the books are kept inside your ERP and the month closes from records that already exist.",
     fit: [
       "You need reliable books without hiring a full in-house team.",
       "Your month-end close is late, or the numbers do not reconcile.",
@@ -209,7 +209,7 @@ export const servicePagesEn: Record<string, ServicePageCopy> = {
     h1: "Digital growth reported in numbers, not adjectives.",
     lead: "Brand positioning, integrated campaigns and social media management with a content strategy behind it, from the same team that builds your website and product.",
     answer:
-      "MFY Innovatech provides digital growth services: brand positioning, integrated marketing campaigns, social media management and content strategy. Campaigns are planned around measurable goals and reported in numbers, and because the same team builds websites, apps and 3D product films, the content and the product are designed together.",
+      "MFYInnovatech provides digital growth services: brand positioning, integrated marketing campaigns, social media management and content strategy. Campaigns are planned around measurable goals and reported in numbers, and because the same team builds websites, apps and 3D product films, the content and the product are designed together.",
     fit: [
       "You have a good product, but your brand and message are unclear.",
       "Your social media is active but not bringing customers.",

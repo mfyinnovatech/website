@@ -83,7 +83,7 @@ A published example: a US distributor with 4 warehouses and more than 3,000 SKUs
 7. **Train by role, before go-live,** on your own data.
 8. **Pick the go-live date carefully:** start of a month or quarter, away from year-end and peak season.
 
-## How we plan ERP timelines at MFY Innovatech
+## How we plan ERP timelines at MFYInnovatech
 
 Our team starts every [ERP implementation](/services/erp-implementation) with discovery and a written phase-one scope, so the timeline is built from your actual processes and data rather than from a template. Data cleanup starts in the first week, phase one stays close to standard Odoo, and each role is trained before go-live. For companies in Kuwait, Arabic documents, KNET and local payroll rules are part of the plan from the start; see our [Odoo partner services in Kuwait](/odoo-partner-kuwait).
 

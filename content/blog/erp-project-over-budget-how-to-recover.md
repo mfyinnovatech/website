@@ -75,6 +75,6 @@ Projects in trouble often cut training. That makes the first month after go-live
 
 ## When to get a second opinion
 
-An independent audit is worth it when the team cannot agree on the cause, or when you are considering changing partner. At MFY Innovatech we audit existing ERP systems, especially Odoo, as an [official Odoo partner](/services/erp-implementation): configuration, data, customisations and scope. We tell you what to keep, what to fix and what a realistic phase one looks like. For companies in Kuwait, see our [Odoo partner in Kuwait](/odoo-partner-kuwait) page.
+An independent audit is worth it when the team cannot agree on the cause, or when you are considering changing partner. At MFYInnovatech we audit existing ERP systems, especially Odoo, as an [official Odoo partner](/services/erp-implementation): configuration, data, customisations and scope. We tell you what to keep, what to fix and what a realistic phase one looks like. For companies in Kuwait, see our [Odoo partner in Kuwait](/odoo-partner-kuwait) page.
 
 To avoid the overrun next time, read [why ERP projects go over budget](/blog/why-erp-projects-go-over-budget) and [how to plan an ERP budget](/blog/how-to-plan-an-erp-budget).

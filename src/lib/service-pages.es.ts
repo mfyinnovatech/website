@@ -9,7 +9,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "Desarrollo de software a medida que aguanta la carga real.",
     lead: "Diseñamos y desarrollamos aplicaciones web y plataformas SaaS multi-tenant, del primer diagrama de arquitectura a producción, y seguimos ahí para operarlas.",
     answer:
-      "MFY Innovatech es una empresa de desarrollo de software a medida que crea aplicaciones web y plataformas SaaS para empresas en crecimiento. Trabajamos con React, Next.js, Node y Postgres, definimos el alcance y la arquitectura por escrito antes de programar y entregamos los repositorios al final del proyecto.",
+      "MFYInnovatech es una empresa de desarrollo de software a medida que crea aplicaciones web y plataformas SaaS para empresas en crecimiento. Trabajamos con React, Next.js, Node y Postgres, definimos el alcance y la arquitectura por escrito antes de programar y entregamos los repositorios al final del proyecto.",
     fit: [
       "Las hojas de cálculo o las herramientas estándar se te han quedado cortas y necesitas software adaptado a tu proceso.",
       "Vas a lanzar un producto SaaS y necesitas una arquitectura multi-tenant desde el primer día.",
@@ -36,7 +36,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "Apps iOS y Android que se sienten nativas en ambas plataformas.",
     lead: "Diseñamos, desarrollamos y publicamos apps móviles que llegan a App Store y Google Play sin complicaciones y son fáciles de mantener durante años.",
     answer:
-      "MFY Innovatech desarrolla apps iOS y Android con Flutter y React Native para compartir un mismo código, y con Swift y Kotlin cuando el código nativo importa. Nos encargamos del diseño, el desarrollo, la publicación en las tiendas y las actualizaciones, y el código fuente es tuyo.",
+      "MFYInnovatech desarrolla apps iOS y Android con Flutter y React Native para compartir un mismo código, y con Swift y Kotlin cuando el código nativo importa. Nos encargamos del diseño, el desarrollo, la publicación en las tiendas y las actualizaciones, y el código fuente es tuyo.",
     fit: [
       "Necesitas una app para iOS y Android sin pagar dos equipos.",
       "Tus clientes, tu plantilla o tus equipos de campo tienen que trabajar desde el móvil.",
@@ -63,7 +63,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "IA y datos que responden a preguntas reales de negocio.",
     lead: "Entrenamos y ajustamos modelos con tus datos, los preparamos como es debido y los convertimos en cuadros de mando que tu equipo consulta de verdad.",
     answer:
-      "MFY Innovatech desarrolla soluciones prácticas de IA y datos: modelos a medida y ajustados, integración de grandes modelos de lenguaje, anotación y etiquetado de datos, y cuadros de mando de inteligencia de negocio. Empezamos por un proceso medible, mantenemos la aprobación humana en todo lo que modifique tus registros y medimos el resultado frente a la cifra acordada al principio.",
+      "MFYInnovatech desarrolla soluciones prácticas de IA y datos: modelos a medida y ajustados, integración de grandes modelos de lenguaje, anotación y etiquetado de datos, y cuadros de mando de inteligencia de negocio. Empezamos por un proceso medible, mantenemos la aprobación humana en todo lo que modifique tus registros y medimos el resultado frente a la cifra acordada al principio.",
     fit: [
       "Tienes datos en el ERP, el CRM o en hojas de cálculo, pero no ves con claridad qué dicen.",
       "Quieres IA para una tarea concreta, como leer documentos o prever la demanda, no como una moda.",
@@ -90,7 +90,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "Una implantación de ERP en la que confiará tu equipo financiero.",
     lead: "Diseñamos, implantamos y gestionamos sistemas ERP para empresas en crecimiento, con la disciplina contable para que cumplan la normativa. Como partner oficial de Odoo, implantamos Odoo donde encaja.",
     answer:
-      "MFY Innovatech implanta sistemas ERP para empresas en crecimiento: mapa de procesos, plan de cuentas e impuestos, multidivisa, migración de datos, módulos a medida, integraciones y formación por roles. Somos partner oficial de Odoo, redactamos un alcance por fases antes de configurar nada y mantenemos la primera fase cerca del estándar para que arranques antes.",
+      "MFYInnovatech implanta sistemas ERP para empresas en crecimiento: mapa de procesos, plan de cuentas e impuestos, multidivisa, migración de datos, módulos a medida, integraciones y formación por roles. Somos partner oficial de Odoo, redactamos un alcance por fases antes de configurar nada y mantenemos la primera fase cerca del estándar para que arranques antes.",
     fit: [
       "Ventas, stock y contabilidad viven en herramientas separadas y alguien las cuadra a mano.",
       "El cierre mensual lleva semanas en lugar de días.",
@@ -104,7 +104,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
       { title: "Formación y soporte al arranque", text: "Formación por roles con tus propios datos, un plan de transición y soporte durante el primer cierre mensual." },
     ],
     faqs: [
-      { q: "¿Sois partner oficial de Odoo?", a: "Sí. MFY Innovatech es partner oficial de Odoo y la mayoría de nuestros proyectos de ERP son implantaciones de Odoo. Lo recomendamos cuando encaja con tu negocio y lo decimos cuando no." },
+      { q: "¿Sois partner oficial de Odoo?", a: "Sí. MFYInnovatech es partner oficial de Odoo y la mayoría de nuestros proyectos de ERP son implantaciones de Odoo. Lo recomendamos cuando encaja con tu negocio y lo decimos cuando no." },
       { q: "¿Cuánto dura una implantación de ERP?", a: "Una primera fase bien acotada suele arrancar en 8 a 14 semanas. Los plazos se alargan cuando los datos están sucios, cuando se personaliza cada proceso o cuando nadie lidera el proyecto dentro de la empresa." },
       { q: "¿Podéis arreglar un ERP mal implantado?", a: "Muchas veces es el mejor punto de partida. Auditamos lo que existe, acordamos qué conservar y corregimos la configuración, los datos y los informes antes de añadir nada nuevo." },
       { q: "¿Trabajáis con documentos en varios idiomas y varias divisas?", a: "Sí. Configuramos documentos en varios idiomas, multidivisa y precisión decimal antes de registrar cualquier operación." },
@@ -117,7 +117,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "Animación 3D que vende el producto antes de que salga al mercado.",
     lead: "Vídeos de producto fotorrealistas, visualización industrial y renders principales para lanzamientos, presentaciones a inversores y tiendas online, modelados, iluminados y animados por nuestro equipo.",
     answer:
-      "MFY Innovatech es un estudio de animación 3D de producto. Modelamos, iluminamos y animamos productos en Blender para crear vídeos de lanzamiento, animaciones explicativas, visualizaciones industriales y renders para e-commerce. Hemos publicado nueve producciones hasta ahora, de cámaras médicas hiperbáricas a packaging de consumo, y recibes los archivos nativos de las escenas, no solo los renders.",
+      "MFYInnovatech es un estudio de animación 3D de producto. Modelamos, iluminamos y animamos productos en Blender para crear vídeos de lanzamiento, animaciones explicativas, visualizaciones industriales y renders para e-commerce. Hemos publicado nueve producciones hasta ahora, de cámaras médicas hiperbáricas a packaging de consumo, y recibes los archivos nativos de las escenas, no solo los renders.",
     fit: [
       "Vas a lanzar un producto que aún no se ha fabricado o que es difícil de grabar.",
       "Necesitas mostrar cómo funciona por dentro una máquina o un dispositivo médico.",
@@ -144,7 +144,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "Automatización e integraciones que eliminan el trabajo manual.",
     lead: "Conectamos los sistemas que ya utilizas, automatizamos los traspasos entre ellos y mantenemos una infraestructura cloud ligera, segura y observable.",
     answer:
-      "MFY Innovatech automatiza procesos e integra sistemas de negocio: mejoras rápidas con Zapier, Make y n8n, API a medida donde los conectores estándar no llegan, y consultoría cloud en AWS y otras plataformas. El objetivo es un único flujo de datos entre tus herramientas, introducidos una sola vez, con cada automatización documentada y monitorizada.",
+      "MFYInnovatech automatiza procesos e integra sistemas de negocio: mejoras rápidas con Zapier, Make y n8n, API a medida donde los conectores estándar no llegan, y consultoría cloud en AWS y otras plataformas. El objetivo es un único flujo de datos entre tus herramientas, introducidos una sola vez, con cada automatización documentada y monitorizada.",
     fit: [
       "Tu equipo teclea a diario los mismos datos en varias herramientas.",
       "Tu ERP, tu CRM, tu tienda y tus herramientas de pago no se hablan entre sí.",
@@ -171,7 +171,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "Operaciones financieras con un equipo que conoce tu ERP.",
     lead: "Operaciones contables continuas y alineadas con tu ERP, de los cobros y pagos al cierre mensual y los informes de gestión que salen de él.",
     answer:
-      "MFY Innovatech gestiona las operaciones financieras de empresas en crecimiento: contabilidad, cobros y pagos, conciliaciones bancarias, tesorería, nóminas, controles internos y cuenta de resultados, balance e informes de gestión mensuales. Como el mismo equipo implanta sistemas ERP, la contabilidad se lleva dentro de tu ERP y el mes se cierra con registros que ya existen.",
+      "MFYInnovatech gestiona las operaciones financieras de empresas en crecimiento: contabilidad, cobros y pagos, conciliaciones bancarias, tesorería, nóminas, controles internos y cuenta de resultados, balance e informes de gestión mensuales. Como el mismo equipo implanta sistemas ERP, la contabilidad se lleva dentro de tu ERP y el mes se cierra con registros que ya existen.",
     fit: [
       "Necesitas una contabilidad fiable sin contratar un equipo interno completo.",
       "El cierre mensual llega tarde o las cifras no cuadran.",
@@ -198,7 +198,7 @@ export const servicePagesEs: Record<string, ServicePageCopy> = {
     h1: "Crecimiento digital medido en cifras, no en adjetivos.",
     lead: "Posicionamiento de marca, campañas integradas y gestión de redes sociales con una estrategia de contenidos detrás, del mismo equipo que crea tu web y tu producto.",
     answer:
-      "MFY Innovatech ofrece servicios de crecimiento digital: posicionamiento de marca, campañas de marketing integradas, gestión de redes sociales y estrategia de contenidos. Las campañas se planifican en torno a objetivos medibles y se reportan en cifras y, como el mismo equipo crea webs, apps y vídeos 3D de producto, el contenido y el producto se diseñan juntos.",
+      "MFYInnovatech ofrece servicios de crecimiento digital: posicionamiento de marca, campañas de marketing integradas, gestión de redes sociales y estrategia de contenidos. Las campañas se planifican en torno a objetivos medibles y se reportan en cifras y, como el mismo equipo crea webs, apps y vídeos 3D de producto, el contenido y el producto se diseñan juntos.",
     fit: [
       "Tienes un buen producto, pero tu marca y tu mensaje no están claros.",
       "Tus redes sociales están activas, pero no traen clientes.",

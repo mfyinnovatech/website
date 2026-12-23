@@ -138,9 +138,9 @@ Odoo's Bahrain package includes the chart of accounts, taxes, full and simplifie
 
 You can buy Odoo directly and use Odoo's own Success Packs, hire a partner, or use a freelancer. The rules on support, custom code and changing provider are in your Odoo agreement, and you can change partner at any time. We compared all three in [Odoo partner vs Odoo direct vs freelancer](/blog/odoo-partner-vs-odoo-direct-vs-freelancer).
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. Our bilingual team sets up each country's localization in one multi-company database, prepares UAE and Saudi e-invoicing with test invoices before go-live, and supports you in your working week. Send us your country list and deadline and we will reply with a written, phased scope. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [contact us](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. Our bilingual team sets up each country's localization in one multi-company database, prepares UAE and Saudi e-invoicing with test invoices before go-live, and supports you in your working week. Send us your country list and deadline and we will reply with a written, phased scope. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [contact us](/contact), or message us on WhatsApp at +965 5566 3826.
 
 This is general information, not tax or legal advice. Confirm your obligations with your tax authority and adviser.
 

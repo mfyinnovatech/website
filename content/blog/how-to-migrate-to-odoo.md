@@ -145,9 +145,9 @@ For Kuwait companies with a December year-end, check the timing against [Qayd XB
 4. Skipping the rehearsal.
 5. Losing the third KWD decimal in a spreadsheet.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner working with companies in Kuwait, the Gulf and the USA. Our team prepares the mapping, runs the rehearsal and gives your finance team a reconciliation to sign. See [ERP services](/services/erp-implementation) and [Odoo partner in Kuwait](/odoo-partner-kuwait), or [send us your current system and cutover date](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an official Odoo partner working with companies in Kuwait, the Gulf and the USA. Our team prepares the mapping, runs the rehearsal and gives your finance team a reconciliation to sign. See [ERP services](/services/erp-implementation) and [Odoo partner in Kuwait](/odoo-partner-kuwait), or [send us your current system and cutover date](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 

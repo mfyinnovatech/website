@@ -119,7 +119,7 @@ KNET cards can be used through Apple Pay, and gateways such as [Checkout.com](ht
 7. Reconcile settlements to orders daily, ideally automatically in your ERP.
 8. Update checkout instructions for the June 2026 KNET page change.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
 Our team builds websites, mobile apps and ERP integrations for Kuwaiti companies, including KNET and card payments through banks and payment providers, with automatic reconciliation into Odoo. See our [automation and integrations services](/services/automation-cloud-integrations), [custom software development](/services/custom-software-development) and our [software company in Kuwait](/software-company-kuwait) page.
 

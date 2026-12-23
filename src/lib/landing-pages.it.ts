@@ -11,7 +11,7 @@ export const landingPagesIt: Record<string, LandingCopy> = {
     h1: "Il vostro partner Odoo per l’Italia, dall’analisi alla chiusura mensile.",
     lead: "Implementiamo, personalizziamo e supportiamo Odoo per le PMI che vogliono un unico gestionale ERP per vendite, magazzino, acquisti, produzione e contabilità.",
     answer:
-      "MFY Innovatech è un partner ufficiale Odoo che offre da remoto alle aziende in Italia implementazione Odoo, piano dei conti e imposte, migrazione dei dati, moduli su misura, integrazioni e formazione. Utilizziamo la localizzazione italiana di Odoo, con piano dei conti e fatturazione elettronica FatturaPA via SdI, e verifichiamo l’impostazione fiscale con il vostro commercialista. Il perimetro è scritto e diviso in fasi, con la prima vicina allo standard per andare in produzione prima.",
+      "MFYInnovatech è un partner ufficiale Odoo che offre da remoto alle aziende in Italia implementazione Odoo, piano dei conti e imposte, migrazione dei dati, moduli su misura, integrazioni e formazione. Utilizziamo la localizzazione italiana di Odoo, con piano dei conti e fatturazione elettronica FatturaPA via SdI, e verifichiamo l’impostazione fiscale con il vostro commercialista. Il perimetro è scritto e diviso in fasi, con la prima vicina allo standard per andare in produzione prima.",
     pointsLabel: "Pensato per l’Italia",
     pointsTitle: "Un gestionale ERP per PMI, impostato bene dall’inizio.",
     points: [
@@ -22,7 +22,7 @@ export const landingPagesIt: Record<string, LandingCopy> = {
     ],
     servicesTitle: "I servizi attorno al vostro Odoo.",
     faqs: [
-      { q: "MFY Innovatech è un partner ufficiale Odoo?", a: "Sì. MFY Innovatech è partner ufficiale Odoo: implementiamo, personalizziamo e supportiamo Odoo per aziende in Europa, Nord America e Golfo." },
+      { q: "MFYInnovatech è un partner ufficiale Odoo?", a: "Sì. MFYInnovatech è partner ufficiale Odoo: implementiamo, personalizziamo e supportiamo Odoo per aziende in Europa, Nord America e Golfo." },
       { q: "Avete una sede in Italia?", a: "No. MFYINNOVATECH LLC è una società registrata negli Stati Uniti che lavora in modalità remote-first, senza uffici in Italia. Riunioni, formazione e supporto si svolgono online, in fasce orarie concordate per ogni progetto." },
       { q: "Odoo gestisce la fattura elettronica e lo SdI?", a: "Sì. La localizzazione italiana di Odoo include il piano dei conti e l’invio delle fatture in XML FatturaPA tramite il Sistema di Interscambio, obbligatorio per il B2B in Italia dal 2019. La configurazione va verificata con il vostro commercialista e testata prima del go-live." },
       { q: "Quanto dura un’implementazione Odoo?", a: "Una prima fase mirata va in genere in produzione in 8-14 settimane. I tempi si allungano se i dati sono sporchi, se ogni processo viene personalizzato o se in azienda manca un responsabile di progetto." },
@@ -39,7 +39,7 @@ export const landingPagesIt: Record<string, LandingCopy> = {
     h1: "Sviluppo software su misura per aziende in Italia.",
     lead: "Web app, piattaforme SaaS, app mobile, AI e integrazioni costruite attorno ai vostri processi, da una software house che scrive il perimetro prima del codice.",
     answer:
-      "MFY Innovatech è una software house remote-first, registrata negli Stati Uniti, che offre sviluppo software su misura alle aziende in Italia: web app e SaaS, app iOS e Android, AI, automazioni e integrazioni con l’ERP. Perimetro, milestone e metriche di successo si concordano per iscritto prima di iniziare, e alla consegna il codice è vostro.",
+      "MFYInnovatech è una software house remote-first, registrata negli Stati Uniti, che offre sviluppo software su misura alle aziende in Italia: web app e SaaS, app iOS e Android, AI, automazioni e integrazioni con l’ERP. Perimetro, milestone e metriche di successo si concordano per iscritto prima di iniziare, e alla consegna il codice è vostro.",
     pointsLabel: "Perché sceglierci",
     pointsTitle: "Una software house che risponde del risultato.",
     points: [

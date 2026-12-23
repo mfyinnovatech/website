@@ -1,15 +1,15 @@
 /* ─────────────────────────────────────────────
-   MFY Innovatech · site content
+   MFYInnovatech · site content
    Single source of truth for copy, nav, services,
    portfolio, people and contact details.
    ───────────────────────────────────────────── */
 
 export const site = {
-  name: "MFY Innovatech",
+  name: "MFYInnovatech",
   legalName: "MFYINNOVATECH LLC",
   url: "https://www.mfyinnova.tech",
   description:
-    "MFY Innovatech is a software, ERP and AI company building custom web and mobile products, ERP systems, AI and data solutions and 3D product animation for companies in Kuwait, the USA and on five continents. It is also an official Odoo partner.",
+    "MFYInnovatech is a software, ERP and AI company building custom web and mobile products, ERP systems, AI and data solutions and 3D product animation for companies in Kuwait, the USA and on five continents. It is also an official Odoo partner.",
   email: "maryam@mfyinnova.tech",
   linkedin: "https://www.linkedin.com/in/maryammehboobalam/", // founder's profile: visitors connect with her directly
   /* Company profiles (also published as the organization's sameAs for search and AI engines) */
@@ -153,7 +153,7 @@ export type Video = {
   featured?: boolean;
 };
 
-/* 3D portfolio — YouTube productions by MFY Innovatech */
+/* 3D portfolio — YouTube productions by MFYInnovatech */
 export const videos: Video[] = [
   {
     id: "O40dgi9Vg0I",
@@ -311,7 +311,7 @@ export type TextTestimonial = {
 export const testimonials: TextTestimonial[] = [
   {
     quote:
-      "The attention to detail and technical prowess of the MFY Innovatech team is unmatched. They delivered our Odoo implementation ahead of schedule and with perfect precision.",
+      "The attention to detail and technical prowess of the MFYInnovatech team is unmatched. They delivered our Odoo implementation ahead of schedule and with perfect precision.",
     name: "Client",
     role: "Operations lead",
     service: "Odoo ERP",
@@ -706,9 +706,9 @@ export const featuredTools = [
    ───────────────────────────────────────────── */
 export const brandVideo = {
   id: "Epl7L2gE9Ak",
-  title: "Still Running Your Business on Spreadsheets? | MFY Innovatech",
+  title: "Still Running Your Business on Spreadsheets? | MFYInnovatech",
   description:
-    "Most businesses run on spreadsheets, disconnected apps and someone copying data between them. MFY Innovatech replaces that with one synced system for sales, inventory, purchasing, accounting, HR and payroll, and builds custom software, iOS and Android apps, AI and automation, and photoreal 3D product animation.",
+    "Most businesses run on spreadsheets, disconnected apps and someone copying data between them. MFYInnovatech replaces that with one synced system for sales, inventory, purchasing, accounting, HR and payroll, and builds custom software, iOS and Android apps, AI and automation, and photoreal 3D product animation.",
   uploaded: "2026-11-05T16:51:55-08:00",
   duration: "PT2M2S",
   seconds: 122,

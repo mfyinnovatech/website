@@ -73,4 +73,4 @@ Your own people will spend real time on the project: deciding how processes shou
 
 The projects that stay on budget are not the ones with the lowest estimate. They are the ones with a written scope, a standard phase one, clean data and fast decisions. For the most common reasons budgets fail, read [why ERP projects go over budget](/blog/why-erp-projects-go-over-budget). If a project is already over, see [how to get it back on track](/blog/erp-project-over-budget-how-to-recover).
 
-MFY Innovatech is an [official Odoo partner](/services/erp-implementation) that writes the scope before building and keeps phase one close to standard. We work with companies in the [United States](/software-development-company-usa), [Kuwait](/odoo-partner-kuwait) and across the Gulf and Europe.
+MFYInnovatech is an [official Odoo partner](/services/erp-implementation) that writes the scope before building and keeps phase one close to standard. We work with companies in the [United States](/software-development-company-usa), [Kuwait](/odoo-partner-kuwait) and across the Gulf and Europe.

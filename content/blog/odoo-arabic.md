@@ -140,9 +140,9 @@ For the rest of the Kuwait setup, such as three-decimal dinars, no VAT and end-o
 9. Decided which other documents must be bilingual, and how.
 10. Saudi or UAE entity: e-invoicing handled separately.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an Odoo partner working with companies in Kuwait, Saudi Arabia, the UAE, Qatar and Bahrain. Our team is bilingual: we set up Arabic and the GCC invoice, load Arabic product names, review the Arabic chart of accounts, and build bilingual quotations, delivery slips or receipts where you need them. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [send us a sample invoice](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an Odoo partner working with companies in Kuwait, Saudi Arabia, the UAE, Qatar and Bahrain. Our team is bilingual: we set up Arabic and the GCC invoice, load Arabic product names, review the Arabic chart of accounts, and build bilingual quotations, delivery slips or receipts where you need them. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [send us a sample invoice](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 

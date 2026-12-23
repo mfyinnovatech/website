@@ -166,9 +166,9 @@ For large businesses going live on 1 January 2027, this plan is already compress
 
 This is general information, not tax or legal advice. Confirm your obligations with the Ministry of Finance, the FTA and your adviser.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner working with companies in the UAE, Kuwait, Saudi Arabia, Qatar and Bahrain. We clean your Odoo data, help you compare ASP connectors for your version and hosting, set up and test every invoice type, and stay for the first live weeks. See [ERP services](/services/erp-implementation) and our [Odoo partner page](/odoo-partner-kuwait), or [send us your setup](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an official Odoo partner working with companies in the UAE, Kuwait, Saudi Arabia, Qatar and Bahrain. We clean your Odoo data, help you compare ASP connectors for your version and hosting, set up and test every invoice type, and stay for the first live weeks. See [ERP services](/services/erp-implementation) and our [Odoo partner page](/odoo-partner-kuwait), or [send us your setup](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 

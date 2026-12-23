@@ -9,7 +9,7 @@ const by = <T, K extends keyof T>(list: T[], key: K, map: Record<string, Partial
 export const site = {
   ...en.site,
   description:
-    "MFY Innovatech è una software house che realizza prodotti web e mobile su misura, sistemi ERP, soluzioni di AI e dati e animazioni 3D di prodotto per aziende in cinque continenti. È inoltre partner ufficiale Odoo.",
+    "MFYInnovatech è una software house che realizza prodotti web e mobile su misura, sistemi ERP, soluzioni di AI e dati e animazioni 3D di prodotto per aziende in cinque continenti. È inoltre partner ufficiale Odoo.",
   location: "Remote-first · Clienti in cinque continenti",
   partner: { ...en.site.partner, label: "Partner ufficiale Odoo" },
 };
@@ -110,7 +110,7 @@ export const testimonials: en.TextTestimonial[] = [
   {
     ...en.testimonials[0],
     quote:
-      "L’attenzione ai dettagli e la competenza tecnica del team MFY Innovatech non hanno eguali. Hanno consegnato la nostra implementazione Odoo in anticipo sui tempi e con precisione perfetta.",
+      "L’attenzione ai dettagli e la competenza tecnica del team MFYInnovatech non hanno eguali. Hanno consegnato la nostra implementazione Odoo in anticipo sui tempi e con precisione perfetta.",
     name: "Cliente",
     role: "Responsabile operations (tradotto dall’inglese)",
     service: "Odoo ERP",
@@ -217,7 +217,7 @@ export const featuredTools = en.featuredTools;
 export const brandVideo = {
   ...en.brandVideo,
   description:
-    "Molte aziende vivono di fogli Excel, app scollegate e qualcuno che copia i dati dall’una all’altra. MFY Innovatech li sostituisce con un unico sistema sincronizzato per vendite, magazzino, acquisti, contabilità, HR e paghe, e realizza software su misura, app iOS e Android, AI e automazione e animazioni 3D di prodotto fotorealistiche.",
+    "Molte aziende vivono di fogli Excel, app scollegate e qualcuno che copia i dati dall’una all’altra. MFYInnovatech li sostituisce con un unico sistema sincronizzato per vendite, magazzino, acquisti, contabilità, HR e paghe, e realizza software su misura, app iOS e Android, AI e automazione e animazioni 3D di prodotto fotorealistiche.",
   chapters: [
     { t: 0, label: "Fogli di calcolo o un unico sistema" },
     { t: 21, label: "Chi siamo" },

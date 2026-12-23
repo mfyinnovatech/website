@@ -56,14 +56,14 @@ export type AuthorCopy = {
 const en: AuthorCopy = {
   metaTitle: "Maryam Mehboob · ERP & AI Consultant",
   metaDescription:
-    "Maryam Mehboob is the founder of MFY Innovatech: an ERP, AI and digital transformation consultant who leads implementations in the USA, Canada, Kuwait and the Gulf.",
+    "Maryam Mehboob is the founder of MFYInnovatech: an ERP, AI and digital transformation consultant who leads implementations in the USA, Canada, Kuwait and the Gulf.",
   eyebrow: "Founder · Author",
   name: "Maryam Mehboob",
-  role: "Founder of MFY Innovatech · ERP, AI and digital transformation consultant",
-  lead: "Maryam is the founder of MFY Innovatech. She sets the direction for the company's ERP, software and AI work, alongside a team of engineers, analysts and designers who deliver each project from workflow analysis to go-live and training.",
+  role: "Founder of MFYInnovatech · ERP, AI and digital transformation consultant",
+  lead: "Maryam is the founder of MFYInnovatech. She sets the direction for the company's ERP, software and AI work, alongside a team of engineers, analysts and designers who deliver each project from workflow analysis to go-live and training.",
   answerLabel: "In short",
   answer:
-    "Maryam Mehboob is the founder of MFY Innovatech and an ERP, AI and digital transformation consultant. A Computer Science graduate of COMSATS University Islamabad, today she heads the MFY Innovatech team, which delivers ERP implementations, custom software and AI automation for companies in the USA, Canada, Kuwait and the Gulf.",
+    "Maryam Mehboob is the founder of MFYInnovatech and an ERP, AI and digital transformation consultant. A Computer Science graduate of COMSATS University Islamabad, today she heads the MFYInnovatech team, which delivers ERP implementations, custom software and AI automation for companies in the USA, Canada, Kuwait and the Gulf.",
   expertiseTitle: "What she works on",
   expertise: [
     { title: "ERP implementation and rescue", text: "New implementations, version upgrades and recovery of stalled projects, on Odoo Online, On-Premise and Odoo.sh." },
@@ -79,7 +79,7 @@ const en: AuthorCopy = {
   credentials: [
     "Computer Science graduate, COMSATS University Islamabad",
     "Top Rated on Upwork",
-    "Founder of MFY Innovatech, an official Odoo partner",
+    "Founder of MFYInnovatech, an official Odoo partner",
   ],
   resultTitle: "A client result",
   resultIntro: "A US distributor with 4 warehouses and more than 3,000 SKUs ran on QuickBooks, spreadsheets and one person's memory. After an ERP implementation covering inventory, purchasing and manufacturing:",
@@ -110,14 +110,14 @@ const en: AuthorCopy = {
 const ar: AuthorCopy = {
   metaTitle: "مريم محبوب · مستشارة ERP والذكاء الاصطناعي",
   metaDescription:
-    "مريم محبوب مؤسِّسة MFY Innovatech، مستشارة في أنظمة ERP والذكاء الاصطناعي والتحول الرقمي، تقود مشاريع التنفيذ في الولايات المتحدة وكندا والكويت والخليج.",
+    "مريم محبوب مؤسِّسة MFYInnovatech، مستشارة في أنظمة ERP والذكاء الاصطناعي والتحول الرقمي، تقود مشاريع التنفيذ في الولايات المتحدة وكندا والكويت والخليج.",
   eyebrow: "المؤسِّسة · الكاتبة",
   name: "مريم محبوب",
-  role: "مؤسِّسة MFY Innovatech · مستشارة ERP والذكاء الاصطناعي والتحول الرقمي",
-  lead: "مريم هي مؤسِّسة MFY Innovatech. تحدد توجه أعمال الشركة في أنظمة ERP والبرمجيات والذكاء الاصطناعي، إلى جانب فريق من المهندسين والمحللين والمصممين يتولى تسليم كل مشروع من تحليل سير العمل إلى الإطلاق والتدريب.",
+  role: "مؤسِّسة MFYInnovatech · مستشارة ERP والذكاء الاصطناعي والتحول الرقمي",
+  lead: "مريم هي مؤسِّسة MFYInnovatech. تحدد توجه أعمال الشركة في أنظمة ERP والبرمجيات والذكاء الاصطناعي، إلى جانب فريق من المهندسين والمحللين والمصممين يتولى تسليم كل مشروع من تحليل سير العمل إلى الإطلاق والتدريب.",
   answerLabel: "باختصار",
   answer:
-    "مريم محبوب مؤسِّسة MFY Innovatech ومستشارة في أنظمة ERP والذكاء الاصطناعي والتحول الرقمي. تخرجت في علوم الحاسوب من جامعة COMSATS في إسلام آباد، وتقود اليوم فريق MFY Innovatech الذي ينفذ مشاريع ERP والبرمجيات المخصصة وأتمتة الذكاء الاصطناعي لشركات في الولايات المتحدة وكندا والكويت والخليج.",
+    "مريم محبوب مؤسِّسة MFYInnovatech ومستشارة في أنظمة ERP والذكاء الاصطناعي والتحول الرقمي. تخرجت في علوم الحاسوب من جامعة COMSATS في إسلام آباد، وتقود اليوم فريق MFYInnovatech الذي ينفذ مشاريع ERP والبرمجيات المخصصة وأتمتة الذكاء الاصطناعي لشركات في الولايات المتحدة وكندا والكويت والخليج.",
   expertiseTitle: "مجالات عملها",
   expertise: [
     { title: "تنفيذ أنظمة ERP وإنقاذ المشاريع", text: "تنفيذات جديدة وترقيات إصدارات وإنقاذ المشاريع المتعثرة، على Odoo Online وOn-Premise وOdoo.sh." },
@@ -133,7 +133,7 @@ const ar: AuthorCopy = {
   credentials: [
     "خريجة علوم الحاسوب، جامعة COMSATS إسلام آباد",
     "تقييم Top Rated على منصة Upwork",
-    "مؤسِّسة MFY Innovatech، الشريك الرسمي لـOdoo",
+    "مؤسِّسة MFYInnovatech، الشريك الرسمي لـOdoo",
   ],
   resultTitle: "نتيجة لأحد العملاء",
   resultIntro: "موزّع أمريكي لديه 4 مستودعات وأكثر من 3,000 صنف كان يعمل على QuickBooks وجداول البيانات وذاكرة شخص واحد. بعد تنفيذ نظام ERP يغطي المخزون والمشتريات والتصنيع:",

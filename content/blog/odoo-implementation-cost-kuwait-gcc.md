@@ -113,9 +113,9 @@ This is general information, not tax advice. Confirm which rules apply to your e
 4. Compare scopes, not totals: apps, data migrated, integrations, customisation, training and post-go-live support.
 5. Be wary of anyone who gives a fixed price on the first call. Our guide to [choosing an Odoo implementation company in Kuwait](/blog/best-odoo-implementation-company-in-kuwait) lists the questions to ask.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an official Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. We run a discovery call first, then give you a written, phased scope and estimate, keep phase one close to standard Odoo, and set up three-decimal KWD accounting, bilingual documents, KNET and Kuwait payroll rules before go-live. Our finance team can also run the books inside Odoo after launch.
+MFYInnovatech is an official Odoo partner working with companies in Kuwait, the UAE, Saudi Arabia, Qatar and Bahrain. We run a discovery call first, then give you a written, phased scope and estimate, keep phase one close to standard Odoo, and set up three-decimal KWD accounting, bilingual documents, KNET and Kuwait payroll rules before go-live. Our finance team can also run the books inside Odoo after launch.
 
 See our [Odoo partner in Kuwait](/odoo-partner-kuwait) page and [ERP and Odoo implementation services](/services/erp-implementation), or [send us your requirements](/contact) and message us on WhatsApp at +965 5566 3826. You will get questions back within one business day.
 

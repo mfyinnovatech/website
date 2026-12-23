@@ -9,7 +9,7 @@ const by = <T, K extends keyof T>(list: T[], key: K, map: Record<string, Partial
 export const site = {
   ...en.site,
   description:
-    "MFY Innovatech شريك Odoo رسمي واستوديو برمجيات يبني منتجات ويب وجوال مخصصة، وحلول ذكاء اصطناعي وبيانات، وتطبيقات Odoo ERP، ورسوماً ثلاثية الأبعاد للمنتجات لشركات في خمس قارات.",
+    "MFYInnovatech شريك Odoo رسمي واستوديو برمجيات يبني منتجات ويب وجوال مخصصة، وحلول ذكاء اصطناعي وبيانات، وتطبيقات Odoo ERP، ورسوماً ثلاثية الأبعاد للمنتجات لشركات في خمس قارات.",
   location: "نعمل عن بُعد · عملاء في خمس قارات",
   partner: { ...en.site.partner, label: "شريك Odoo الرسمي" },
 };
@@ -109,7 +109,7 @@ export const videoTestimonials: en.VideoTestimonial[] = by(en.videoTestimonials,
 export const testimonials: en.TextTestimonial[] = [
   {
     ...en.testimonials[0],
-    quote: "اهتمام فريق MFY Innovatech بالتفاصيل وبراعته التقنية لا مثيل لهما. سلّموا تطبيق Odoo لدينا قبل الموعد وبدقة متناهية.",
+    quote: "اهتمام فريق MFYInnovatech بالتفاصيل وبراعته التقنية لا مثيل لهما. سلّموا تطبيق Odoo لدينا قبل الموعد وبدقة متناهية.",
     name: "عميل",
     role: "مدير عمليات",
     service: "Odoo ERP",
@@ -221,7 +221,7 @@ export const featuredTools = en.featuredTools;
 export const brandVideo = {
   ...en.brandVideo,
   description:
-    "تعمل معظم الشركات على جداول البيانات وتطبيقات منفصلة وشخص ينسخ البيانات بينها. تستبدل MFY Innovatech ذلك بنظام واحد متزامن للمبيعات والمخزون والمشتريات والمحاسبة والموارد البشرية والرواتب، وتبني برمجيات مخصصة وتطبيقات iOS وAndroid وحلول ذكاء اصطناعي وأتمتة ورسوماً ثلاثية الأبعاد واقعية للمنتجات.",
+    "تعمل معظم الشركات على جداول البيانات وتطبيقات منفصلة وشخص ينسخ البيانات بينها. تستبدل MFYInnovatech ذلك بنظام واحد متزامن للمبيعات والمخزون والمشتريات والمحاسبة والموارد البشرية والرواتب، وتبني برمجيات مخصصة وتطبيقات iOS وAndroid وحلول ذكاء اصطناعي وأتمتة ورسوماً ثلاثية الأبعاد واقعية للمنتجات.",
   chapters: [
     { t: 0, label: "جداول البيانات مقابل نظام واحد" },
     { t: 21, label: "من نحن" },

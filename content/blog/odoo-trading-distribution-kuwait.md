@@ -142,9 +142,9 @@ Data to prepare: product list with barcodes, units and cartons; opening stock pe
 9. Credit limits and payment terms.
 10. Reports agreed: margin, stock value, receivables.
 
-## How MFY Innovatech helps
+## How MFYInnovatech helps
 
-MFY Innovatech is an Odoo partner working with trading and distribution companies in Kuwait and the GCC. Our team maps your warehouses, pricelists and import costs, migrates your products and opening stock, sets up KNET and delivery, and trains your store and sales teams in Arabic or English. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [send us your product count and warehouses](/contact), or message us on WhatsApp at +965 5566 3826.
+MFYInnovatech is an Odoo partner working with trading and distribution companies in Kuwait and the GCC. Our team maps your warehouses, pricelists and import costs, migrates your products and opening stock, sets up KNET and delivery, and trains your store and sales teams in Arabic or English. See our [Odoo partner page](/odoo-partner-kuwait) and [ERP services](/services/erp-implementation), [send us your product count and warehouses](/contact), or message us on WhatsApp at +965 5566 3826.
 
 ### Sources
 
